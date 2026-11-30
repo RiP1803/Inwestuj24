@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:52:30.978986",
+  "generated_at": "2026-11-30T22:18:35.620849",
   "articles": [
     {
       "title": "Macy's postpones Thanksgiving Day Parade due to severe weather",
@@ -22,22 +22,6 @@
       "link": "https://www.cnbc.com/2026/11/18/faa-ground-stop-router-investigation.html",
       "summary": "Engineers and analysts are still searching for the root cause of the issue, which led to a four-hour ground stop on Friday.",
       "published": "Wed, 18 Nov 2026 18:13:25 GMT",
-      "source": "CNBC",
-      "category": "us"
-    },
-    {
-      "title": "Ford starts U.S. battery cell production using Chinese tech amid geopolitical tensions",
-      "link": "https://www.cnbc.com/2026/11/18/ford-us-battery-cells-catl-tech.html",
-      "summary": "Ford has started U.S. production and shipments of battery cells for its next-generation EVs using technologies licensed by Chinese battery giant CATL.",
-      "published": "Wed, 18 Nov 2026 17:02:53 GMT",
-      "source": "CNBC",
-      "category": "us"
-    },
-    {
-      "title": "Hims & Hers launches new peptide treatments — while admitting there's more to learn about efficacy",
-      "link": "https://www.cnbc.com/2026/11/18/hims-hers-peptides-plus-treatments.html",
-      "summary": "The telehealth company will now offer compounded forms of sermorelin, glutathione, NAD+, vitamin B-12 and L-carnitine, none of which are approved by the FDA.",
-      "published": "Wed, 18 Nov 2026 14:02:52 GMT",
       "source": "CNBC",
       "category": "us"
     },
@@ -82,147 +66,11 @@
       "category": "us"
     },
     {
-      "title": "Polityczne trzęsienie ziemi w Hiszpanii. Prawica przed socjalistami",
-      "link": "https://www.bankier.pl/wiadomosc/Polityczne-trzesienie-ziemi-w-Hiszpanii-Prawica-przed-socjalistami-9237001.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/6/6/fc8f689395697d-948-568-33-1276-1881-1128.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Prawicowa, pozostająca dotąd w opozycji Partia Ludowa (PP) zdobyła najwięcej głosów w niedzielnych przedterminowych wyborach parlamentarnych w Hiszpanii - podała Centralna Ko",
-      "published": "Sun, 29 Nov 2026 21:06:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "summary": "“My wife stopped working outside the home in 1970.”",
-      "published": "Sun, 29 Nov 2026 19:15:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "published": "Sun, 29 Nov 2026 19:00:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Polska wypłaci emerytury 1,2 mln cudzoziemcom. \"To normalna konsekwencja\"",
-      "link": "https://businessinsider.com.pl/praca/emerytury/emerytury-zus-dla-cudzoziemcow-ekspert-podaje-liczby/frve609",
-      "summary": "Ponad 1,2 mln cudzoziemców, którzy obecnie regularnie pracują i płacą składki, w przyszłości osiągnie wiek emerytalny. Osoby te będą miały prawo do świadczeń wynikających ze zgromadzonego kapitału. Dzisiaj ich obecność wspiera system, natomiast w kolejnych dekadach będzie oznaczała konieczność wypłacania im emerytur — przypomina Oskar Sobolewski, ekspert emerytalny i rynku pracy w programie Onet R",
-      "published": "Sun, 29 Nov 2026 18:45:00 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Pojechałem do \"elektrycznego raju\". Nowy \"benzyniak\" budzi tu wielkie zdziwienie",
-      "link": "https://businessinsider.com.pl/gospodarka/benzyniak-budzi-tu-zdziwienie-ten-kraj-to-elektryczny-raj/pc5k0pq",
-      "summary": "Z miłości do aut elektrycznych Norwegowie wybaczyli nawet Elonowi Muskowi. Sprawdziłem, na czym polega fenomen kraju, w którym niemal każdy nowy sprzedany samochód to elektryk.",
-      "published": "Sun, 29 Nov 2026 17:23:04 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "\"Uzbekistan był bardziej widoczny niż Polska\". Menedżer odsłania kulisy światowego szczytu",
-      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/comarch-relacjonuje-szczyt-swiatowych-poteg-polska-ma-lekcje-do-odrobienia/886b8e3",
-      "summary": "— Chcemy siedzieć \"przy stole\", a nie znaleźć się \"na stole\" — mówi Wojciech Pawluś, wiceprezes Comarch ds. sprzedaży globalnej. Jako przedstawiciel firmy wziął udział w formacie B20 — forum dialogu między biznesem a państwami G20. — Uzbekistan i Kazachstan nie należą do G20, a ich reprezentanci byli znacznie bardziej widoczni niż Polska — przyznaje, mówiąc o okolicznościach szczytu.",
-      "published": "Sun, 29 Nov 2026 16:10:32 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
-      "published": "Sun, 29 Nov 2026 16:01:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Polscy producenci drobiu pod presją. Sprawa nieuczciwych praktyk trafi do UOKiK",
-      "link": "https://businessinsider.com.pl/finanse/handel/federacja-broni-hodowcow-drobiu-zarzuty-wobec-nieuczciwych-skupow/hetbr6j",
-      "summary": "Krajowa Federacja Hodowców Drobiu i Producentów Jaj deklaruje działania w obronie producentów drobiu, wskazując, że część firm odbierających żywiec ma wykorzystywać napiętą sytuację na rynku w sposób uznawany przez branżę za nieuczciwy.",
-      "published": "Sun, 29 Nov 2026 15:53:16 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-      "summary": "“Retirement is a financial status, not an age.”",
-      "published": "Sun, 29 Nov 2026 15:45:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Amerykańska rodzina zachwycona po wizycie w Polsce. Jedną z atrakcji porównują do Minecrafta",
-      "link": "https://businessinsider.com.pl/lifestyle/wieliczka-jak-minecraft-rodzina-z-usa-zachwycona-wizyta/z9yp0vg",
-      "summary": "Jedną z najbardziej ekscytujących atrakcji podczas wizyty w Europie okazało się lepienie pierogów w Krakowie, a wizyta w kopalni była dla nich jak Minecraft w prawdziwym życiu — Amerykanka opisała tamtejszemu wydaniu Business Insidera, co zachwyciło ją i jej rodzinę w Polsce.",
-      "published": "Sun, 29 Nov 2026 15:15:35 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-      "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-      "published": "Sun, 29 Nov 2026 15:15:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Mieszkania, imigracja, gospodarka. Najważniejsze tematy wyborów w Hiszpanii",
-      "link": "https://businessinsider.com.pl/gospodarka/pedro-sanchez-kontra-opozycja-mieszkania-i-imigracja-dziela-hiszpanie/8e789kf",
-      "summary": "Dla Hiszpanów najpoważniejszymi wyzwaniami pozostają dziś mieszkania, imigracja oraz kondycja gospodarki. Właśnie te sprawy zdominowały kampanię przed niedzielnym głosowaniem do parlamentu Hiszpanii, a opozycyjna Partia Ludowa mocno akcentowała również temat korupcji.",
-      "published": "Sun, 29 Nov 2026 15:13:29 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Bitcoin testuje tegoroczne minima. Gdzie jest kolejny przystanek?",
-      "link": "https://comparic.pl/bitcoin-testuje-tegoroczne-minima-gdzie-jest-kolejny-przystanek/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/08/According-to-Coinbases-CEO-BTC-Has-the-Potential-to-Surpass-Gold-to-Reach-1M-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Kurs Bitcoina kontynuuje wyprzedaż w rejonie 58 tys. USD, a jeśli ten poziom zostanie pokonany, kolejnym przyst",
-      "published": "Sun, 29 Nov 2026 15:02:48 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Giganci z USA tracą grunt w Chinach. Nowa rzeczywistość na rynku",
-      "link": "https://businessinsider.com.pl/gospodarka/amerykanskie-firmy-w-chinach-pod-presja-nowa-rzeczywistosc-na-rynku/0w8lpfy",
-      "summary": "Przez lata amerykańskie firmy prowadzące interesy w Chinach mogły liczyć na jedno: wzrost. Szybko rosnąca klasa średnia, wzrost majątku związanego z nieruchomościami i konsumenci chętni do wydawania pieniędzy sprawiły, że Chiny stały się jednym z najważniejszych rynków dla firm od Apple po Starbucks. To już przeszłość.",
-      "published": "Sun, 29 Nov 2026 14:46:41 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Kiedy zatrzymają się giełdowe spadki? Taka lekcja płynie z historii [ANALIZA]",
-      "link": "https://businessinsider.com.pl/gielda/gpw-i-amerykanskie-indeksy-w-kryzysie-jak-dlugo-potrwaja-spadki-na-gieldach/xyzyzrg",
-      "summary": "Tąpnięcie indeksów giełdowych w USA rodzi obawy, czy mamy do czynienia z sytuacją podobną do pęknięcia bańki dot-com sprzed ćwierćwiecza. To szczególnie może martwić osoby śledzące indeks Nasdaq 100, któremu wiele lat zajęło odrobienie poniesionych wtedy strat. Przejściowe, a czasem głębokie spadki, to jednak norma na giełdzie. Lekcja płynie także dla inwestujących na GPW.",
-      "published": "Sun, 29 Nov 2026 14:05:39 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-      "published": "Sun, 29 Nov 2026 14:00:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Wybory w Hiszpanii pod znakiem dezinformacji. Mocno używano AI",
-      "link": "https://businessinsider.com.pl/polityka/hiszpania-przed-wyborami-sztuczna-inteligencja-i-dezinformacja-w-kampanii/07j1p1r",
-      "summary": "Hiszpańskie portale weryfikujące informacje oceniają, że kampanię przed głosowaniem zdominowała dezinformacja tworzona przy użyciu sztucznej inteligencji, a najczęściej podważano wiarygodność samego procesu wyborczego.",
-      "published": "Sun, 29 Nov 2026 13:40:49 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
-      "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-      "summary": "‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’",
-      "published": "Sun, 29 Nov 2026 13:34:00 GMT",
-      "source": "MarketWatch",
+      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+      "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+      "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+      "published": "Sun, 29 Nov 2026 19:55:37 GMT",
+      "source": "CNBC",
       "category": "us"
     },
     {
@@ -234,196 +82,12 @@
       "category": "us"
     },
     {
-      "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-      "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
-      "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
-      "published": "Sun, 29 Nov 2026 12:36:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Jak przesunąć własne granice? Lekarka medycyny sportowej ze Stanfordu zdradza, jak to robią ultramaratończycy",
-      "link": "https://businessinsider.com.pl/biznes/rozwoj-osobisty/jak-walczyc-z-bolem-i-przesuwac-wlasne-granice-oto-co-mowi-lekarka-ze-stanfordu/dc2xrn0",
-      "summary": "Podczas ultramaratonu na dystansie 100 mil (ok. 161 km) organizm może zacząć zachowywać się w dziwny sposób. Biegacze docierają do punktów odżywczych wyczerpani i zdezorientowani. Niektórzy mają halucynacje. Inni biegną dalej mimo bólu, który zmusiłby większość ludzi do rezygnacji.",
-      "published": "Sun, 29 Nov 2026 12:21:33 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Rząd chce obalić weto prezydenta. \"Problemem nie arytmetyka a kalendarz\"",
-      "link": "https://www.money.pl/polityka/rzadzacy-odrzuca-weto-w-sejmie-problemem-nie-arytmetyka-a-kalendarz-7356202059249760a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/74e293bc-66e5-4251-a09b-2cecef8072f9\" width=\"308\" /> Rządząca koalicja nie zamierza się poddać – rzecznik rządu Adam Szłapka zapowiedział próbę odrzucenia prezydenckiego weta do ustawy podatkowej w Sejmie. \"Nawet przy trzech piątych głosów w Sejmie nowe przepisy nie zaczną obowiązywać od 1 stycznia 2027 r. Problemem nie jes",
-      "published": "Sun, 29 Nov 2026 11:53:21 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Profesor wyjaśnia, dlaczego AI nie zastąpi faktów. Chodzi o filtr",
-      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/profesor-z-cambridge-broni-nauki-faktow-ai-nie-zastapi-wiedzy/wz5fch9",
-      "summary": "Profesor z Cambridge Henry Shevlin twierdzi, że studenci nadal muszą uczyć się faktów także dziś, w erze AI. Jego zdaniem przyswojona wiedza pomaga im wychwytywać mylące twierdzenia i budować rozumienie świata. Stosuje dyskusje, które rozwijają się od par do większych grup, aby studenci mogli na głos sprawdzać swoje pomysły i wyjaśniać je rówieśnikom, weryfikując własne zrozumienie.",
-      "published": "Sun, 29 Nov 2026 11:28:16 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Po śmierci ojca odziedziczyłam majątek wart miliony. Doświadczyłam syndromu nagłego bogactwa",
-      "link": "https://businessinsider.com.pl/finanse/syndrom-naglego-bogactwa-doswiadczylam-go-gdy-otrzymalam-spadek/bf1qh5y",
-      "summary": "Nieoczekiwany spadek pozwolił mi przeskoczyć na sam początek wyścigu, którego zasady od początku były ustawione - pisze Kimberley Bond, brytyjska dziennikarka \"The Telegraph\" i redaktorka pisząca o tematyce lifestylowej, kulturowej i reportażowej.",
-      "published": "Sun, 29 Nov 2026 10:41:40 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Złoto odbija, a akcje Barrick Gold i Newmont znów rosną",
-      "link": "https://comparic.pl/zloto-odbija-a-akcje-barrick-gold-i-newmont-znow-rosna/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/09/freepik-zloto-GOLD-XAUUSD-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Cena złota ponownie rusza w górę, a akcje Barrick Gold i Newmont mogą szykować się do mocnego odbicia. Kluczowe poziomy techniczne dają inwestorom powody do optym",
-      "published": "Sun, 29 Nov 2026 10:11:17 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Finansowy trójkąt bermudzki. Kto zarabia na sporach z bankami? [OPINIA]",
-      "link": "https://www.money.pl/banki/finansowy-trojkat-bermudzki-kto-zarabia-na-sporach-z-bankami-opinia-7355991412283488a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/7f3c7f86-4b88-4c42-b846-382a6b892ba8\" width=\"308\" /> W sporach między klientami a bankami pojawił się trzeci gracz – kancelarie odszkodowawcze, które na cudzych roszczeniach zbudowały dochodowy biznes. Kto w tym finansowym trójkącie bermudzkim naprawdę zarabia, kto traci i czy szykowane przez rząd przepisy zmienią reguły gr",
-      "published": "Sun, 29 Nov 2026 09:31:33 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Założyciel Binance oskarża Netflix o zniesławienie. CZ konsultuje się z prawnikami",
-      "link": "https://comparic.pl/zalozyciel-binance-oskarza-netflix-o-znieslawienie-cz-konsultuje-sie-z-prawnikami/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/AI-Changpeng-Zhao-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Założyciel Binance, Changpeng Zhao (CZ), ostro skrytykował nowy serial Netflixa poświęcony upadkowi giełdy kryptowalut FTX. Jego zdaniem produkcja przedstawia nieprawdzi",
-      "published": "Sun, 29 Nov 2026 08:49:55 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Najgłębsza przecena złota od lat 80. Czy grudniowa sezonowość pomoże w odbiciu?",
-      "link": "https://comparic.pl/najglebsza-przecena-zlota-od-lat-80-czy-grudniowa-sezonowosc-pomoze-w-odbiciu/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/freepik-zloto-GOLD-XAU-10-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Złoto odbiło od 15-miesięcznego dołka, ale szef strategii surowcowej Saxo Bank radzi nie ogłaszać jeszcze końca przeceny. Ole Hansen wskazuje, że kruszcowi pomag",
-      "published": "Sun, 29 Nov 2026 08:47:34 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Shorty atakują GPW! Fundusze zwiększają presję na Scanway, Kruka i XTB. Gdzie może dojść do short squeeze?",
-      "link": "https://comparic.pl/shorty-atakuja-gpw-fundusze-zwiekszaja-presje-na-scanway-kruka-i-xtb-gdzie-moze-dojsc-do-short-squeeze/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/shorty-spadki-bessa-AI-32423-gpw-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Ostatni tydzień listopada przyniósł wyraźne przetasowania wśród funduszy grających na spadki na warszawskiej giełdzie. Największą aktywnością wyróżnił się",
-      "published": "Sun, 29 Nov 2026 08:17:22 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
       "title": "Pizza chains are under pressure. GLP-1 use is only one part of the problem",
       "link": "https://www.cnbc.com/2026/11/22/pizza-chains-sales-glp-1-demand.html",
       "summary": "Domino's, Papa Johns and Pizza Hut face weaker demand, more delivery competition and changing eating habits, including GLP-1 use.",
       "published": "Sun, 22 Nov 2026 13:00:01 GMT",
       "source": "CNBC",
       "category": "us"
-    },
-    {
-      "title": "Kryptowaluta powiązana z Trumpem runęła o ponad 50%. WLFI na historycznym dnie",
-      "link": "https://comparic.pl/kryptowaluta-powiazana-z-trumpem-runela-o-ponad-50-wlfi-na-historycznym-dnie/",
-      "summary": "<p><img alt=\"Donald Trump\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/AI-Donald-Trump-USA-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Kryptowaluta WLFI, związana z projektem World Liberty Financial wspieranym przez rodzinę Donalda Trumpa, zanotowała jeden z największych spadków w swojej h",
-      "published": "Sat, 28 Nov 2026 19:24:46 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Pierwsze kremy kręcił w maszynie do lodów. Dziś obraca milionami",
-      "link": "https://www.money.pl/pieniadze/pierwsze-kremy-krecil-w-maszynie-do-lodow-dzis-obraca-milionami-7354539542595584v.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/wptv-upload-api.wphcdn.cloud/668f4caf-b3a1-4900-9887-fb031476d4aa.png\" width=\"308\" /> Zenon Ziaja, założyciel marki Ziaja, zaczynał na początku lat&nbsp;90. bez kapitału, z 15-litrowym kociołkiem do lodów kupionym ze złomu z demobilu. Dziś jego firma ma ponad 500 mln zł przychodów rocznie, a jego majątek wyceniany jest na 1,65 mld zł. Zobacz fragment \"Biznes Klasy",
-      "published": "Sat, 28 Nov 2026 16:27:41 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Dolar na wielomiesięcznych maksimach. Kiedy skończy się rajd amerykańskiej waluty?",
-      "link": "https://comparic.pl/dolar-na-wielomiesiecznych-maksimach-kiedy-skonczy-sie-rajd-amerykanskiej-waluty/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/10/freepik-USD-dolar-dollar-11-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Kurs dolara amerykańskiego oscyluje na wielomiesięcznych maksimach, a ekonomiści Societe Generale zakładają, że amerykański bank centralny podniesie stopy proce",
-      "published": "Sat, 28 Nov 2026 15:39:18 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Kurs dolara rośnie przed decyzjami Fed i EBC. Czy USD/PLN przetestuje 4,10 zł?",
-      "link": "https://comparic.pl/kurs-dolara-rosnie-przed-decyzjami-fed-i-ebc-czy-usd-pln-przetestuje-410-zl/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/08/freepik-usd-dolar-dollar-1-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Dolar kończy tydzień w lepszej formie, niż mógłby sugerować powrót apetytu na ryzyko na Wall Street. Amerykańska waluta zyskała zarówno wobec euro, jak i złotego",
-      "published": "Sat, 28 Nov 2026 14:25:23 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Weto prezydenta w sprawie podatków. Jedni przedsiębiorcy odetchną, inni stracą",
-      "link": "https://www.money.pl/biznes/weto-prezydenta-w-sprawie-podatkow-jedni-przedsiebiorcy-odetchna-inni-straca-7355874838149216a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/731cefc3-ef54-4b17-b7b3-640d9b602f61\" width=\"308\" /> Prezydent Karol Nawrocki zawetował zmiany w PIT, CIT i ryczałcie, a rząd zapowiada próbę odrzucenia weta. Ekspertka IFIRMA.PL wskazuje, że to ulga dla największych firm i części ryczałtowców, ale strata dla przedsiębiorców liczących na niższy PIT.",
-      "published": "Sat, 28 Nov 2026 13:14:31 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Akcje Rheinmetall: nowa prognoza na 2030 rok. Co dalej z kursem?",
-      "link": "https://comparic.pl/akcje-rheinmetall-nowa-prognoza-na-2030-rok-co-dalej-z-kursem/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/01/freepik-hossa-bull-byk-wzrost-7-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Rheinmetall ponownie przyciągają uwagę inwestorów, a wszystko za sprawą zaskakująco pozytywnej reakcji rynku na obniżenie prognoz finansowych do 2030 ",
-      "published": "Sat, 28 Nov 2026 13:06:40 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Prezydent zawetował, w sieci zawrzało. Spór o to, kto stracił na braku podpisu pod ustawą",
-      "link": "https://www.money.pl/podatki/prezydent-zawetowal-w-sieci-zawrzalo-spor-o-to-kto-stracil-na-braku-podpisu-pod-ustawa-7355867439544416a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/8cab5d27-dbdf-49c8-87c7-9b1c6f87d0b3\" width=\"308\" /> Prezydent Karol Nawrocki zawetował ustawę z nowym progiem i stawką PIT oraz wyższym CIT dla największych firm. Rząd zapowiada próbę odrzucenia weta, a w sieci zaroiło się od sporów o to, kto w zasadzie na braku podpisu traci. Z wyliczeń Grant Thornton wynika, że na zmiana",
-      "published": "Sat, 28 Nov 2026 12:44:33 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Rynek nieruchomości komercyjnych w USA hamuje. Aktywność spadła o 14% po skoku rentowności powyżej 5%",
-      "link": "https://comparic.pl/rynek-nieruchomosci-komercyjnych-w-usa-hamuje-aktywnosc-spadla-o-14-po-skoku-rentownosci-powyzej-5/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/freepik-rynek-nieruchomosci-sprzedaz-domow-dom-house-home-budownictwo-budowlanka-deweloper-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Rynek nieruchomości komercyjnych w USA zaczyna płacić za wyższe stopy procentowe. Indeks aktywno",
-      "published": "Sat, 28 Nov 2026 12:36:28 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Burza po decyzji Nawrockiego. Będzie ruch rządu",
-      "link": "https://www.money.pl/finanse/weto-prezydenta-ws-zmian-w-podatkach-bedzie-reakcja-rzadu-7355851989076128a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/5ced6279-17af-4f88-af98-061766a17c84\" width=\"308\" /> Rządząca koalicja nie zamierza się poddać – rzecznik rządu Adam Szłapka zapowiedział na antenie Polsat News próbę odrzucenia prezydenckiego weta do ustawy podatkowej. Przepisy przewidywały m.in. nową stawkę PIT, zmianę progów podatkowych oraz wyższy CIT dla największych f",
-      "published": "Sat, 28 Nov 2026 11:48:37 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "NTT System, Modivo, PKP Cargo – sezon wyników na GPW jeszcze się nie kończy. Ponad 30 raportów w jednym dniu",
-      "link": "https://comparic.pl/ntt-system-modivo-pkp-cargo-sezon-wynikow-na-gpw-jeszcze-sie-nie-konczy-ponad-30-raportow-w-jednym-dniu/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/kalendarz-gpw-AI-3244234-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Piątek 27 listopada przyniósł kilka istotnych publikacji finansowych, a szczególnie interesująco wyglądały wyniki Modivo, które przy wzroście przychodów zanotował",
-      "published": "Sat, 28 Nov 2026 08:47:31 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Kto kupuje akcje na GPW, a kto realizuje zyski? 5 spółek i ważne transakcje insiderów",
-      "link": "https://comparic.pl/kto-kupuje-akcje-na-gpw-a-kto-realizuje-zyski-5-spolek-i-wazne-transakcje-insiderow/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/09/insiderzy-inside-gpw-AI-32424-freepik-fdsdfsdf-cc-345345-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Największym bezpośrednio zweryfikowanym zakupem akcji przez osobę z zarządu był ruch Remigiusza Brzezińskiego, prezesa Kancelarii ",
-      "published": "Sat, 28 Nov 2026 08:17:27 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Co wydarzyło się na GPW? Najciekawsze komunikaty spółek z ostatnich 5 dni: Bumech Defense, CD Projekt, Synektik, PGE, Wielton",
-      "link": "https://comparic.pl/co-wydarzylo-sie-na-gpw-najciekawsze-komunikaty-spolek-z-ostatnich-5-dni-bumech-defense-cd-projekt-synektik-pge-wielton/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/najnowsze-komunikaty-AI-2342355-gpw-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Ostatni tydzień listopada przyniósł kilka informacji, które mogą mieć znaczenie dla wyceny i dalszych perspektyw spółek z GPW. Synektik podpisał kontra",
-      "published": "Sat, 28 Nov 2026 07:47:53 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ostrzega przed szokiem emerytalnym. \"To nie oznacza, że ZUS się wali\"",
-      "link": "https://www.money.pl/finanse/ostrzega-przed-szokiem-emerytalnym-to-nie-oznacza-ze-zus-sie-wali-7355468335483040a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/1eb811e2-d9be-4f16-be42-674a67d96e50\" width=\"308\" /> – Seniorzy nie są już dzisiaj grupą najbardziej narażoną na wykluczenie. W tej chwili taką grupą są osoby młode, wkraczające w dorosłość – mówi money.pl dr Tomasz Lasocki, ekspert ds. zabezpieczenia społecznego. Nasz rozmówca punktuje błędy polskiego systemu emerytalnego,",
-      "published": "Sat, 28 Nov 2026 05:43:33 +0100",
-      "source": "Money.pl",
-      "category": "pl"
     },
     {
       "title": "International first class is over for U.S. airlines. Enter the mega business-class cabin",
@@ -434,67 +98,643 @@
       "category": "us"
     },
     {
-      "title": "Trump dostał piłkarskiego Nobla. FIFA właśnie zorientowała się, że to trochę wstyd",
-      "link": "https://www.bankier.pl/wiadomosc/Trump-dostal-pilkarskiego-Nobla-FIFA-wlasnie-zorientowala-sie-ze-to-troche-wstyd-9237100.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/0/5/c076299f31f33d-948-568-207-116-2629-1577.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Kiedy Norweski Komitet Noblowski nie docenił Donalda Trumpa, z odsieczą ruszył Gianni Infantino, wymyślając na poczekaniu Pokojową Nagrodę FIFA. Teraz światowa federacja po c",
-      "published": "Mon, 30 Nov 2026 08:20:00 +0100",
+      "title": "Wzrosty na Wall Street. Nasdaq dotarł do linii korekty",
+      "link": "https://www.bankier.pl/wiadomosc/Wzrosty-na-Wall-Street-Nasdaq-dotarl-do-linii-korekty-9237797.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/0/e/b10e0629d66bfc-948-568-0-59-3000-1799.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Poniedziałkowa sesja na Wall Street przyniosła wzrosty głównych indeksów. W centrum uwagi pozostają spółki związane ze sztuczną inteligencją. W skali całego miesiąca inwestorzy ",
+      "published": "Mon, 30 Nov 2026 22:12:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "Rząd nie odpuszcza w sprawie progów podatkowych. Domański zapowiada kolejne projekty",
-      "link": "https://www.bankier.pl/wiadomosc/Rzad-nie-odpuszcza-w-sprawie-progow-podatkowych-Domanski-zapowiada-kolejne-projekty-9237113.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/c/0/5fe8e4c342327f-948-568-0-0-4208-2524.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Wicepremier Andrzej Domański zapowiedział w Radiu Zet, że rząd powróci do projektów ustaw podnoszących progi podatkowe.</p>",
-      "published": "Mon, 30 Nov 2026 08:14:00 +0100",
+      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+      "published": "Mon, 30 Nov 2026 22:08:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+      "published": "Mon, 30 Nov 2026 22:00:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "summary": "The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 79% gain.",
+      "published": "Mon, 30 Nov 2026 21:56:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+      "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+      "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
+      "published": "Mon, 30 Nov 2026 21:50:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+      "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&amp;P 500 trading below its 200-day moving average is not one of them.",
+      "published": "Mon, 30 Nov 2026 21:48:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+      "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+      "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+      "published": "Mon, 30 Nov 2026 21:36:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+      "published": "Mon, 30 Nov 2026 21:30:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond",
+      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "published": "Mon, 30 Nov 2026 21:27:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
+      "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+      "summary": "Elon Musk doesn’t have majority voting control of Tesla, but he likely would gain control over a combined entity, analysts say.",
+      "published": "Mon, 30 Nov 2026 21:19:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Bloom Energy’s stock could more than double from here, this analyst says",
+      "link": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
+      "summary": "More regulation is not necessarily a negative for Bloom, according to UBS.",
+      "published": "Mon, 30 Nov 2026 21:17:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+      "published": "Mon, 30 Nov 2026 20:58:36 GMT",
+      "source": "CNBC",
+      "category": "us"
+    },
+    {
+      "title": "Bitmine kupuje kolejne Ethereum. Tom Lee ostrzega przed zagrożeniem ze strony AI",
+      "link": "https://comparic.pl/bitmine-kupuje-kolejne-ethereum-tom-lee-ostrzega-przed-zagrozeniem-ze-strony-ai/",
+      "summary": "<p><img alt=\"Ethereum\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/AI-Ethereum-ETH-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Amerykańska spółka Bitmine Immersion Technologies kontynuuje strategię systematycznego gromadzenia Ethereum, dokupując kolejne 7640 ETH. Jej łączne zasoby tej kr",
+      "published": "Mon, 30 Nov 2026 20:51:13 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Odszkodowania z OC wzrosły dwucyfrowo. Polisy mogą zdrożeć",
+      "link": "https://businessinsider.com.pl/gospodarka/ubezpieczenia-komunikacyjne-w-polsce-wyplaty-rosna-ceny-polis-tez-pojda-w-gore/by3xf8l",
+      "summary": "Ubezpieczyciele w Polsce odnotowali duży wzrost wartości wypłaconych odszkodowań z tytułu ubezpieczeń komunikacyjnych. Branża zarejestrowała także większą liczbę zgłoszonych szkód oraz polis w porównaniu z poprzednim rokiem. To skończy się prawdopodobnie podwyżkami cen polis.",
+      "published": "Mon, 30 Nov 2026 20:28:52 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Tak narodził się gigant wart biliony. ChatGPT kończy cztery lata",
+      "link": "https://www.bankier.pl/wiadomosc/Tak-narodzil-sie-gigant-wart-biliony-ChatGPT-konczy-cztery-lata-9237364.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/d/5/0b17ba2ec5fc1d-948-568-75-44-2925-1754.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />ChatGPT, pierwszy powszechnie dostępny asystent sztucznej inteligencji, zadebiutował 30 listopada 2022 r. Cztery lata później narzędzie amerykańskiej firmy OpenAI pozostaje lid",
+      "published": "Mon, 30 Nov 2026 20:06:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "NTT System mocno spadnie, Wasko poprawi rekord, Modivo powyżej 140 zł, KGHM kształtuje dołek – to wydarzy się dzisiaj na GPW",
-      "link": "https://comparic.pl/ntt-system-mocno-spadnie-wasko-poprawi-rekord-modivo-powyzej-140-zl-kghm-ksztaltuje-dolek-to-wydarzy-sie-dzisiaj-na-gpw/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/Dzisiejsze-wydarzenia-na-GPW_converted-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Cztery spółki GPW, cztery zupełnie różne historie i potencjalnie bardzo duże ruchy kursów. NTT System, po tegorocznym wzroście przekraczającym 300%,",
-      "published": "Mon, 30 Nov 2026 07:51:39 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Połowa rodzin straci 800+? Ekonomiści biją na alarm i wzywają do ostrych cięć",
-      "link": "https://www.bankier.pl/wiadomosc/Polowa-rodzin-straci-800-Ekonomisci-bija-na-alarm-i-wzywaja-do-ostrych-ciec-9237093.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/c/f/7c0687b78a049b-948-568-0-0-950-570.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Koniec 800+ dla wszystkich? Ekonomiści apelują o wprowadzenie kryterium dochodowego, które pozbawiłoby świadczenia od 40 do 50 proc. rodzin, które je obecnie pobierają - radzą ekon",
-      "published": "Mon, 30 Nov 2026 07:45:00 +0100",
+      "title": "„Economist” wskazuje dwa wstrząsy 2027 roku. Świat czekają turbulencje",
+      "link": "https://www.bankier.pl/wiadomosc/Economist-wskazuje-dwa-wstrzasy-2027-roku-Swiat-czekaja-turbulencje-9237738.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/f/d/3142671eb4d5b0-948-568-240-0-3600-2159.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Wydarzenia z końca 2026 roku pozwalają zakładać, że rok następny zdefiniują dwa zjawiska - rozwój sztucznej inteligencji (AI) i dezintegracja trumpowskiego ruchu MAGA po porażc",
+      "published": "Mon, 30 Nov 2026 19:50:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "Akcje Orlen pod presją 5 czynników. Czy odbicie okaże się tylko korektą?",
-      "link": "https://comparic.pl/akcje-orlen-pod-presja-5-czynnikow-czy-odbicie-okaze-sie-tylko-korekta/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/Orlen-24545-AI-45454cc-454545-freepik-454545-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Orlenu rosły podczas piątkowej sesji o 2,1%, kontynuując odbicie po wcześniejszej przecenie. W ciągu zaledwie trzech sesji kurs zyskał",
-      "published": "Mon, 30 Nov 2026 07:44:37 +0000",
+      "title": "Strategy i Strive ponownie kupują Bitcoina. Firmy zainwestowały niemal 75 mln USD",
+      "link": "https://comparic.pl/strategy-i-strive-ponownie-kupuja-bitcoina-firmy-zainwestowaly-niemal-75-mln-usd/",
+      "summary": "<p><img alt=\"Michael Saylor Strategy\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/10/AI-Bitcoin-Michael-Saylor-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Amerykańskie spółki Strategy i Strive nie rezygnują z akumulacji Bitcoina, mimo głębokiej przeceny kryptowalut. Z najnowszych dokumentów z",
+      "published": "Mon, 30 Nov 2026 19:41:26 +0000",
       "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "JSW wystrzeliła o 20% w 3 dni po 43% katastrofie. Short squeeze napędza odbicie – czas na ważny sprawdzian siły kupujących",
-      "link": "https://comparic.pl/jsw-wystrzelila-o-20-w-3-dni-po-43-katastrofie-short-squeeze-napedza-odbicie-czas-na-wazny-sprawdzian-sily-kupujacych/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/jsw-cc-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje JSW wzrosły podczas piątkowej sesji o 2,78%, kontynuując bardzo mocne odbicie po wcześniejszej wyprzedaży. W ciągu zaledwie trzech sesji notowania zyskały blisko 20%, a inwes",
-      "published": "Mon, 30 Nov 2026 07:37:18 +0000",
-      "source": "Comparic.pl",
+      "title": "Wybory w Hiszpanii pomogą w uzbrojeniu polskiej armii. Kosiniak-Kamysz o tankowcach",
+      "link": "https://businessinsider.com.pl/gospodarka/wynik-wyborow-w-hiszpanii-ma-znaczenie-dla-polski-wladyslaw-kosiniak-kamysz-o-zakupie/wkvcy82",
+      "summary": "Wicepremier i minister obrony narodowej Władysław Kosiniak-Kamysz jest przekonany, że niedawne zwycięstwo wyborcze Partii Ludowej w Hiszpanii przyśpieszy wspólny projekt wojskowy obu krajów samolotów do tankowania w powietrzu. Nowa sytuacja polityczna w Madrycie ma według niego stworzyć korzystniejsze warunki dla finalizacji zakupu.",
+      "published": "Mon, 30 Nov 2026 19:36:19 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Świńska nerka pomogła NanoGroup. Kurs akcji polskiej firmy wystrzelił",
+      "link": "https://www.money.pl/gielda/swinska-nerka-pomogla-nanogroup-kurs-akcji-polskiej-firmy-wystrzelil-7356673574586464a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/dc3a8aa2-0231-4c12-a723-402200c3e6d3\" width=\"308\" /> NanoGroup poinformowała o udanym przeszczepie świńskiej nerki przechowywanej w systemie NanOX. Po publikacji informacji akcje biotechnologicznej polskiej spółki drożały podczas sesji nawet o 20 proc. – informuje \"Puls Biznesu\". Technologia daje bowiem szanse na lepsze prz",
+      "published": "Mon, 30 Nov 2026 19:35:08 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "Notowania złota odbijają. Co zrobią dane z rynku pracy USA?",
-      "link": "https://comparic.pl/notowania-zlota-odbijaja-co-zrobia-dane-z-rynku-pracy-usa/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/01/freepik-wzrost-growth-hossa-up-bull-market-stock-chart-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Złoto wraca do wzrostów i ponownie zbliża się do poziomu 3700 dolarów za uncję, ale dalszy kierunek notowań może zależeć od najbliższ",
-      "published": "Mon, 30 Nov 2026 07:22:24 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Oszustwa na BLIK na wielką skalę. 19-latek usłyszał 118 zarzutów",
-      "link": "https://www.bankier.pl/wiadomosc/Oszustwa-na-BLIK-na-wielka-skale-19-latek-uslyszal-118-zarzutow-9237083.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/b/2/85e6bda363280f-948-568-3-72-1180-708.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />19-letni mężczyzna został aresztowany tymczasowo pod zarzutem kierowanie zorganizowaną grupą przestępczą zajmującą się oszustwami z wykorzystaniem kodów BLIK oraz praniem pienięd",
-      "published": "Mon, 30 Nov 2026 07:10:00 +0100",
+      "title": "Polskie uzbrojenie z kredytem w pakiecie. Rząd szykuje nowy model eksportu",
+      "link": "https://www.bankier.pl/wiadomosc/Polskie-uzbrojenie-z-kredytem-w-pakiecie-Rzad-szykuje-nowy-model-eksportu-9237713.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/2/b/fe733f1e76bfef-948-568-10-153-2037-1222.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Wiceminister aktywów państwowych Konrad Gołota przekazał w poniedziałek, że trwają prace nad modelem, w którym kupującym polskie uzbrojenie byłby oferowany kredyt na ten zakup",
+      "published": "Mon, 30 Nov 2026 19:20:00 +0100",
       "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Niepokojące sygnały z rynku pelletu. Ministerstwo zleciło kontrolę",
+      "link": "https://businessinsider.com.pl/gospodarka/ministerstwo-energii-reaguje-na-wzrost-cen-pelletu-uruchomiono-kontrole/m37myxn",
+      "summary": "Ministerstwo Energii po raz drugi w tym roku skierowało do Urzędu Ochrony Konkurencji i Konsumentów prośbę o zbadanie sytuacji na rynku pelletu drzewnego. O problemie rosnących cen tego stałego paliwa poinformował ministerstwo Rzecznik Praw Obywatelskich.",
+      "published": "Mon, 30 Nov 2026 19:04:32 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "ZUS szykuje zmiany dla milionów Polaków. Chodzi o składki, renty i emerytury",
+      "link": "https://www.bankier.pl/wiadomosc/ZUS-szykuje-zmiany-dla-milionow-Polakow-Chodzi-o-skladki-renty-i-emerytury-9237684.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/8/f/25b78cc6caa966-948-568-210-315-2597-1558.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Zwiększenie ochrony płatników składek, usprawnienie działalności ZUS oraz wzmocnienie procesu cyfryzacji usług - to główne cele projektu ustawy o systemie ubezpieczeń społecz",
+      "published": "Mon, 30 Nov 2026 18:58:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "To ma uchronić Polskę przed wojną. Generał Kukuła przedstawi plan",
+      "link": "https://www.bankier.pl/wiadomosc/To-ma-uchronic-Polske-przed-wojna-General-Kukula-przedstawi-plan-9237488.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/3/0/ee8620e95ca777-948-568-520-110-3480-2087.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Szef Sztabu Generalnego gen. Wiesław Kukuła przedstawi we wtorek Strategię Zwycięstwa Sztabu Generalnego WP. Za nadrzędne działania - jak informują wojskowi - uznano w niej o",
+      "published": "Mon, 30 Nov 2026 18:51:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Przełomowy wyrok po lockdownach. Państwo zapłaci przedsiębiorcom za straty i utracone zyski",
+      "link": "https://www.bankier.pl/wiadomosc/Przelomowy-wyrok-po-lockdownach-Panstwo-zaplaci-przedsiebiorcom-za-straty-i-utracone-zyski-9237701.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/c/4/cb990c864cdc2e-755-452-27-172-755-452.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />315 przedsiębiorców z branży gastronomicznej wygrało w pierwszej instancji proces przeciwko Skarbowi Państwa dotyczący pandemicznych lockdownów. Sąd Okręgowy w Warszawie uznał, ",
+      "published": "Mon, 30 Nov 2026 18:50:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Król Karol III i renowacja. Wieś w Transylwanii stała się turystycznym hitem",
+      "link": "https://businessinsider.com.pl/lifestyle/krol-karol-iii-i-renowacja-viscri-wies-ktora-stala-sie-turystycznym-hitem/z5gtnvj",
+      "summary": "Transylwańska wioska, zagrożona wymarciem po odejściu Sasów w latach 90. XX wieku, stała się jednym z najpopularniejszych miejsc turystycznych w Rumunii. Opuszczone domy zostały odrestaurowane, a miasteczko przyciągnęło 70 tys. turystów.",
+      "published": "Mon, 30 Nov 2026 18:37:15 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Rozczarowani wetem prezydenta. \"Decyzję oceniam jednoznacznie źle\"",
+      "link": "https://www.money.pl/podatki/rozczarowani-wetem-prezydenta-decyzje-oceniam-jednoznacznie-zle-7356621146155168a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/d59fc702-13f4-4665-b0da-21c10a4e8406\" width=\"308\" /> Decyzja prezydenta Karola Nawrockiego o zawetowaniu ustawy podatkowej rządu zaskoczyła przewodniczącego OPZZ. – To nie była całościowa reforma systemu, ale mogła być ona pierwszym krokiem w kierunku jego większej sprawiedliwości i progresji podatkowej – mówi w rozmowie z ",
+      "published": "Mon, 30 Nov 2026 18:17:42 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Program CPN droższy, niż zakładał resort finansów. Podano kwotę",
+      "link": "https://businessinsider.com.pl/gospodarka/obnizka-cen-paliw-w-cpn-kosztuje-wiecej-ministerstwo-ujawnia-szczegoly/nkj2j4h",
+      "summary": "Program obniżający ceny paliw na stacjach benzynowych pochłonie z budżetu państwa znacznie więcej środków niż początkowo zakładano. Różnica wyniesie około 500 mln zł. Rząd planuje wprowadzenie podatku od koncernów paliwowych, który ma częściowo pokryć większe wydatki.",
+      "published": "Mon, 30 Nov 2026 18:07:31 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Przegląd dnia Comparic.pl: Z 45% nad średnią do 20% pod nią. Czy złoto właśnie złapało dno?",
+      "link": "https://comparic.pl/z-45-nad-srednia-do-20-pod-nia-czy-zloto-wlasnie-zlapalo-dno/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/03/freepik-wzrost-chart-wykres-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Złoto odbiło się od najniższego poziomu od 15 miesięcy. W piątek kruszec podrożał o 2,46% do 3 654 USD za uncję, a cały tydzień zakończył wzrostem o 1,5%. Ole H",
+      "published": "Mon, 30 Nov 2026 17:38:41 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Nawet 99 tys. zł kary. Kościół zmienia maksimum od stycznia",
+      "link": "https://businessinsider.com.pl/gospodarka/koscielne-kary-finansowe-w-polsce-nowe-stawki-od-przyszlego-roku/h65nl5k",
+      "summary": "Kościelne kary finansowe, przywrócone po zmianach w Kodeksie prawa kanonicznego, od marca mogą obejmować duchownych i osoby świeckie związane z Kościołem w Polsce. Od nowego roku stawki wzrosną, bo Episkopat powiązał je z minimalnym wynagrodzeniem.",
+      "published": "Mon, 30 Nov 2026 17:29:32 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Inwestorzy wycofali 5,5 mld USD z ETF-ów na Bitcoina. To najgorszy miesiąc w historii",
+      "link": "https://comparic.pl/inwestorzy-wycofali-55-mld-usd-z-etf-ow-na-bitcoina-to-najgorszy-miesiac-w-historii/",
+      "summary": "<p><img alt=\"bitcoin\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/freepik-BTC-Bitcoin-17-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Amerykańskie spotowe ETF-y na Bitcoina mają za sobą najgorszy miesiąc od debiutu w styczniu 2024 roku. W listopadzie inwestorzy wycofali z nich około 5,5 mld",
+      "published": "Mon, 30 Nov 2026 17:22:39 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Akcje Action biją historyczne szczyty po wynikach! Od początku roku wzrosły o ponad 100%",
+      "link": "https://comparic.pl/akcje-action-bija-historyczne-szczyty-po-wynikach-od-poczatku-roku-wzrosly-o-ponad-100-30-11-2026/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/08/hossa-wyniki-AI-23423523235-freepik-cc-345325235-10-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Kurs Action S.A. kontynuuje spektakularny rajd, ustanawiając dziś nowe historyczne maksimum powyżej 65 zł. Co więcej, od początku roku ",
+      "published": "Mon, 30 Nov 2026 17:14:21 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "ASBIS z rekordowym październikiem i nową umową ASUS w Rumunii",
+      "link": "https://comparic.pl/kurs-asbis-odbija-w-gore-co-stoi-za-wzrostem-o-prawie-3/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/Asbis-AI-43545_converted-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje ASBIS drożeją w poniedziałek o 2,96%, do 152,9 zł, a odbicie z poprzedniego tygodnia wspierają lepsze nastroje wokół spółek związanych ze sztuczną inteligen",
+      "published": "Mon, 30 Nov 2026 17:08:24 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Weto ustawy praworządnościowej. „Nie ma neo- ani paleosędziów”",
+      "link": "https://www.bankier.pl/wiadomosc/Weto-ustawy-praworzadnosciowej-Nie-ma-neo-ani-paleosedziow-9237572.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/a/5/48622c582df6ea-948-568-390-0-3610-2165.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Prezydent Karol Nawrocki zawetował w poniedziałek tzw. ustawę praworządnościową; ministerstwo sprawiedliwości wskazywało, że miała ona uporządkować status sędziów powołanych w ",
+      "published": "Mon, 30 Nov 2026 17:05:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Ponad miliard dolarów obrotu na GPW. Akcje Allegro, KGHM i PKO najchętniej handlowane",
+      "link": "https://www.bankier.pl/wiadomosc/Ponad-miliard-dolarow-obrotu-na-GPW-Akcje-Allegro-KGHM-i-PKO-najchetniej-handlowane-9237562.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/6/8/f8b8b8b318b286-948-568-0-130-4000-2399.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Poniedziałkowa sesja na GPW zakończyła się wzrostami, choć w drugiej połowie dnia skala porannego optymizmu wyraźnie wyhamowała. Główne warszawskie indeksy zanotowały trzeci wz",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Karol Nawrocki czy rząd? Kto ma rację w sporze o reformę PIT [ANALIZA]",
+      "link": "https://businessinsider.com.pl/prawo/podatki/reforma-pit-zablokowana-przez-prezydenta-weryfikujemy-argumenty-obu-stron/rxttel1",
+      "summary": "Prezydent Karol Nawrocki nie zgodził się z rządem w sprawie reformy PIT. Premier Donald Tusk i minister Andrzej Domański przekonywali, że to zmiany korzystne dla ludzi — nauczycieli, pielęgniarek, urzędników. Weto wywołało burzę i falę komentarzy. Kto ma rację w tym sporze? Wyjaśniamy i weryfikujemy twierdzenia polityków.",
+      "published": "Mon, 30 Nov 2026 16:58:18 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Prezydent zablokował zmiany w prawie aborcyjnym. Jest weto",
+      "link": "https://www.bankier.pl/wiadomosc/Prezydent-zablokowal-zmiany-w-prawie-aborcyjnym-Jest-weto-9237532.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/2/9/f8de450b784707-948-568-0-83-4748-2848.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Prezydent Karol Nawrocki zawetował ustawę dopuszczającą aborcję w przypadku ciężkiej wady płodu. Możliwość aborcji w takim przypadku została wykluczona w wyniku orzeczenia Trybu",
+      "published": "Mon, 30 Nov 2026 16:48:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "DataWalk traci kolejne 24% w 8 dni! DM BOŚ obniża wycenę, a potencjał odbicia niemal wyparował",
+      "link": "https://comparic.pl/datawalk-traci-kolejne-24-w-8-dni-dm-bos-obniza-wycene-a-potencjal-odbicia-niemal-wyparowal/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/datawalk-AI-3244-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>DataWalk traci kolejne 24% w ciągu zaledwie ośmiu dni, a najnowsza rekomendacja DM BOŚ nie daje inwestorom wielu powodów do optymizmu. Analitycy obniżyli cenę docelową ak",
+      "published": "Mon, 30 Nov 2026 16:47:41 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Iran przejął Starlinki od USA. „To nasz legalny łup”",
+      "link": "https://www.bankier.pl/wiadomosc/Iran-przejal-Starlinki-od-USA-To-nasz-legalny-lup-9237524.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/8/d/51c3e67d66931a-948-568-20-120-3980-2387.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Rzecznik ministerstwa spraw zagranicznych Iranu Esmail Baghei oświadczył w poniedziałek, że terminale satelitarne Starlink, wysłane przez Waszyngton na Bliski Wschód w celu „w",
+      "published": "Mon, 30 Nov 2026 16:34:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "PKP Cargo tonie w stratach! Ponad 254 mln zł na minusie, a kurs przy historycznych minimach",
+      "link": "https://comparic.pl/pkp-cargo-tonie-w-stratach-ponad-254-mln-zl-na-minusie-a-kurs-przy-historycznych-minimach/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/01/freepik-spadek-krach-crisis-kryzys-panika-bessa-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>PKP Cargo opublikowało wyniki za III kwartał 2026 r., które pokazują skalę problemów finansowych przewoźnika. Strata netto przypisana akcjo",
+      "published": "Mon, 30 Nov 2026 16:17:39 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Minister Balczun o przejęciu TVN: mamy na to 90 dni. Decyzja możliwa w styczniu",
+      "link": "https://businessinsider.com.pl/biznes/wojciech-balczun-o-weryfikacji-sprzedazy-tvn-podal-termin-decyzji/kcds3he",
+      "summary": "Ministerstwo Aktywów Państwowych weryfikuje przejęcie stacji TVN przez Paramount Skydance. Minister może podjąć decyzję w styczniu 2025 r., a resort zwrócił się już do kupującego o uzupełniające dane.",
+      "published": "Mon, 30 Nov 2026 16:13:19 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Rosyjski miliarder ma udziały w Tetherze warte miliardy dolarów. „Financial Times” ujawnia szczegóły",
+      "link": "https://comparic.pl/rosyjski-miliarder-ma-udzialy-w-tetherze-warte-miliardy-dolarow-financial-times-ujawnia-szczegoly/",
+      "summary": "<p><img alt=\"Tether\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/AI-Tether-USDT-stablecoin-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Rosyjski inwestor Witalij Bezrodnych jest właścicielem udziałów w Tetherze, emitencie największego stablecoina na świecie, o wartości kilku miliardów dolar",
+      "published": "Mon, 30 Nov 2026 16:12:29 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "100 tys. mieszkań rocznie i kredyty na 2,5%! Tak PiS chce zmienić polski rynek nieruchomości",
+      "link": "https://comparic.pl/100-tys-mieszkan-rocznie-i-kredyty-na-25-tak-pis-chce-zmienic-polski-rynek-nieruchomosci/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/03/freepik-dom-home-housa-nieruchomosci-mieszkanie-wynajem-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Prawo i Sprawiedliwość przedstawiło nową propozycję, która może wywołać poważną dyskusję na polskim rynku nieruchomości. Podczas kon",
+      "published": "Mon, 30 Nov 2026 16:10:22 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Historyczny sukces polskiej technologii. Kurs wystrzelił o 27%, obroty najwyższe od 580 dni",
+      "link": "https://comparic.pl/historyczny-sukces-polskiej-technologii-kurs-wystrzelil-o-27-obroty-najwyzsze-od-580-dni/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/10/rekomendacje-top-reko-hossa-AI-gpw-cc-freepik-324525-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>NanoGroup ogłosiła sukces pierwszej autotransplantacji nerki z wykorzystaniem płynu NanOX 4 Kidney, opracowanego przez spółkę zależną ",
+      "published": "Mon, 30 Nov 2026 16:08:36 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Gra o bankowe bonusy. Ponad 1000 zł w czterech bankach i wysokie stawki na depozytach",
+      "link": "https://www.bankier.pl/wiadomosc/Premia-i-wysoka-stawka-na-koncie-oszczednosciowym-Takich-ofert-nie-brakuje-9226888.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/a/4/85f276f368b93a-948-568-0-43-2500-1499.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Czterocyfrowa kwota na start, obrączki płatnicze i produkty oszczędnościowe z kuszącą stawką na ponad 6 proc. w skali roku. Banki intensywnie rywalizują o oszczędności Polaków, ",
+      "published": "Mon, 30 Nov 2026 16:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Zysk Torpolu o 38% poniżej prognoz, a akcje rosną o 9%. Kluczowy będzie IV kwartał",
+      "link": "https://comparic.pl/zysk-torpolu-o-38-ponizej-prognoz-a-akcje-rosna-o-9-kluczowy-bedzie-iv-kwartal/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/Torpol_-Kolejowy-wzrost-na-gieldzie-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Torpolu rosną w poniedziałek o 8,89%, do 58,8 zł, choć wyniki za III kwartał 2026 roku okazały się wyraźnie słabsze od oczekiwań rynku. Zysk nett",
+      "published": "Mon, 30 Nov 2026 15:59:17 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Ministerstwo Finansów ma potężną poduszkę finansową. Tyle pieniędzy będzie w budżecie",
+      "link": "https://www.bankier.pl/wiadomosc/Ministerstwo-Finansow-ma-potezna-poduszke-finansowa-Tyle-pieniedzy-bedzie-w-budzecie-9237465.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/5/7/a55e99b8a6892d-948-568-79-58-1100-660.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Ministerstwo Finansów szacuje, że stan środków na rachunkach budżetowych na koniec listopada wyniesie około 200 mld zł - poinformował w poniedziałek wiceminister finansów Jurand",
+      "published": "Mon, 30 Nov 2026 15:52:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Myjka ultradźwiękowa może zdziałać cuda. Każdy powinien ją mieć",
+      "link": "https://businessinsider.com.pl/myjka-ultradzwiekowa-moze-zdzialac-cuda-kazdy-powinien-ja-miec/9662hgq",
+      "summary": "Wiele przedmiotów codziennego użytku ma drobne szczeliny, których nie da się wyczyścić zwykłą szczoteczką lub ściereczką. Biżuteria, aparaty ortodontyczne, protezy, zegarki oraz końcówki szczoteczek szybko tracą świeżość i gromadzą osad. Myjka ultradźwiękowa UV Activejet AUC-198 rozwiązuje ten problem, ale wciąż bardzo mało osób korzysta z takiego rozwiązania. Urządzenie wykorzystuje ultradźwięki ",
+      "published": "Mon, 30 Nov 2026 15:33:06 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Międzynarodowa skala polskiego giganta. Z jakich rynków Orlen czerpie przychody?",
+      "link": "https://www.bankier.pl/wiadomosc/Na-jakich-rynkach-dziala-Orlen-Przychody-rosna-szybciej-w-Niemczech-niz-w-Polsce-9234156.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/d/2/ee8667b226b701-948-568-0-273-3909-2345.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Krajowy rynek pozostaje niekwestionowanymi fundamentem finansowym Grupy Orlen, jednak dynamicznie rozwijająca się obecność międzynarodowa odpowiada dziś za ponad jedną trzecią ",
+      "published": "Mon, 30 Nov 2026 15:30:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Dobre informacje dla kierowców. OPEC plus bez zgody w sprawie limitów ropy",
+      "link": "https://businessinsider.com.pl/gospodarka/kartel-opec-w-konflikcie-spor-o-limity-produkcji-ropy-uniemozliwil-porozumienie/jwzgkg7",
+      "summary": "To właściwie dobrze dla kierowców, że kartel, który reguluje ceny ropy, nie może się między sobą dogadać. Organizacja Krajów Eksportujących Ropę i jej sojusznicy nie zdołali ustalić wspólnego stanowiska dotyczącego produkcji surowca. Spór dotyczy oceny zdolności wydobywczych poszczególnych państw.",
+      "published": "Mon, 30 Nov 2026 15:29:46 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "mBank zmienia aplikację mobilną. 100 tys. klientów przetestuje nowe rozwiązania",
+      "link": "https://www.bankier.pl/wiadomosc/mBank-rusza-z-pilotazem-nowej-aplikacji-mobilnej-9237458.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/6/a/ef3285da0007a2-948-568-4-0-955-573.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />mBank zapowiada jedną z największych zmian w historii swojej aplikacji mobilnej. Już 2 grudnia ruszy pilotaż nowego rozwiązania, z którego początkowo skorzysta 100 tys. klientów. B",
+      "published": "Mon, 30 Nov 2026 15:28:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Upadek banku za oceanem. Największy w USA od ponad dwóch lat",
+      "link": "https://www.money.pl/banki/najwiekszy-upadek-banku-w-usa-od-ponad-dwoch-lat-mial-aktywa-warte-prawie-6-mld-dol-7356602541058208a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/2492c105-04a5-42c2-b4b1-d599558ecc04\" width=\"308\" /> Amerykańskie organy regulacyjne odebrały w piątek licencję United Fidelity Bank. Aktywa, depozyty i kredyty przejął First Citizens Bank, a klienci upadłej instytucji automatycznie stają się jego klientami.",
+      "published": "Mon, 30 Nov 2026 15:18:14 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Prezes BIK: z produktów consumer finance korzysta już 14 mln osób",
+      "link": "https://comparic.pl/prezes-bik-z-produktow-consumer-finance-korzysta-juz-14-mln-osob/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/Centrum-Mysli-Strategicznych-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Treść artykułu dostarczona przez Partnera w ramach współpracy komercyjnej. Według wyliczeń Biura Informacji Kredytowej (BIK), wartość rynku consumer finance s",
+      "published": "Mon, 30 Nov 2026 15:05:41 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Wyniki PlayWay poniżej oczekiwań. Zysk netto o 13% niższy od prognoz, akcje tracą 1,6%",
+      "link": "https://comparic.pl/wyniki-playway-ponizej-oczekiwan-zysk-netto-o-13-nizszy-od-prognoz-akcje-traca-16/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/Spadek-PlayWay-i-premiera-2027-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje PlayWay tanieją w poniedziałek o 1,63%, do 241 zł, po publikacji wyników za III kwartał 2026 roku, które okazały się słabsze od oczekiwań rynku. Zysk ",
+      "published": "Mon, 30 Nov 2026 15:00:14 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Mocny, solidny i naładowany nowymi funkcjami. Ten potężny grill elektryczny pozwala nawet piec ciasta",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/mocny-solidny-i-naladowany-nowymi-funkcjami-ten-potezny-grill-elektryczny-pozwala/nkgfdxs",
+      "summary": "Większość elektrycznych opiekaczy nadaje się wyłącznie do szybkich tostów, a przy grubszym kawałku mięsa albo przesusza je na wiór, albo zostawia surowe w środku. Ten potężny grill kontaktowy o mocy 2000 W sam mierzy grubość składników, podpowiada moment zdjęcia idealnie wysmażonej porcji i dzięki trybowi manualnemu otwiera pole do znacznie ambitniejszych kuchennych eksperymentów niż zwykły obiad.",
+      "published": "Mon, 30 Nov 2026 14:57:57 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kolejne problemy z bezpieczeństwem sztucznej inteligencji. Lider wciska hamulec",
+      "link": "https://businessinsider.com.pl/gospodarka/anthropic-wciska-hamulec-premiera-nowego-modelu-ai-opozniona-z-waznego-powodu/7tsx4gb",
+      "summary": "Anthropic zmienia harmonogram prac nad kolejnym modelem AI i kieruje część zespołów na projekty związane z bezpieczeństwem. Firma tłumaczy ten ruch rosnącymi obawami dotyczącymi ryzyk związanych ze sztuczną inteligencją i odporności systemów na nadużycia.",
+      "published": "Mon, 30 Nov 2026 14:44:36 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Zakaz opuszczania Unii Europejskiej. Ministerstwo szykuje nowy środek zapobiegawczy",
+      "link": "https://www.bankier.pl/wiadomosc/Zakaz-opuszczania-Unii-Europejskiej-Ministerstwo-szykuje-nowy-srodek-zapobiegawczy-9237384.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/6/2/c24ae52ea18a5c-945-560-0-250-4000-2399.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Wprowadzenie do Kodeksu postępowania karnego środka zapobiegawczego w postaci zakazu opuszczania terytorium Unii Europejskiej proponuje Ministerstwo Sprawiedliwości w przygotow",
+      "published": "Mon, 30 Nov 2026 14:42:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Golarka Philipsa będzie hitem pod choinkę dla mężczyzn. Warto ją kupić",
+      "link": "https://businessinsider.com.pl/golarka-philipsa-bedzie-hitem-pod-choinke-dla-mezczyzn-warto-ja-kupic/29qgvzw",
+      "summary": "Golarka elektryczna Philips Skin Protect X5006/00 z serii 5000X to idealny prezent dla męża, taty lub brata. Wyróżnia się dokładnym goleniem z wysoką ochroną wrażliwej skóry. Użytkownicy chwalą go też za powłokę SkinGlide ze 100 tysiącami mikrokoralików, ruchomą głowicę 360 stopni oraz 27 ostrzy ComfortCut z hipoalergicznej stali chirurgicznej. Golarka działa na mokro i na sucho, szybko się ładuje",
+      "published": "Mon, 30 Nov 2026 14:29:48 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Seria strat spółki energetycznej rodziny Solorzów. Koniec ery węgla kosztuje",
+      "link": "https://businessinsider.com.pl/gielda/ceny-pradu-bija-rekordy-a-firma-solorzow-notuje-kolejne-straty-masowe-zwolnienia/f0qlxgg",
+      "summary": "Ceny prądu mamy w Polsce wysokie, jedne z najwyższych w Europie, a prawdopodobnie i na świecie, bo Europa jest najdroższa pod tym względem. Większość producentów energii ma przez to wysokie zyski. Ale nie należąca do rodziny Solorzów Grupa ZE PAK. Z siedmiu ostatnich kwartałów aż sześć miała na minusie, w tym ten ostatni.",
+      "published": "Mon, 30 Nov 2026 14:19:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Rząd chce sprawdzić, czy system emerytalny wytrzyma próbę czasu",
+      "link": "https://www.bankier.pl/wiadomosc/Rzad-chce-sprawdzic-czy-system-emerytalny-wytrzyma-probe-czasu-9237344.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/c/4/69500d1890a14a-948-568-10-280-3983-2390.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Rząd planuje zastąpić dwa mechanizmy okresowej oceny systemu emerytalnego jednym przeglądem obejmującym ocenę jego stabilności finansowej, adekwatności świadczeń, wpływu zmian",
+      "published": "Mon, 30 Nov 2026 14:10:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Była żona Putina znalazła młodszego męża. Zarabia miliony na biznesie",
+      "link": "https://businessinsider.com.pl/lifestyle/byla-zona-putina-ma-miliony-tak-dzis-zyje-ludmila-putinowa/zg23jpz",
+      "summary": "Przez ponad 30 lat była żoną Władimira Putina, ale po rozwodzie szybko ułożyła sobie życie na nowo. Ludmiła, dziś posługująca się nazwiskiem Oczeretna, poślubiła biznesmena młodszego od niej o około 20 lat. Nie zniknęła też ze świata finansów. Jej nazwisko wiąże się z działalnością pożyczkową i wynajmem nieruchomości, a firmy, z którymi jest powiązana, osiągają milionowe zyski.",
+      "published": "Mon, 30 Nov 2026 14:05:04 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Polska wzięła miliardy, inni się wahają. Zaskakujący bilans programu SAFE",
+      "link": "https://www.bankier.pl/wiadomosc/Polska-wziela-miliardy-inni-sie-wahaja-Zaskakujacy-bilans-programu-SAFE-9237341.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/3/f/762b383f6d6907-948-568-7-37-2992-1795.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />O północy z poniedziałku na wtorek minie termin na składanie przez państwa członkowskie UE wniosków o dodatkowe środki z programu pożyczek na obronność SAFE. Według Komisji Euro",
+      "published": "Mon, 30 Nov 2026 14:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Kurs złotego wznawia spadki! Dolar powyżej 4,10 zł! Euro atakuje 4,47 zł",
+      "link": "https://comparic.pl/kurs-zlotego-wznawia-spadki-dolar-powyzej-410-zl-euro-atakuje-447-zl/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/ChatGPT-Image-25-maj-2026-13_31_01-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W poniedziałek, 30 listopada 2026 r. kurs złotego mocno traci, a średnie kursy walut Narodowego Banku Polskiego (NBP) kształtują się następująco: dola",
+      "published": "Mon, 30 Nov 2026 13:49:06 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Wygrał główną wygraną w loterii. Jego szczęście się odwróciło",
+      "link": "https://businessinsider.com.pl/lifestyle/wygral-milion-na-loterii-teraz-czeka-go-deportacja/wpn0je7",
+      "summary": "Wygrał milion dolarów, a mimo to wszystko stracił. Ariel Velasquez-Morales rozbił w ubiegłym tygodniu jackpot w stanowej loterii w Massachusetts. Za ok. 10 dol. kupił los, który przyniósł mu 1 mln dol. Teraz jednak jeden z najszczęśliwszych dni w jego życiu obraca się przeciwko niemu. Grozi mu deportacja.",
+      "published": "Mon, 30 Nov 2026 13:47:06 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Dolar pozostaje wyjątkowo mocny. Czy grudniowa sezonowość w końcu go osłabi?",
+      "link": "https://comparic.pl/dolar-pozostaje-wyjatkowo-mocny-czy-grudniowa-sezonowosc-w-koncu-go-oslabi/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/daniel-kostecki-cmc-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W latach 2016-2025 grudzień zazwyczaj nie sprzyjał dolarowi, za to był korzystny dla euro. Tym razem amerykańska waluta jest po znacznie silniejszym niż zwykle okresie",
+      "published": "Mon, 30 Nov 2026 13:45:40 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Wakacje składkowe. Przedsiębiorcy mogą zapłacić mniej do ZUS. Zostały ostatnie godziny",
+      "link": "https://www.money.pl/gospodarka/wakacje-skladkowe-jeszcze-w-tym-roku-ostatnie-godziny-na-wniosek-7356579066800224a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/16225ab9-0665-4909-94f4-2040b9ef17d3\" width=\"308\" /> W poniedziałek, 30 listopada mija termin, jaki mają przedsiębiorcy na złożenie wniosku o wakacje składkowe za 2026 r. Kto przegapi ten termin, straci możliwość skorzystania z tegorocznej ulgi. ZUS przypomina, że wnioski składane od grudnia będą już dotyczyły przyszłego ro",
+      "published": "Mon, 30 Nov 2026 13:43:49 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "\"Mamy czas jeszcze do północy\". Komisja Europejska o ostatniej szansie na środki SAFE",
+      "link": "https://businessinsider.com.pl/gospodarka/komisja-europejska-czeka-na-wnioski-o-srodki-z-safe-polska-liderem-programu/seq62tg",
+      "summary": "Do końca poniedziałku państwa należące do Unii Europejskiej mogą jeszcze występować o dodatkowe finansowanie z obronnego programu pożyczkowego SAFE. Komisja Europejska przekazała, że dotychczas wpłynęły trzy takie wnioski, obejmujące łącznie 4 mld euro z dostępnej puli 21,3 mld euro.",
+      "published": "Mon, 30 Nov 2026 13:38:36 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Niższa inflacja w Polsce i jastrzębi Fed pchają kurs USD/PLN w stronę 4,10 PLN",
+      "link": "https://comparic.pl/nizsza-inflacja-w-polsce-i-jastrzebi-fed-pchaja-kurs-usd-pln-w-strone-410-pln/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/08/freepik-pln-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Amerykańska waluta kończy listopad z potężnym impetem, zbliżając się do najwyższych poziomów od dwudziestu miesięcy na szerokim rynku. Połączenie euforii wokół sektora sztuczne",
+      "published": "Mon, 30 Nov 2026 13:37:32 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Jeden podatek dla wszystkich? Wrócił pomysł sprzed lat",
+      "link": "https://www.money.pl/podatki/jeden-podatek-dla-wszystkich-juz-raz-prawica-probowala-7356581655177312a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/ac279eac-bd46-4491-a3db-ee78bb6f757d\" width=\"308\" /> Jedna danina zamiast PIT i składek ZUS oraz NFZ? Marcin Horała z ruchu Mateusza Morawieckiego uważa, że taki system byłby sprawiedliwszy. To pomysł, do którego Prawo i Sprawiedliwość przymierzało się już dekadę temu. Wtedy jednak z reformy zrezygnowano.",
+      "published": "Mon, 30 Nov 2026 13:33:40 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Grudniowe posiedzenia FED i EBC mogą pchnąć euro powyżej 4,50 zł",
+      "link": "https://comparic.pl/grudniowe-posiedzenia-fed-i-ebc-moga-pchnac-euro-powyzej-450-zl/",
+      "summary": "<p><img alt=\"Maciej Przygorzewski InternetowyKantor.pl\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/Maciej_Przygorzewski_InternetowyKantor-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W najbliższych tygodniach trzy najważniejsze z naszej perspektywy banki centralne podejmą decyzję w sprawie",
+      "published": "Mon, 30 Nov 2026 13:30:56 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "8 tys. zł za Boże Narodzenie pod Giewontem. Zakopane popłynęło z cenami",
+      "link": "https://www.bankier.pl/wiadomosc/8-tys-zl-za-Boze-Narodzenie-pod-Giewontem-Zakopane-poplynelo-z-cenami-9237212.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/1/c/88e8c62c436b57-948-568-255-0-2562-1537.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Minimalna liczba wykupionych noclegów, średnio 500 zł od osoby za kolację wigilijną i wyścig na rezerwacje - turyści przegladając oferty świąteczne z Zakopanego nie mogą wyjść ",
+      "published": "Mon, 30 Nov 2026 13:30:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "W każdym odwiercie było złoto. Chiny trafiły na największe złoże od 1949 roku",
+      "link": "https://comparic.pl/w-kazdym-odwiercie-bylo-zloto-chiny-trafily-na-najwieksze-zloze-od-1949-roku/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/freepik-zloto-GOLD-XAU-7-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W chińskich prowincjach Liaoning i Hunan odkryto złoża, które łącznie mogą zawierać ponad 2 000 ton złota, co plasuje je wśród największych znalezisk w historii t",
+      "published": "Mon, 30 Nov 2026 13:18:42 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Motorola ze średniej półki w dużej przecenie. W ratach jeszcze tańsza",
+      "link": "https://businessinsider.com.pl/motorola-ze-sredniej-polki-w-duzej-przecenie-w-ratach-jeszcze-tansza/pw7e4zc",
+      "summary": "Dobra okazja na smartfon ze średniej półki jest przed świętami na wagę złota. Szczególnie, jeśli urządzenie ma świetny wygląd, bardzo dużą pamięć i nowoczesną baterię. Motorola Edge 70 w wersji 12/512 GB dostępna jest właśnie w jednym ze sklepów w obniżonej cenie, a przy zakupie na raty jej końcowy koszt wypada jeszcze korzystniej. Ten model wyróżnia się rekordowo smukłą obudową o grubości zaledwi",
+      "published": "Mon, 30 Nov 2026 13:17:47 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Nordea kończy z regularnym home office. Wyjątki tylko po rozmowie z szefem",
+      "link": "https://www.bankier.pl/wiadomosc/Nordea-konczy-z-regularnym-home-office-Wyjatki-tylko-po-rozmowie-z-szefem-9237208.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/8/f/49c74e635bf952-948-568-147-156-1752-1051.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Od maja 2027 r. pracownicy Nordea mają wykonywać obowiązki z biura w każdy dzień pracy, a stałe dni home office przestaną być częścią modelu pracy. Praca z domu pozostanie mo",
+      "published": "Mon, 30 Nov 2026 13:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "AI i El Nino mogą utrudnić Fed walkę z inflacją",
+      "link": "https://comparic.pl/ai-i-el-nino-moga-utrudnic-fed-walke-z-inflacja/",
+      "summary": "<p><img alt=\"Łukasz Zembik\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2021/01/DSC_0255-Edit_bez_odbic-scaled-e1610720695644-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Spadek cen ropy łagodzi presję inflacyjną w USA, ale w kolejnych kwartałach mogą pojawić się dwa nowe źródła wzrostu cen. Pierwsz",
+      "published": "Mon, 30 Nov 2026 12:57:09 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "We wtorek zmiana na stacjach. Oto nowe ceny paliw",
+      "link": "https://www.money.pl/mobility/trzy-podwyzki-w-jeden-dzien-oto-ile-kierowcy-zaplaca-za-tankowanie-7356575450429536a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/99965aad-39ff-4287-b341-6ac02d82b9de\" width=\"308\" /> We wtorek litr benzyny 95 ma kosztować nie więcej niż 5,84 zł, benzyny 98 – 6,48 zł, a diesla – 7,25 zł – wynika z opublikowanego w poniedziałek obwieszczenia ministra energii. Oznacza to, że paliwa będą droższe niż w poniedziałek.",
+      "published": "Mon, 30 Nov 2026 12:52:39 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Dominik Rupiński i Estelle Francois wygrali \"Taniec z gwiazdami\". Nie dostaną całych 300 tys. zł",
+      "link": "https://businessinsider.com.pl/lifestyle/tyle-zarobi-dominik-rupinski-za-zwyciestwo-w-tancu-z-gwiazdami/w8nkdpz",
+      "summary": "Kryształowa Kula i 300 tys. zł — tak zakończył się finał 19. edycji \"Tańca z gwiazdami\" dla Dominika Rupińskiego i Estelle Francois. Zwycięski duet nie zachowa jednak całej kwoty. Z nagrody trzeba odprowadzić podatek, a jego wysokość oznacza, że na konta laureatów trafi łącznie 270 tys. zł. Wiadomo, jak podzielą się pieniędzmi.",
+      "published": "Mon, 30 Nov 2026 12:46:20 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Ta szczoteczka wybiela uśmiech w 3 dni! Wystarczą 2 minuty, zęby jaśnieją, a kamień znika",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/ta-szczoteczka-wybiela-usmiech-w-3-dni-wystarcza-2-minuty-zeby-jasnieja-a-kamien/4yjewc0",
+      "summary": "Wieczorne i poranne mycie zębów nie wygląda, jak w reklamach. Miękki osad między zębami, szorowanie tylko z przodu, łatwe odpuszczanie mycia ze zmęczenia. No i te osady z kawy... Tymczasem wystarczą 2 minuty z ta szczoteczką, a po 3 dniach zęby będą białe i czyste jak po piaskowaniu u dentysty.",
+      "published": "Mon, 30 Nov 2026 12:45:25 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Dziesiątki tysięcy mieszkań zamiast lotniska? Horała ma pomysł",
+      "link": "https://www.money.pl/gospodarka/mieszkania-zamiast-lotniska-chopina-oto-pomysl-rozwoju-plus-7356549709437024v.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/27bac120-ca9c-457d-bf86-4c5df02db8bb\" width=\"308\" /> Nawet kilkadziesiąt tysięcy mieszkań mogłoby powstać na terenach warszawskiego Lotniska Chopina. Taki pomysł przedstawił w programie \"Tłit\" WP Marcin Horała.",
+      "published": "Mon, 30 Nov 2026 12:28:24 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Próg podatkowy w PIT do 200 tys. zł. Wicemarszałek mówi, kto za to zapłaci",
+      "link": "https://www.money.pl/gospodarka/prog-podatkowy-w-pit-do-200-tys-zl-wicemarszalek-mowi-kto-za-to-zaplaci-7356529795188896v.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/fd6a86c2-848d-4c91-adb7-376de920f30e\" width=\"308\" /> Rozwój Plus chce podniesienia progu podatkowego w PIT do 200 tys. zł. Marcin Horała przyznał w programie \"Tłit\" WP, że koszt takiej zmiany wyniósłby około 20 mld zł. Wicemarszałek Sejmu wskazał jednak, skąd jego ugrupowanie zamierza pozyskać pieniądze na reformę.",
+      "published": "Mon, 30 Nov 2026 10:44:55 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Jedna danina dla wszystkich Polaków? Człowiek Morawieckiego jest za",
+      "link": "https://www.money.pl/podatki/jedna-danina-zamiast-podatkow-i-skladek-wicemarszalek-rzuca-pomysl-7356516478847072v.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/8286ab22-a0c3-4367-96bf-ea65bbcbf916\" width=\"308\" /> Marcin Horała, który po rozłamie na prawicy przystąpił do ruchu Mateusza Morawieckiego, chciałby gruntownej przebudowy polskiego systemu podatkowego. Opowiedział się w programie \"Tłit\" WP za wprowadzeniem jednolitej daniny obejmującej podatki i składki. Broni także weta p",
+      "published": "Mon, 30 Nov 2026 09:31:49 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
@@ -530,67 +770,11 @@
       "category": "pl"
     },
     {
-      "title": "Przełomowy tydzień Nvidii. Kurs akcji może zaskoczyć inwestorów",
-      "link": "https://comparic.pl/przelomowy-tydzien-nvidii-kurs-akcji-moze-zaskoczyc-inwestorow/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/hossa-AI-freepik-324234-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Nvidii straciły w listopadzie około 28 proc., a kapitalizacja rynkowa giganta AI skurczyła się o ponad bilion dolarów. Teraz przed Jensenem Huangiem stoi kol",
-      "published": "Mon, 30 Nov 2026 07:01:58 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Trump potwierdził zobowiązania NATO wobec Polski. Jest komunikat",
-      "link": "https://www.bankier.pl/wiadomosc/Trump-potwierdzil-zobowiazania-NATO-wobec-Polski-Jest-komunikat-9237016.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/3/5/ae2ed7b5191c4d-948-568-15-209-2985-1790.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Szef prezydenckiego Biura Polityki Międzynarodowej Marcin Przydacz poinformował o niedzielnej rozmowie prezydentów USA i Polski - Donalda Trumpa i Karola Nawrockiego. Jak prze",
-      "published": "Mon, 30 Nov 2026 07:00:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Trump o prowokacjach Rosji wobec Europy: „Ostatecznie wszystko się ułoży\"",
-      "link": "https://www.bankier.pl/wiadomosc/Trump-o-prowokacjach-Rosji-wobec-Europy-Ostatecznie-wszystko-sie-ulozy-9237034.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/2/1/ee8696bec9e2c4-948-568-20-10-3980-2387.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Prezydent USA Donald Trump wyraził w niedzielę nadzieję, że Europa i Rosja ułożą wzajemne relacje. Odniósł się w ten sposób do swojego wezwania do władz w Moskwie, by „zaprzest",
-      "published": "Mon, 30 Nov 2026 07:00:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
       "title": "Polska kupiła czołgi za miliardy dolarów. Teraz czas na kolejny krok",
       "link": "https://www.money.pl/gospodarka/polska-kupila-czolgi-za-miliardy-dolarow-teraz-czas-na-kolejny-krok-7356488130848864a.html",
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/f6a13a87-b55e-49e0-9d37-8385b40fea33\" width=\"308\" /> Polska buduje zaplecze serwisowe dla amerykańskich czołgów Abrams. W poniedziałek w Wojskowych Zakładach Motoryzacyjnych w Poznaniu ma zostać podpisana umowa ramowa dotycząca ich obsługi i remontów. Docelowo Wojsko Polskie będzie dysponowało 366 takimi maszynami.",
       "published": "Mon, 30 Nov 2026 06:59:26 +0100",
       "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Zwrot opłat za śmieci tylko za rok? Ministerstwo chce zmienić zasady",
-      "link": "https://www.bankier.pl/wiadomosc/Zwrot-oplat-za-smieci-tylko-za-rok-Ministerstwo-chce-zmienic-zasady-9237059.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/9/c/9079db7a53e217-948-568-0-70-4000-2399.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Ministerstwo Klimatu i Środowiska chce ograniczyć do 12 miesięcy okres, za który mieszkańcy mogliby otrzymać zwrot nadpłaconej opłaty za odpady, jeśli sąd unieważni uchwałę gmin",
-      "published": "Mon, 30 Nov 2026 06:55:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Dolar blisko 20-miesięcznego szczytu. Co napędza kurs USD?",
-      "link": "https://comparic.pl/dolar-blisko-20-miesiecznego-szczytu-co-napedza-kurs-usd/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/04/freepik-USD-dolar-dollar-USA-11-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Dolar amerykański zbliża się do 20-miesięcznych szczytów, a rajd akcji spółek technologicznych i rosnące oczekiwania na podwyżkę stóp procentowych przez Fed",
-      "published": "Mon, 30 Nov 2026 06:51:17 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Szpitale powiatowe staną przed ścianą? Lekarze już rzucają wypowiedzenia",
-      "link": "https://www.bankier.pl/wiadomosc/Szpitale-powiatowe-stana-przed-sciana-Lekarze-juz-rzucaja-wypowiedzenia-9237082.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/3/4/d5d8647f8d7c31-945-567-35-0-945-567.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Po wejściu w życie przepisów ograniczających możliwość pracy lekarzy w kilku placówkach, szpitale powiatowe stracą część personelu, co może doprowadzić do zamykania oddziałów i po",
-      "published": "Mon, 30 Nov 2026 06:51:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Sprzedajemy prywatność za grosze. Co czwarty Polak odda dane za rabat",
-      "link": "https://www.bankier.pl/wiadomosc/Sprzedajemy-prywatnosc-za-grosze-Co-czwarty-Polak-odda-dane-za-rabat-9237081.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/3/b/86ee77f7b91305-948-568-24-49-1623-973.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Co czwarty Polak byłby gotów udostępnić dane osobowe w zamian za zniżkę, darmowy produkt lub inne korzyści; w ciągu ostatniego roku postąpiło tak 18 proc. - wynika z badania na ",
-      "published": "Mon, 30 Nov 2026 06:50:00 +0100",
-      "source": "Bankier.pl",
       "category": "pl"
     },
     {
@@ -600,190 +784,6 @@
       "published": "Mon, 30 Nov 2026 06:45:22 +0100",
       "source": "Money.pl",
       "category": "pl"
-    },
-    {
-      "title": "Sztuczna inteligencja wkracza na zakupy. Ilu Polaków już z niej korzysta?",
-      "link": "https://www.bankier.pl/wiadomosc/Sztuczna-inteligencja-wkracza-na-zakupy-Ilu-Polakow-juz-z-niej-korzysta-9237065.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/1/e/080dab76542cec-948-568-22-74-2962-1777.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />40 proc. badanych Polaków co najmniej raz skorzystało ze sztucznej inteligencji podczas zakupów online - wynika z badania „Polaków portfel własny: bezpieczny koszyk Polaka”. An",
-      "published": "Mon, 30 Nov 2026 06:40:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Gmina zwróci nadpłatę za śmieci tylko za 12 miesięcy. Resort chce ograniczyć prawa mieszkańców",
-      "link": "https://businessinsider.com.pl/wiadomosci/ministerstwo-klimatu-ogranicza-zwroty-za-smieci-zmiany-w-ustawie-wzbudzaja/w1wwk0y",
-      "summary": "Ministerstwo Klimatu i Środowiska planuje ograniczyć możliwość odzyskania przez mieszkańców nadpłaconych pieniędzy za wywóz śmieci. Zgodnie z najnowszą wersją projektu nowelizacji przepisów gmina miałaby zwracać opłaty tylko za ostatnie 12 miesięcy, nawet jeśli sąd stwierdzi nieważność uchwały, na podstawie której ustalono ich wysokość — informuje \"Dziennik Gazeta Prawna\".",
-      "published": "Mon, 30 Nov 2026 06:35:00 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Polska będzie mieć 366 Abramsów. Rusza budowa zaplecza serwisowego",
-      "link": "https://www.bankier.pl/wiadomosc/Polska-bedzie-miec-366-Abramsow-Rusza-budowa-zaplecza-serwisowego-9237069.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/e/6/959b9961662d20-948-568-51-35-1996-1198.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Dostawy czołgów Abrams do Polski mają zakończyć się jeszcze w tym roku. Polska dysponować będzie flotą 366 maszyn, z czego 250 w nowoczesnej wersji M1A2 SEPv3, a 116 w starszej",
-      "published": "Mon, 30 Nov 2026 06:21:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Prezydent zawetował zmiany w podatkach. Tak oceniali je przedsiębiorcy",
-      "link": "https://www.money.pl/podatki/nawrocki-zawetowal-zmiany-w-podatkach-tak-oceniali-je-przedsiebiorcy-7356478413011040a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/184bbcc5-7b38-417e-927f-44f6fcd5192f\" width=\"308\" /> Prezydent Karol Nawrocki zablokował zmiany w podatkach PIT i CIT. Jak wynika z badania opisanego przez \"Dziennik Gazetę Prawną\", akurat przedsiębiorcy nie wiązali dużych nadziei z rządową reformą. Niemal 39 proc. badanych nie potrafiło nawet ocenić jej wpływu na swój bizn",
-      "published": "Mon, 30 Nov 2026 06:17:13 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Polityczny zwrot w Hiszpanii. Prawica wygrywa wybory",
-      "link": "https://www.money.pl/gospodarka/polityczny-zwrot-w-hiszpanii-prawica-wygrywa-wybory-7356473065412768a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e5eee260-63ea-46d1-ad6a-3159919974c8\" width=\"308\" /> Konserwatywna Partia Ludowa wygrała wybory parlamentarne w Hiszpanii. Tysiące jej zwolenników świętowały zwycięstwo na ulicach Madrytu. Ugrupowanie wspólnie ze skrajnie prawicową partią Vox może uzyskać większość parlamentarną, która pozwoli na utworzenie nowego rządu.",
-      "published": "Mon, 30 Nov 2026 06:06:38 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Co można mieć na OKI? Akcje, obligacje, lokaty, fundusze, ETF-y i gotówka pod lupą",
-      "link": "https://www.bankier.pl/wiadomosc/Co-mozna-miec-na-OKI-Akcje-obligacje-lokaty-fundusze-ETF-y-i-gotowka-pod-lupa-9220361.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/6/9/6101cca7cb61a4-948-568-110-40-1820-1091.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Osobiste Konta Inwestycyjne (OKI) wprowadzają pojęcie “aktywów kwalifikowanych”. To od nich zależy, czy unikniemy nowej, corocznej opłaty od aktywów do limitu 100 000 zł, czy ",
-      "published": "Mon, 30 Nov 2026 06:00:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Spadki cen wróciły do Warszawy. Indeks cen obniżył się pierwszy raz w tym roku",
-      "link": "https://www.bankier.pl/wiadomosc/Spadki-cen-wrocily-do-Warszawy-Indeks-cen-obnizyl-sie-pierwszy-raz-w-tym-roku-9236198.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/9/3/bffeae1282aad3-948-568-0-0-1991-1194.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Wrześniowy odczyt indeksu cen mieszkań, przygotowywanego dla Bankier.pl przez Cenatorium, przyniósł pierwszą w tym roku obniżkę w Warszawie. Jak oceniają eksperci zajmujący się r",
-      "published": "Mon, 30 Nov 2026 06:00:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Biedronka czynna całą dobę? Tak sieci szykują się na szał zakupów",
-      "link": "https://www.bankier.pl/wiadomosc/Cztery-dni-bez-zakupow-Tak-przygotowuja-sie-sklepy-przed-swietami-9236819.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/8/a/885639829490b0-948-568-0-85-2000-1199.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Sieci handlowe już teraz przygotowują się na większy ruch przed Bożym Narodzeniem. Biedronka zapowiada sezonowe zwiększenie obsady sklepów i centrów dystrybucyjnych, a Kaufland ",
-      "published": "Mon, 30 Nov 2026 06:00:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Nowy program z dotacjami, do podziału okrągły miliard. Kto może dostać dofinansowanie?",
-      "link": "https://www.bankier.pl/wiadomosc/Nowy-program-z-dotacjami-do-podzialu-okragly-miliard-na-magazyny-energii-cieplnej-Kto-moze-dostac-dofinansowanie-9236501.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/4/4/a3f971ac64b578-948-568-0-48-1200-719.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Już niebawem ruszy nabór z dotacjami na budowę i rozwój magazynów energii cieplnej. W puli jest okrągły miliard złotych z Funduszu Modernizacyjnego. O te pieniądze zawalczą przed",
-      "published": "Mon, 30 Nov 2026 06:00:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Skok o nawet 2,20 pp. Banki idą w stronę wyższych stawek",
-      "link": "https://www.bankier.pl/wiadomosc/Nawet-2-20-pp-w-gore-Zmiany-na-lokatach-w-listopadzie-z-korzyscia-dla-klientow-9236380.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/f/c/32bd9ddb8adcd3-948-568-168-0-2331-1398.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Listopad na rynku lokat można podsumować jednym słowem – podwyżki. Zdecydowana większość banków, które w mijającym już miesiącu wprowadziła zmiany na depozytach, postawiła na l",
-      "published": "Mon, 30 Nov 2026 06:00:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Pozwy o WIBOR płyną wąskim strumieniem. TSUE nie pchnął naprzód sporów",
-      "link": "https://www.bankier.pl/wiadomosc/Pozwy-o-WIBOR-plyna-waskim-strumieniem-TSUE-nie-pchnal-naprzod-sporow-9236876.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/e/8/627b1085e77796-948-568-0-118-1980-1187.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />W statystykach publikowanych przez giełdowe banki widać dwa zjawiska. Po pierwsze, napływ nowych spraw o kredyty oparte na WIBOR nie nabiera tempa. Po drugie, banki zdecydowani",
-      "published": "Mon, 30 Nov 2026 06:00:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ceny paliw. Tyle zapłacimy za paliwo w poniedzialek",
-      "link": "https://businessinsider.com.pl/wiadomosci/ceny-paliw-w-poniedzialek-bez-zmian-sprawdz-nowe-limity-programu-cpn/5qwpej5",
-      "summary": "Kierowcy tankujący w poniedziałek nie zobaczą zmian względem weekendu. Maksymalna cena litra benzyny 95 wyniesie 5,77 zł, benzyny 98 — 6,43 zł, a oleju napędowego — 7,15 zł. Stawki wynikają z obwieszczenia Ministra Energii.",
-      "published": "Mon, 30 Nov 2026 05:55:00 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Zwrot akcji w TK. Uchwały ws. Święczkowskiego mogą wylądować w koszu",
-      "link": "https://www.bankier.pl/wiadomosc/Zwrot-akcji-w-TK-Uchwaly-ws-Swieczkowskiego-moga-wyladowac-w-koszu-9237055.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/8/3/8a69ee3e0dc134-948-568-15-112-2985-1790.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Udział Macieja Taborowskiego w zgromadzeniu ogólnym sędziów TK 3 listopada br. może podważyć ważność uchwał dotyczących Bogdana Święczkowskiego. Chodzi o wątpliwości, czy Tabo",
-      "published": "Mon, 30 Nov 2026 05:51:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Na państwowe pensje pójdzie 470 mld zł. Ekonomiści wskazują, gdzie szukać oszczędności",
-      "link": "https://businessinsider.com.pl/praca/koszty-zatrudnienia-w-administracji-bija-rekordy-eksperci-alarmuja/rw6nxk4",
-      "summary": "Utrzymanie pracowników sektora publicznego kosztuje Polskę coraz więcej. W 2025 r. wydatki związane z zatrudnieniem sięgnęły 470 mld zł. To równowartość około 12 proc. PKB i niemal jednej czwartej wszystkich wydatków publicznych. Ekonomiści wskazują, że administracja potrzebuje przeglądu kosztów i zmian organizacyjnych.",
-      "published": "Mon, 30 Nov 2026 05:33:48 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Rzucił etat w wieku 21 lat. \"Zapłaciłem za to więcej, niż myślałem\"",
-      "link": "https://businessinsider.com.pl/prawo/firma/zaplacilem-za-to-wiecej-niz-myslalem-rozmawiamy-z-22-latkiem-ktory-rzucil-etat/v50njjb",
-      "summary": "Przedstawiciele generacji Z nie zawsze wierzą w karierę poprzez wspinanie się po szczeblach korporacji. Dawid Łukaszyk doszedł do wniosku, że chce rozwijać firmę i w wieku 21 lat zrezygnował ze stanowiska w IT. Nam opowiada, że zasada \"rzuć etat i bądź wolny\" nie zawsze działa, a rozkręcanie biznesu może kosztować dużo więcej, niż się wydaje.",
-      "published": "Mon, 30 Nov 2026 05:22:36 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Nowa aplikacja mobilna mBanku. Wiceprezes zdradza trzy główne obszary zmian",
-      "link": "https://businessinsider.com.pl/finanse/mbank-wprowadza-nowa-aplikacje-krzysztof-bratos-zdradza-co-zmieni-sie-dla-klientow/83rkdxh",
-      "summary": "— Pierwszym pytaniem nie było, co jeszcze możemy dodać. Zastanawialiśmy się raczej, co możemy usunąć — mówi Krzysztof Bratos, wiceprezes mBanku, odsłaniając kulisy nowej aplikacji mobilnej. Bank stawia na asystenta AI ze \"sprawczością\" i rozwiązanie inspirowane smartwatchami, które ma zmienić sposób, w jaki Polacy patrzą na swoje pieniądze. Pierwsi klienci sprawdzą zmiany już w tym tygodniu.",
-      "published": "Mon, 30 Nov 2026 05:19:06 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Holding Tuska z ekstra zyskami. Wysokie marże na paliwach i energii",
-      "link": "https://businessinsider.com.pl/gielda/tak-holding-tuska-mnozy-miliardowe-zyski-orlen-i-pge-zaskoczyly/wvpsp44",
-      "summary": "Swoje sprawozdania finansowe za trzeci kwartał opublikowały już prawie wszystkie największe spółki z warszawskiej giełdy. Skumulowany wynik netto stu największych z nich wzrósł o 37 proc. rok do roku. Cały ten sukces opiera się jednak na zaledwie kilku spółkach. Wszystkie są w tzw. Holdingu Tuska (kierowane przez menadżerów z nadania rządowego) na czele z Orlenem.",
-      "published": "Mon, 30 Nov 2026 05:12:41 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
-      "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-      "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
-      "published": "Mon, 30 Nov 2026 05:01:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Masz 100 tys. zł? Policz, ile możesz z nich zrobić za 10, 20 i 30 lat [WYLICZENIA]",
-      "link": "https://businessinsider.com.pl/finanse/masz-100-tys-zl-policz-ile-mozesz-z-nich-zrobic-za-10-20-i-30-lat-wyliczenia/w3sl5mk",
-      "summary": "Jeśli masz wolne 30, 50 czy 100 tys. zł, to najgorszym rozwiązaniem jest trzymanie ich na zwykłym koncie. Równie dobrze mógłbyś je schować w skarpecie. Stworzyliśmy narzędzie, w którym sprawdzisz, jak szybko twoje pieniądze mogą pracować i zrozumiesz magię procentu składanego. Wystarczy kilka lat, by bez większego wysiłku oszczędności podwoić.",
-      "published": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Alarmujące dane. Kryzys nie mija. Więcej regionów z grupowymi zwolnieniami [MAPA]",
-      "link": "https://businessinsider.com.pl/praca/to-nie-mazowsze-ani-slask-tu-zwolnienia-grupowe-rosna-najszybciej/c33vk2m",
-      "summary": "Od stycznia do końca października 2026 r. do zwolnień grupowych zostało zgłoszonych ponad 35 tys. osób. To już o ponad tysiąc więcej niż w porównywalnym okresie ubiegłego roku i to przy braku danych z dwóch województw. Liderami są duże województwa, ale dołączają do nich te, w których od lat i tak sytuacja na rynku pracy była trudna.",
-      "published": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Nawrocki zawetował zmiany w PIT i CIT. Przedsiębiorcy: To bez znaczenia",
-      "link": "https://www.bankier.pl/wiadomosc/Nawrocki-zawetowal-zmiany-w-PIT-i-CIT-Przedsiebiorcy-To-bez-znaczenia-9237040.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"http://galeria.bankier.pl/p/6/e/602de6a3171f0f-945-560-7-82-2962-1777.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Prezydent nie zgodził się ani na podwyżkę CIT, ani na zmiany w skali podatkowej PIT. Z badania przeprowadzonego wśród małych i średnich przedsiębiorców wynika, że dla firm może ",
-      "published": "Mon, 30 Nov 2026 04:59:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Strategia PSV: NQ realizuje założenie. Nic dodać, nic ująć",
-      "link": "https://comparic.pl/strategia-psv-nq-realizuje-zalozenie-nic-dodac-nic-ujac/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/cc-psv-AI-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Na Wall Street odbicie nabiera tempa, DAX konsekwentnie realizuje wzrostowy scenariusz, a Nasdaq 100 (NQ) po pokonaniu 26.800 pkt. zbliża się do kolejnych istotnych poziomów. ",
-      "published": "Mon, 30 Nov 2026 04:58:53 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-      "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
-      "published": "Mon, 30 Nov 2026 03:30:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
     },
     {
       "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
