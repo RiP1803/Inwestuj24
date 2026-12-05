@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:41:26.585441",
+  "generated_at": "2026-12-05T02:52:39.609659",
   "articles": [
     {
       "title": "Macy's postpones Thanksgiving Day Parade due to severe weather",
@@ -74,6 +74,14 @@
       "category": "us"
     },
     {
+      "title": "Szefowa Komisji Rozwoju i Bezpieczeństwa AI: większość firm nie rozumie przepisów dot. AI i to nie ich wina",
+      "link": "https://www.bankier.pl/wiadomosc/Szefowa-Komisji-Rozwoju-i-Bezpieczenstwa-AI-wiekszosc-firm-nie-rozumie-przepisow-dot-AI-i-to-nie-ich-wina-9239789.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Większość polskich firm nie rozumie przepisów dotyczących AI i w pewnym sensie nie jest to ich wina — powiedziała podczas HumanTech Summit 2026 Pamela Krzypkowska, przewodnicząca Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji. Jak dodała, jednym z zadań komisji jest wyjaśnianie tych regulacji.</p>",
+      "published": "Thu, 3 Dec 2026 18:34:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
       "title": "TFI Allianz Polska SA wartości jednostek uczestnictwa",
       "link": "https://www.bankier.pl/wiadomosc/TFI-Allianz-Polska-SA-wartosci-jednostek-uczestnictwa-9239770.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "summary": "<p>TFI Allianz Polska SA wartości jednostek na dzień: 2026-12-02</p>",
@@ -142,14 +150,6 @@
       "link": "https://www.bankier.pl/wiadomosc/Indonezja-Amnesty-38-osob-zginelo-w-starciach-zwiazanych-z-dazeniami-niepodleglosciowymi-Papuasow-9239745.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "summary": "<p>Co najmniej 38 osób zginęło w tym tygodniu w Indonezji w wyniku starć związanych z aspiracjami niepodległościowymi Papuasów – poinformowała w czwartek organizacja obrony praw człowieka Amnesty International, powołując się na indonezyjskie ministerstwo koordynacji spraw politycznych i bezpieczeństwa.</p>",
       "published": "Thu, 3 Dec 2026 17:37:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "DGA SA (19/2026) Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia DGA S.A. - na dzień 30.12.2026 r.",
-      "link": "https://www.bankier.pl/wiadomosc/DGA-SA-19-2026-Ogloszenie-o-zwolaniu-Nadzwyczajnego-Walnego-Zgromadzenia-DGA-S-A-na-dzien-30-12-2026-r-9239738.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Raport bieżący z plikiem 19/2026</p>",
-      "published": "Thu, 3 Dec 2026 17:31:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
@@ -290,6 +290,30 @@
       "category": "us"
     },
     {
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+      "published": "Sat, 05 Dec 2026 02:02:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "published": "Sat, 05 Dec 2026 01:45:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+      "published": "Sat, 05 Dec 2026 01:27:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
       "title": "Netflix taps seasoned WBD execs for new film label",
       "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
       "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
@@ -306,28 +330,68 @@
       "category": "us"
     },
     {
-      "title": "AI isn’t coming for your job. It’s creating new ones instead.",
-      "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
-      "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
-      "published": "Fri, 04 Dec 2026 20:22:00 GMT",
+      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "summary": "Cheniere Energy and Roivant Sciences will join the S&amp;P 500 on Dec. 21.",
+      "published": "Fri, 04 Dec 2026 23:38:00 GMT",
       "source": "MarketWatch",
       "category": "us"
     },
     {
-      "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-      "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-      "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
-      "published": "Fri, 04 Dec 2026 20:16:00 GMT",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "published": "Fri, 04 Dec 2026 23:30:00 GMT",
       "source": "MarketWatch",
       "category": "us"
     },
     {
-      "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-      "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-      "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-      "published": "Fri, 04 Dec 2026 20:15:00 GMT",
+      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+      "published": "Fri, 04 Dec 2026 23:08:00 GMT",
       "source": "MarketWatch",
       "category": "us"
+    },
+    {
+      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "published": "Fri, 04 Dec 2026 23:07:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "published": "Fri, 04 Dec 2026 23:01:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "published": "Fri, 04 Dec 2026 23:00:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "published": "Fri, 04 Dec 2026 22:30:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Załamanie rynku kryptowalut. Bitcoin spadł poniżej 50 tys. dol.",
+      "link": "https://businessinsider.com.pl/gielda/zalamanie-na-kryptowalutach-bitcoin-spadl-ponizej-50-tys-dol/mbj8jtl",
+      "summary": "Bitcoin i większość kryptowalut notują kolejne spadki. Powodem są rosnące obawy o bezpieczeństwo systemów kryptograficznych w kontekście dynamicznego rozwoju sztucznej inteligencji i jej możliwości w zakresie łamania zabezpieczeń. Od szczytu w październiku rynek skurczył się o aż 2,5 bln dol.",
+      "published": "Fri, 04 Dec 2026 20:45:35 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "crypto"
     },
     {
       "title": "PSL chce cofnąć uprawnienia Państwowej Inspekcji Pracy. Uderzenie w ustawę rządową",
@@ -346,36 +410,12 @@
       "category": "us"
     },
     {
-      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-      "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-      "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
-      "published": "Fri, 04 Dec 2026 19:35:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
-      "published": "Fri, 04 Dec 2026 19:30:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
       "title": "Cena złota może wzrosnąć do 5000 USD! UBS prognozuje hossę, ale to Fed zdecyduje o trendzie",
       "link": "https://comparic.pl/cena-zlota-moze-wzrosnac-do-5000-usd-ubs-prognozuje-hosse-ale-to-fed-zdecyduje-o-trendzie/",
       "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/freepik-zloto-GOLD-XAU-7-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Według notowań z ostatniego dnia miesiąca listopad był trzecim z rzędu miesiącem spadków na rynku metali szlachetnych: w poniedziałek 30 listopada rano złoto było",
       "published": "Fri, 04 Dec 2026 19:24:15 +0000",
       "source": "Comparic.pl",
       "category": "pl"
-    },
-    {
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-      "published": "Fri, 04 Dec 2026 19:15:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
     },
     {
       "title": "LPP z rekordowym kursem akcji. Wycena spółki przekroczyła 61 mld zł",
@@ -402,30 +442,6 @@
       "category": "pl"
     },
     {
-      "title": "Why has the stock market’s most famous predictor failed?",
-      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-      "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
-      "published": "Fri, 04 Dec 2026 18:35:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-      "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
-      "published": "Fri, 04 Dec 2026 18:33:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
-      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-      "published": "Fri, 04 Dec 2026 18:30:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
       "title": "Koniec tanich małpek? Rządzący mają plan. Naukowcy policzyli skutki",
       "link": "https://www.money.pl/podatki/koniec-tanich-malpek-rzadzacy-maja-plan-naukowcy-policzyli-skutki-7358045537954176a.html",
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/24380ff6-a98d-4f4b-b409-ab91a0d93f24\" width=\"308\" /> Planowana podwyżka tzw. opłaty małpkowej tylko w niewielkim stopniu może zniechęcić konsumentów do zakupu alkoholu. Tak wynika z eksperymentu cenowego przeprowadzonego przez Instytut Badań Strukturalnych. Zdaniem naukowców dużo lepszym rozwiązaniem byłby całkowity zakaz s",
@@ -440,14 +456,6 @@
       "published": "Fri, 04 Dec 2026 18:28:50 GMT",
       "source": "BusinessInsider.pl",
       "category": "other"
-    },
-    {
-      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
-      "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
-      "summary": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
-      "published": "Fri, 04 Dec 2026 18:19:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
     },
     {
       "title": "Elon Musk zabiera głos w sprawie Bitcoina. Nie widzi bezpośredniego zagrożenia ze strony AI",
@@ -720,14 +728,6 @@
       "published": "Fri, 04 Dec 2026 13:42:11 +0000",
       "source": "Comparic.pl",
       "category": "pl"
-    },
-    {
-      "title": "Polski eksport do Indii ruszył z kopyta. Skutek umowy z Unią",
-      "link": "https://businessinsider.com.pl/gospodarka/polski-eksport-do-indii-bije-rekordy-operator-uruchamia-stala-trase/kgvhd4k",
-      "summary": "Ilościowo eksport do Indii wzrósł rok do roku o aż 30 proc. — podaje operator logistyczny DSV. Trzeba było uruchomić dodatkowe, stałe połączenie w obie strony, żeby obsłużyć zapotrzebowanie. Umowa Indii z Unią wejdzie w życie od stycznia, ale eksporterzy już zaczęli otwierać nowy szlak handlowy.",
-      "published": "Fri, 04 Dec 2026 13:37:47 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
     },
     {
       "title": "Dolar najsilniejszy od miesięcy. Dane z USA zaskoczyły – wnioski o zasiłek na poziomie z 1969 r.",
