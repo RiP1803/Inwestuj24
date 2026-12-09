@@ -1,12 +1,100 @@
 {
-  "generated_at": "2026-12-08T18:03:45.121163",
+  "generated_at": "2026-12-09T05:28:05.336346",
   "articles": [
     {
-      "title": "Macy's postpones Thanksgiving Day Parade due to severe weather",
-      "link": "https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html",
-      "summary": "Macy's announced Wednesday that its annual Thanksgiving Day Parade is being postponed to Saturday due to severe weather.",
-      "published": "Wed, 25 Nov 2026 22:26:56 GMT",
-      "source": "CNBC",
+      "title": "Anthropic zakazuje wykorzystywania AI do łamania kryptografii. Co to oznacza dla Bitcoina?",
+      "link": "https://comparic.pl/anthropic-zakazuje-wykorzystywania-ai-do-lamania-kryptografii-co-to-oznacza-dla-bitcoina/",
+      "summary": "<p><img alt=\"komputer kwantowy\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/AI-komputer-kwantowy-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Anthropic zaostrza zasady korzystania z modeli sztucznej inteligencji Claude&#8217;a, zakazując ich wykorzystywania do opracowywania nowych metod łam",
+      "published": "Wed, 09 Dec 2026 06:11:21 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Strategia PSV: Nasdaq pod 26.468 pkt. Poniżej otwiera się przestrzeń do spadków",
+      "link": "https://comparic.pl/strategia-psv-nasdaq-pod-26-468-pkt-ponizej-otwiera-sie-przestrzen-do-spadkow/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/cc-psv-AI-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Wall Street próbuje odrobić ostatnie straty, ale przed inwestorami najważniejszy test tego tygodnia, czyli decyzja Fed i wyniki Broadcom. DAX po raz kolejny nie potrafi pokona",
+      "published": "Wed, 09 Dec 2026 06:06:58 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Senat RP z uderzeniem w Orlen! Spółka zapłaci za zamrożenie cen gazu. Za co jeszcze może zapłacić w roku wyborczym?",
+      "link": "https://comparic.pl/senat-rp-z-uderzeniem-w-orlen-spolka-zaplaci-za-zamrozenie-cen-gazu-za-co-jeszcze-moze-zaplacic-w-roku-wyborczym/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/orlen-254454545454-cc-freepik-2356-AI-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Orlenu taniały podczas wczorajszej sesji o 0,1%, a notowania ponownie nie zdołały zdecydowanie pokonać ważnej bariery technicznej. Kurs pozosta",
+      "published": "Wed, 09 Dec 2026 05:52:22 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Co dalej z akcjami JSW? Kurs testuje ważną strefę, a shorty rosną niemal co tydzień. Analiza i prognozy na kolejne dni",
+      "link": "https://comparic.pl/co-dalej-z-akcjami-jsw-kurs-testuje-wazna-strefe-a-shorty-rosna-niemal-co-tydzien-analiza-i-prognozy-na-kolejne-dni/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/03/jsw-cc-czerwono-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje JSW taniały podczas wczorajszej sesji o 3,37%, kończąc dzień na poziomie 26,68 zł. Notowania znalazły się w trudnym miejscu technicznym, a ostatni ruch wygląda na re-",
+      "published": "Wed, 09 Dec 2026 05:38:05 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Bruksela nałoży cło węglowe na AGD. Branża jest w euforii, ale diabeł tkwi w szczegółach",
+      "link": "https://businessinsider.com.pl/gospodarka/clo-weglowe-obejmie-sprzet-agd-z-importu-eksperci-to-dopiero-poczatek-walki/hbrkf8s",
+      "summary": "W ostatnich dniach w Brukseli zawarto porozumienie, zgodnie z którym unijne cło węglowe (CBAM) obejmie sprzęt AGD z importu. O takie rozwiązanie od dawna zabiegali polski rząd, europosłowie i biznes. — Zmiany uzgodnione w Brukseli są istotne i cenne, choć są naprawą błędów, które popełniono wcześniej. Jednak w branży AGD panuje euforia — mówi Business Insiderowi Wojciech Konecki, wiceprezes Krajow",
+      "published": "Wed, 09 Dec 2026 05:23:23 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Nowy czarny punkt na mapie zwolnień. \"Warto pamiętać o osobach, których nie widać w statystykach\"",
+      "link": "https://businessinsider.com.pl/praca/mapa-zwolnien-grupowych-ogolnopolskie-dane-nie-pokazuja-calego-kontekstu/n7lkknf",
+      "summary": "Największy wzrost zgłoszonych zwolnień grupowych odnotowano dotąd w województwie opolskim. Z danych wynika, że pracę może stracić 667 osób. Większość z nich to pracownicy zakładu w Skarbimierzu koło Brzegu. To, obok Kraśnika, Kobylnicy, Biskupca, Jeleniej Góry czy Mławy, miejsce, którego rynek pracy może się diametralnie zmienić.",
+      "published": "Wed, 09 Dec 2026 05:01:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Jak wielka jest potęga gospodarcza Chin? To tam powstaje co trzeci dolar światowego przemysłu [WYJAŚNIAMY]",
+      "link": "https://businessinsider.com.pl/gospodarka/od-tanich-zabawek-do-kluczowych-czesci-tak-pekin-zawladnal-swiatowym-przemyslem/txblfxg",
+      "summary": "Metka \"Made in China\" przestała być symbolem tanich zabawek — dziś bez chińskich komponentów nie ruszy niemal żadna fabryka w Europie czy USA. Państwo Środka właśnie wyprzedziło Niemcy jako główny dostawca towarów do Polski, a ekonomiści ostrzegają przed drugim \"szokiem chińskim\".",
+      "published": "Wed, 09 Dec 2026 05:00:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "How to stop money anxiety from ruining your holidays",
+      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+      "published": "Wed, 09 Dec 2026 04:08:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "published": "Wed, 09 Dec 2026 02:30:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "published": "Wed, 09 Dec 2026 02:15:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+      "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+      "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
+      "published": "Wed, 09 Dec 2026 01:03:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+      "published": "Wed, 09 Dec 2026 00:31:00 GMT",
+      "source": "MarketWatch",
       "category": "us"
     },
     {
@@ -26,6 +114,166 @@
       "category": "us"
     },
     {
+      "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+      "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+      "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+      "published": "Tue, 08 Dec 2026 23:58:53 GMT",
+      "source": "CNBC",
+      "category": "us"
+    },
+    {
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+      "published": "Tue, 08 Dec 2026 23:19:51 GMT",
+      "source": "CNBC",
+      "category": "us"
+    },
+    {
+      "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+      "summary": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off.",
+      "published": "Tue, 08 Dec 2026 23:15:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Synergia ERP i BI. Jak przekuć dane w konkretne decyzje biznesowe?",
+      "link": "https://businessinsider.com.pl/biznes/jak-wykorzystac-dane-z-erp-w-bi-przewaga-dzieki-analizie-biznesowej/gbh8jzk",
+      "summary": "Firma korzysta z systemu ERP i gromadzi dane o sprzedaży, kosztach, produkcji czy zapasach. Mimo to odpowiedź na proste pytanie biznesowe potrafi zająć kilka dni. Informacje trzeba pobrać z różnych modułów, zestawić w Excelu i wyjaśnić rozbieżności między raportami działów. Problemem nie jest brak danych, lecz trudność w uzyskaniu z nich jednej, wiarygodnej odpowiedzi, jak również czas potrzebny n",
+      "published": "Tue, 08 Dec 2026 23:00:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+      "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+      "published": "Tue, 08 Dec 2026 22:26:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+      "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+      "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
+      "published": "Tue, 08 Dec 2026 22:24:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+      "published": "Tue, 08 Dec 2026 22:20:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "summary": "S&amp;P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+      "published": "Tue, 08 Dec 2026 22:16:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Przegląd dnia Comparic.pl: Kiedy Bitcoin wróci do 100 000 USD? Raport CoinShares wskazuje dwa warunki",
+      "link": "https://comparic.pl/kiedy-bitcoin-wroci-do-100-000-usd-raport-coinshares-wskazuje-dwa-warunki/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/03/freepik-wzrost-chart-wykres-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Bitcoin może mieć w 2027 r. problem z powrotem powyżej 100 000 USD &#8211; wynika z opublikowanego 2 grudnia raportu CoinShares „Perspektywy na 2027 rok &#8211;",
+      "published": "Tue, 08 Dec 2026 22:15:25 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Jen znowu powyżej 160 za dolara. Czy Tokio znów zainterweniuje, tym razem bez wsparcia USA?",
+      "link": "https://comparic.pl/jen-znowu-powyzej-160-za-dolara-czy-tokio-znow-zainterweniuje-tym-razem-bez-wsparcia-usa/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/01/freepik-dolar-dollar-USD-JPY-jen-japonski-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Jen znów balansuje na granicy, która w przeszłości skłaniała Tokio do interwencji, a dolar kosztuje już ponad 160 jenów. Była członkini zarządu Ba",
+      "published": "Tue, 08 Dec 2026 21:37:15 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Bessent: Gospodarka Iranu w głębokiej depresji. USA zaciskają pętlę",
+      "link": "https://www.money.pl/polityka/bessent-gospodarka-iranu-w-glebokiej-depresji-usa-zaciskaja-petle-7359535593666944a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/2d12bfe1-a549-4159-b2b5-92f5da3f21be\" width=\"308\" /> Scott Bessent, amerykański sekretarz skarbu, ogłosił we wtorek, że Iran mierzy się z potężnym kryzysem gospodarczym. Okazją do tych słów było podsumowanie pierwszych stu dni operacji \"Economic Outcast\". Kampania ta ma na celu całkowite odcięcie Teheranu od światowego syst",
+      "published": "Tue, 08 Dec 2026 21:30:51 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Zwrot w sprawie sprzedaży znanego banku. Władimir Putin zmienił zdanie",
+      "link": "https://businessinsider.com.pl/biznes/znany-w-polsce-bank-chcial-wyjsc-z-rosji-wladimir-putin-oglosil-decyzje/flyhvhm",
+      "summary": "Władimir Putin wyraził w poniedziałek zgodę na sprzedaż rosyjskiej spółki zależnej holenderskiej grupy bankowej ING mało znanej firmie konsultingowej z Moskwy.",
+      "published": "Tue, 08 Dec 2026 20:51:25 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Dług świata sięgnął 372 bln USD. Rządy i giganci AI walczą o kapitał",
+      "link": "https://comparic.pl/dlug-swiata-siegnal-372-bln-usd-rzady-i-giganci-ai-walcza-o-kapital/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/12/freepik-wall-street-stock-market-krach-crash-panic-stres-2-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Świat jeszcze nigdy nie był tak zadłużony. Według Institute of International Finance globalny dług sięgnął rekordowych 372 bln US",
+      "published": "Tue, 08 Dec 2026 20:49:47 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Za nami 3. edycja Warsaw Structured Products & Derivatives Conference 2026",
+      "link": "https://comparic.pl/za-nami-3-edycja-warsaw-structured-products-derivatives-conference-2026/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/WSPDC_2026_baner-16x9-2-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Produkty strukturyzowane i instrumenty pochodne były tematem 3. edycji Warsaw Structured Products &#38; Derivatives Conference, która odbyła się 4 grudnia 2026 w f",
+      "published": "Tue, 08 Dec 2026 20:37:52 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Milioner ostro o Europie. \"Robimy głupoty do kwadratu\"",
+      "link": "https://www.money.pl/pieniadze/milioner-ostro-o-europie-robimy-glupoty-do-kwadratu-7359099373914560v.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/wptv.wphcdn.cloud/3113140-12prevb.jpg\" width=\"308\" /> Krzysztof Pawiński zbudował firmę z 15,5&nbsp;mld&nbsp;zł przychodów. Sam nazywa siebie euroentuzjastą i dlatego uważa, że należy głośno mówić o tym, w jaki sposób Unia Europejska realizuje politykę klimatyczną. Zobacz fragment rozmowy w \"Biznes Klasie\".",
+      "published": "Tue, 08 Dec 2026 20:34:03 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Założyciel Binance kupuje Bitcoina podczas krachu. CZ ujawnia swoją strategię",
+      "link": "https://comparic.pl/zalozyciel-binance-kupuje-bitcoina-podczas-krachu-cz-ujawnia-swoja-strategie/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/AI-Changpeng-Zhao-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Changpeng Zhao (CZ), współzałożyciel i były dyrektor generalny Binance, ujawnił, że przez ostatni miesiąc niemal codziennie kupował Bitcoina (BTC). Miliarder pozostaje p",
+      "published": "Tue, 08 Dec 2026 20:24:10 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Reklama z Władimirem Putinem na Times Square. Kreml: to nie do końca nasza grupa odbiorców",
+      "link": "https://businessinsider.com.pl/wiadomosci/putin-reklamowany-na-times-square-oto-reakcja-kremla/vtlegqm",
+      "summary": "Reklama corocznego programu, w którym Władimir Putin odpowiada na pytania telewidzów, pojawiła się na Times Square. \"Nie mamy z tym nic wspólnego\" — powiedział rzecznik Kremla Dmitrij Pieskow.",
+      "published": "Tue, 08 Dec 2026 19:59:30 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Bessa na giełdach? \"Ale gdzie ty ją widzisz?\"",
+      "link": "https://www.money.pl/gielda/bessa-na-gieldach-ekspert-odpowiada-gdzie-ty-ja-widzisz-7359169905785280v.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/f2a6e1ce-a481-404e-b0bb-c77906db5b1a\" width=\"308\" /> Inwestorzy coraz częściej zastanawiają się, czy wieloletnia hossa na giełdach dobiega końca. Piotr Kuczyński przekonuje, że na razie nie ma podstaw, by mówić o bessie. Grzegorz Zalewski wskazuje jednak, że za dobrym zachowaniem indeksów kryją się problemy wielu spółek.",
+      "published": "Tue, 08 Dec 2026 19:36:29 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Cena złota czeka na decyzję Fed. Czy kruszec pokona opór przy 3 822 USD?",
+      "link": "https://comparic.pl/cena-zlota-czeka-na-decyzje-fed-czy-kruszec-pokona-opor-przy-3-822-usd/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/freepik-zloto-GOLD-XAU-10-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Złoto &#8220;wstrzymuje oddech&#8221; przed ostatnią w tym roku decyzją Rezerwy Federalnej. Kruszec lekko tanieje, ale utrzymuje się blisko najwyższego poziomu o",
+      "published": "Tue, 08 Dec 2026 19:02:14 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Eksperci przewidują spowolnienie do wiosny. Końcówka roku sprzyja negocjacjom",
+      "link": "https://businessinsider.com.pl/nieruchomosci/rynek-wtorny-mieszkan-zwalnia-pod-koniec-roku-ceny-wciaz-rosna/nkhjlsr",
+      "summary": "W listopadzie mieszkań na rynku wtórnym szukało o blisko 40 proc. mniej osób niż we wrześniu. Mimo słabnącego popytu w dziewięciu z 12 analizowanych miast ceny ofertowe wzrosły w ciągu miesiąca. Jak wskazuje Grupa Morizon-Gratka, końcówka roku może jednak sprzyjać negocjacjom cenowym.",
+      "published": "Tue, 08 Dec 2026 19:00:04 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
       "title": "Bitcoin ETF z napływem 214 mln USD. Czy to koniec wyprzedaży?",
       "link": "https://comparic.pl/bitcoin-etf-z-naplywem-214-mln-usd-czy-to-koniec-wyprzedazy/",
       "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/freepik-BTC-Bitcoin-45-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Po tygodniu ucieczki inwestorów z rynku kryptowalut pojawił się pierwszy promyk nadziei. Amerykańskie fundusze ETF na Bitcoina zanotowały w poniedziałek 214 mln USD",
@@ -34,20 +282,12 @@
       "category": "pl"
     },
     {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-      "published": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-      "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-      "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
-      "published": "Tue, 08 Dec 2026 17:56:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
+      "title": "Sam Altman o gospodarce przyszłości. Zapowiada rewolucję w firmach",
+      "link": "https://businessinsider.com.pl/technologie/ai-zmieni-swiat-jaki-znamy-sam-altman-o-gospodarce-i-firmach-przyszlosci/95ct2wt",
+      "summary": "Sam Altman twierdzi, że startupy z \"trzema założycielami i flotą agentów AI\" dają przedsmak przyszłej gospodarki. Szef OpenAI twierdzi też, że algorytmy obniżą ceny towarów i usług.",
+      "published": "Tue, 08 Dec 2026 18:37:23 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
     },
     {
       "title": "Jest nowy sondaż. Te partie nie weszłyby do Sejmu",
@@ -58,44 +298,12 @@
       "category": "other"
     },
     {
-      "title": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips, with two others also accused",
-      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-      "published": "Tue, 08 Dec 2026 17:48:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "published": "Tue, 08 Dec 2026 17:46:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Why the risks for a government shutdown this week are rising in Washington",
-      "link": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
-      "summary": "The chances of a government shutdown beginning this weekend are on the rise, meaning Americans could face travel disruptions, shuttered national parks and delays in getting benefits.",
-      "published": "Tue, 08 Dec 2026 17:30:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
       "title": "ZE PAK blisko wycofania z giełdy. Rodzina Solorzów kupiła 14,47 mln akcji",
       "link": "https://www.money.pl/gielda/ze-pak-blisko-wycofania-z-gieldy-rodzina-solorzow-kupila-14-47-mln-akcji-7359469544425856a.html",
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/5a62143d-ea1b-4839-9c3a-63d806c72b67\" width=\"308\" /> W wezwaniu na akcje ZE PAK zawarto transakcje obejmujące 14,47 mln walorów. Po ich rozliczeniu udział podmiotu kontrolowanego przez dzieci Zygmunta Solorza wzrośnie do 94,43 proc., czyli niemal do poziomu umożliwiającego przymusowy wykup pozostałych akcji.",
       "published": "Tue, 08 Dec 2026 17:24:44 +0100",
       "source": "Money.pl",
       "category": "pl"
-    },
-    {
-      "title": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why.",
-      "link": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
-      "summary": "AT&amp;T’s broadband stumble has sent shares of Charter and Comcast surging.",
-      "published": "Tue, 08 Dec 2026 17:19:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
     },
     {
       "title": "Saudyjczycy rozważają przejęcie znanego klubu",
@@ -122,14 +330,6 @@
       "category": "pl"
     },
     {
-      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-      "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
-      "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
-      "published": "Tue, 08 Dec 2026 17:11:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
       "title": "Etat czy ryczałt? Ekspert o podatkach i ryzyku w biznesie",
       "link": "https://www.money.pl/firma/etat-czy-ryczalt-ekspert-o-podatkach-i-ryzyku-w-biznesie-7359469030078848a.html",
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/a5de8ce0-52f1-44e9-b7c2-d1d20b0b6f02\" width=\"308\" /> Kamil Sobolewski analizuje obciążenia podatkowe w Polsce. Porównuje umowę o pracę z ryczałtem. Wskazuje na ryzyka działalności gospodarczej. Zwraca uwagę na wysokie koszty pracy i pułapki systemu podatkowego. Przedsiębiorcy ponoszą koszty nawet przy braku dochodów.",
@@ -146,28 +346,12 @@
       "category": "other"
     },
     {
-      "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-      "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
-      "published": "Tue, 08 Dec 2026 16:18:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
       "title": "Sukces skrajnej prawicy w Niemczech. \"Kordon sanitarny\" został przełamany",
       "link": "https://businessinsider.com.pl/wiadomosci/afd-ma-pierwszego-premiera-landu-sukces-skrajnej-prawicy-w-niemcech/dm6z8c9",
       "summary": "Niemiecka skrajna prawica po raz pierwszy od czasów II wojny światowej przejęła władzę w jednym z krajów związkowych, wstrząsając krajowym establishmentem politycznym — mimo wcześniejszych zapewnień kanclerza Friedricha Merza oraz innych liderów, że nie dopuszczą oni tego ugrupowania do rządów — pisze Bloomberg.",
       "published": "Tue, 08 Dec 2026 16:03:07 GMT",
       "source": "BusinessInsider.pl",
       "category": "other"
-    },
-    {
-      "title": "Why AT&T’s stock is falling in the wake of new financial projections",
-      "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
-      "summary": "While AT&amp;T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
-      "published": "Tue, 08 Dec 2026 16:03:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
     },
     {
       "title": "Hulajnoga elektryczna, która rozpędza się do 85 km/h. Cena zaskakuje",
@@ -184,14 +368,6 @@
       "published": "Tue, 08 Dec 2026 15:55:43 +0000",
       "source": "Comparic.pl",
       "category": "pl"
-    },
-    {
-      "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
-      "link": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
-      "summary": "Sam Altman says it’s now hard to look 10 or even three years ahead when it comes to investments.",
-      "published": "Tue, 08 Dec 2026 15:54:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
     },
     {
       "title": "Kurs EUR/USD zmierza w kierunku 1,0750?",
@@ -266,6 +442,14 @@
       "category": "other"
     },
     {
+      "title": "Twój obecny smartfon może być wart więcej, niż myślisz. Oto jak nie przepłacać za nowy",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/jak-obnizyc-koszt-zakupu-nowego-smartfona-wycena-telefonu-i-program-odkupu/m8c70qs",
+      "summary": "Potrafimy przez kilka tygodni śledzić ceny interesującego nas smartfona, by ostatecznie kupić go o 100 zł taniej. Po zakupie zdarza nam się jednak odłożyć do szuflady stare urządzenie, które wciąż jest warte znacznie więcej. Jak wynika z danych Eurostatu, takie postępowanie wcale nie należy do rzadkości. W planowaniu wydatków na elektronikę warto uwzględnić również wartość sprzętu, który już posia",
+      "published": "Tue, 08 Dec 2026 15:00:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
       "title": "Odkurza, zmywa podłogi na błysk i działa nawet w ciemności. To ulubiony robot Polaków",
       "link": "https://businessinsider.com.pl/technologie/odkurza-zmywa-podlogi-na-blysk-i-dziala-nawet-w-ciemnosci-to-ulubiony-robot-polakow/35yvzlf",
       "summary": "Ten robot zastąpi twój stary odkurzacz. Nie tylko szybko usuwa kurz i inne mikroelementy z płaskich powierzchni, ale również zmywa podłogi z ogromną dokładnością. Klienci cenią go też za to, że ma mocną baterię, omija przeszkody i sprząta nawet w trudno dostępnych miejscach pod meblami.",
@@ -306,163 +490,11 @@
       "category": "pl"
     },
     {
-      "title": "\"Chiny mają się otworzyć na Polskę\". Znamy kulisy rozmów w Pekinie",
-      "link": "https://businessinsider.com.pl/gospodarka/chiny-maja-sie-otworzyc-na-polske-to-mialo-pasc-na-spotkaniach/h7cdbh8",
-      "summary": "Do Chin poleciał nie tylko premier Donald Tusk, ale i całkiem pokaźna delegacja gospodarcza. Pekin przyznał, że obecnie w stosunkach handlowych jest duża nierównowaga na niekorzyść Warszawy, ale ma się to zmienić — opowiada w rozmowie z Business Insider Polska Wojciech Kostrzewa, który również uczestniczył w spotkaniach w Azji.",
-      "published": "Tue, 08 Dec 2026 14:08:36 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Grok na celowniku New York Timesa! Gazeta żąda od Elona Muska miliardów dolarów",
-      "link": "https://comparic.pl/grok-na-celowniku-new-york-timesa-gazeta-zada-od-elona-muska-miliardow-dolarow/",
-      "summary": "<p><img alt=\"ChatGPT AI Elon Musk SpaceX\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/ChatGPT-Image-21-maj-2026-12_18_24-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Grok, czatbot Elona Muska, stał się celem pozwu „New York Timesa”, który żąda od firmy SpaceXSI odszkodowania liczonego w m",
-      "published": "Tue, 08 Dec 2026 14:07:21 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Dino – czy koniec deflacji cen żywności zapowiada hossę? 4 kluczowe prognozy dla spółki. Sprawdzamy historię!",
-      "link": "https://comparic.pl/dino-czy-koniec-deflacji-cen-zywnosci-zapowiada-hosse-4-kluczowe-prognozy-dla-spolki-sprawdzamy-historie/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/dino-AI-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Dino Polska od miesięcy odczuwa skutki deflacji cen żywności, która ograniczyła wzrost sprzedaży porównywalnej LFL do zaledwie 0,1% w III kwartale 2026 roku. Jednocześnie koszty w",
-      "published": "Tue, 08 Dec 2026 14:00:14 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "99 zł za słuchawki z wyciszeniem 50 dB. Ten model Motoroli znika z półek",
-      "link": "https://businessinsider.com.pl/99-zl-za-sluchawki-z-wyciszeniem-50-db-ten-model-motoroli-znika-z-polek/wb1pz77",
-      "summary": "Słuchawki dokanałowe za niecałe sto złotych raczej nie oferują niczego ponad podstawowej jakości dźwięk. Chyba, że mówimy o modelu przecenionym, jak np. o Motoroli Moto Buds Bass ANC. W promocji z kodem rabatowym kosztują 99,99 zł, a na pokładzie mają aktywną redukcję hałasu do 50 dB, certyfikat Hi-Res Audio oraz duże przetworniki 12,4 mm. Z etui grają nawet 41 godzin, nie boją się deszczu, dobrze",
-      "published": "Tue, 08 Dec 2026 13:45:41 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
       "title": "Fala bankructw w Niemczech. Zagrożonych jest 305 tys. miejsc pracy",
       "link": "https://www.money.pl/gospodarka/fala-bankructw-w-niemczech-zagrozonych-jest-305-tys-miejsc-pracy-7359416274987456a.html",
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/2c93f0a5-ea6b-4d44-ae45-67a8c53a029f\" width=\"308\" /> W 2026 r. w Niemczech ogłoszono 26,2 tys. upadłości przedsiębiorstw. To o 9 proc. więcej niż rok wcześniej i najwięcej od 2012 r. Kryzys szczególnie mocno dotyka sektor usług oraz handel – podają \"Die Welt\" oraz \"Business Insider Germany\".",
       "published": "Tue, 08 Dec 2026 13:43:50 +0100",
       "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Francja jeszcze mocniej wchodzi w atom. Macron zapowiada",
-      "link": "https://businessinsider.com.pl/gospodarka/francja-stawia-na-energie-jadrowa-macron-ujawnia-nowe-lokalizacje-reaktorow/f5q2nlq",
-      "summary": "Emmanuel Macron wskazał cztery francuskie lokalizacje przeznaczone pod osiem kolejnych reaktorów jądrowych. Prezydent przedstawił te informacje we wtorek podczas posiedzenia Rady do spraw Polityki Nuklearnej, a przyjęte ustalenia oznaczają potwierdzenie rozszerzenia programu poza sześć bloków planowanych wcześniej.",
-      "published": "Tue, 08 Dec 2026 13:42:18 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Donald Tusk w Chinach. \"Ważne, by uniknąć wojny celnej\"",
-      "link": "https://businessinsider.com.pl/gospodarka/donald-tusk-w-chinach-wazne-by-uniknac-wojny-celnej/l0fdcb7",
-      "summary": "Donald Tusk ocenił, że to ważne, by uniknąć jakiejkolwiek wojny celnej między UE a Chinami. Jego zdaniem sytuacja na granicy polsko-białoruskiej będzie stabilniejsza po wtorkowych rozmowach z przedstawicielami Chin.",
-      "published": "Tue, 08 Dec 2026 13:37:27 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Ten legendarny kurort nad Morzem Czarnym znów jest na topie. Ceny trudne do przebicia!",
-      "link": "https://businessinsider.com.pl/lifestyle/podroze/ten-legendarny-kurort-nad-morzem-czarnym-znow-jest-na-topie-ceny-trudne-do-przebicia/cxw4ek5",
-      "summary": "Słoneczny Brzeg przez lata był jednym z najpopularniejszych wakacyjnych kierunków nad Morzem Czarnym, a dziś ponownie przyciąga turystów. Bułgarski kurort kusi szerokimi, piaszczystymi plażami, słoneczną pogodą i hotelami, które często oferują standard all inclusive w cenach trudnych do znalezienia w innych częściach Europy. Wśród licznych obiektów można znaleźć zarówno rodzinne resorty z aquapark",
-      "published": "Tue, 08 Dec 2026 13:18:27 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Decyzje RBA, RBNZ, BoC i Fed – festiwal banków centralnych",
-      "link": "https://comparic.pl/decyzje-rba-rbnzboc-i-fed-festiwal-bankow-centralnych/",
-      "summary": "<p><img alt=\"Dariusz Dargo zaprasza na przegląd wykresów na żywo o 17:30\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2022/01/gwzzpthw7yk-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Redaktor Comparic.pl oraz trader z wieloletnim doświadczeniem, Dariusz Dargo, zaprasza na przegląd wybranych wykresów",
-      "published": "Tue, 08 Dec 2026 13:17:27 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Pierwszy taki rząd od II wojny światowej. \"Historyczny punkt zwrotny\" dla Niemiec",
-      "link": "https://businessinsider.com.pl/gospodarka/afd-wygrala-glosowanie-w-landzie-historyczny-punkt-zwrotny-dla-niemiec/ljytb8n",
-      "summary": "Partia Alternatywa dla Niemiec (AfD) odniosła we wtorek zwycięstwo w głosowaniu parlamentarnym na premiera Saksonii-Anhalt. Pozwoliło jej to utworzyć pierwszy skrajnie prawicowy rząd landowy w Niemczech od czasów II wojny światowej — informuje Reuters.",
-      "published": "Tue, 08 Dec 2026 13:14:17 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Czynsze w Warszawie spadły o 9% w miesiąc. Najem najtańszy od marca 2023 r.",
-      "link": "https://comparic.pl/czynsze-w-warszawie-spadly-o-9-w-miesiac-najem-najtanszy-od-marca-2023-r/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/freepik-kryzys-crisis-rynek-nieruchomosci-sprzedaz-domow-dom-house-home-4-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Rynek najmu zaskoczył w listopadzie najemców, i to pozytywnie. Choć ofert ubyło, jak co roku po zakończeniu stude",
-      "published": "Tue, 08 Dec 2026 13:10:44 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Zaskakująco duży spadek w największej gospodarce Unii. To złe wieści dla Polski",
-      "link": "https://businessinsider.com.pl/gospodarka/niemiecki-przemysl-w-kryzysie-produkcja-spada-najmocniej-od-roku/sd6rclq",
-      "summary": "Licząc od 2021 r., produkcja przemysłu, czyli filaru niemieckiej gospodarki, obniżyła się o aż 10,1 proc. Najnowsze dane nie nastrajają optymizmem. Okazały się dużo gorsze od prognoz ekonomistów. Tak dużych spadków produkcji w Niemczech nie było od ponad roku. To wpłynie na eksport Polski do Niemiec.",
-      "published": "Tue, 08 Dec 2026 13:02:06 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Trans Polonia chce podbić Europę i szykuje kolejne przejęcie. Czy na wykres wróci euforia z początku roku?",
-      "link": "https://comparic.pl/trans-polonia-chce-podbic-europe-i-szykuje-kolejne-przejecie-czy-na-wykres-wroci-euforia-z-poczatku-roku/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2022/05/Capture-18-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Trans Polonia zawarła umowę o wyłączności negocjacyjnej dotyczącą potencjalnego przejęcia jednego z czołowych przewoźników ADR na południu Europy. Przejmowany podmiot działa na ",
-      "published": "Tue, 08 Dec 2026 12:59:22 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Rachunki za ogrzewanie poszybowały w górę? Ten gadżet znajdzie winowajcę",
-      "link": "https://businessinsider.com.pl/rachunki-za-ogrzewanie-poszybowaly-w-gore-ten-gadzet-znajdzie-winowajce/vsnhjj3",
-      "summary": "Sezon grzewczy od razu wskazuje wszelkie nieszczelności w domu lub w mieszkaniu. Zamiast zgadywać, którędy ucieka ciepło i dlaczego rachunki za ogrzewanie tak szybko rosną, lepiej to po prostu sprawdzić. Kamera termowizyjna Uni-T UTi712S kosztuje nieco ponad 500 zł, a w kilka minut wskaże nieszczelne okna, mostki termiczne oraz zapowietrzone grzejniki. Ma własny ekran 2,4 cala, mierzy temperatury ",
-      "published": "Tue, 08 Dec 2026 12:59:17 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Modivo może oddać połowę najlepszego biznesu – co dostanie w zamian? Dlaczego rynek reaguje nerwowo?",
-      "link": "https://comparic.pl/modivo-moze-oddac-polowe-najlepszego-biznesu-co-dostanie-w-zamian-dlaczego-rynek-reaguje-nerwowo/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/Modivo-AI-32424-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Modivo zawarło wstępne porozumienie z podmiotem działającym w imieniu funduszy zarządzanych lub doradzanych przez CVC Capital Partners w sprawie utworzenia wspólnego prz",
-      "published": "Tue, 08 Dec 2026 12:42:28 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Kim wymyślił, skąd weźmie pieniądze na okręty wojenne. Tak wygląda jego plan",
-      "link": "https://businessinsider.com.pl/wiadomosci/kim-wymyslil-skad-wezmie-pieniadze-na-okrety-uruchomil-aplikacje/y6178p5",
-      "summary": "Korea Północna zachęca swoich obywateli do przekazywania pieniędzy za pośrednictwem aplikacji, aby wesprzeć budowę nowych okrętów wojennych. Kim Dzong Un chce, by społeczeństwo przesyłało pieniądze przez aplikację w telefonie komórkowym jako wkład do państwowego funduszu obrony narodowej, edukacji, opieki nad dziećmi i kolei.",
-      "published": "Tue, 08 Dec 2026 12:40:18 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Dolar odbija! Euro atakuje 4,44 zł. Kursy walut NBP 8 grudnia 2026 r.",
-      "link": "https://comparic.pl/dolar-odbija-euro-atakuje-444-zl-kursy-walut-nbp-8-grudnia-2026-r/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/ChatGPT-Image-25-maj-2026-13_31_01-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>We wtorek, 8 grudnia 2026 r. kurs złotego mocno traci, a średnie kursy walut Narodowego Banku Polskiego (NBP) kształtują się następująco: dolar ameryk",
-      "published": "Tue, 08 Dec 2026 12:39:16 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Czy Bitcoin spadnie do zera? Analityk uspokaja i wyjaśnia przyczyny spadków",
-      "link": "https://comparic.pl/czy-bitcoin-spadnie-do-zera-analityk-uspokaja-i-wyjasnia-przyczyny-spadkow-08-12-2026/",
-      "summary": "<p><img alt=\"bitcoin\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/freepik-BTC-Bitcoin-17-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Cena Bitcoina ma za sobą spektakularną wyprzedaż, której skala od początku października br. przekroczyła 50%. Choć w ostatnich dniach kurs BTC/USD odbił z po",
-      "published": "Tue, 08 Dec 2026 12:27:34 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Bitmine kupuje kolejne 8623 ETH. Tom Lee ocenia obawy o zagrożenia kwantowe",
-      "link": "https://comparic.pl/bitmine-kupuje-kolejne-8623-eth-tom-lee-ocenia-obawy-o-zagrozenia-kwantowe/",
-      "summary": "<p><img alt=\"Ethereum\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/AI-Ethereum-ETH-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Bitmine Immersion Technologies kontynuuje akumulację Ethereum pomimo głębokiej przeceny na rynku kryptowalut. W ciągu ostatniego tygodnia spółka nabyła 8623 ETH,",
-      "published": "Tue, 08 Dec 2026 12:11:30 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Trzy biura, 49 spółek i ani jednej wspólnej! Nieoficjalne typy DM BOŚ na 2027 rok łączy z Erste i Noble tylko odzież",
-      "link": "https://comparic.pl/trzy-biura-49-spolek-i-ani-jednej-wspolnej-nieoficjalne-typy-dm-bos-na-2027-rok-laczy-z-erste-i-noble-tylko-odziez/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/04/freepik-mezczyzna-happy-sukces-szczescie-wygrana-win-zwyciestwo-zysk-profit-statystyka-praca-job-zatrudnienie-work-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Modivo i LPP to jedyne spółki, które na nieoficjalnej liście DM BOŚ na 20",
-      "published": "Tue, 08 Dec 2026 12:08:08 +0000",
-      "source": "Comparic.pl",
       "category": "pl"
     },
     {
@@ -518,14 +550,6 @@
       "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
       "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
       "published": "Tue, 01 Dec 2026 15:07:46 GMT",
-      "source": "CNBC",
-      "category": "us"
-    },
-    {
-      "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
-      "link": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
-      "summary": "The microdrama category has exploded at a time when traditional forms of media face waning interest and YouTube claims more viewing hours.",
-      "published": "Thu, 26 Nov 2026 18:27:43 GMT",
       "source": "CNBC",
       "category": "us"
     },
@@ -626,30 +650,6 @@
       "category": "pl"
     },
     {
-      "title": "Podatki i koszty zaskakują nowych przedsiębiorców. Raport Erste",
-      "link": "https://www.money.pl/firma/podatki-i-koszty-zaskakuja-nowych-przedsiebiorcow-raport-erste-7359090966305216a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/1af868fc-00e0-4aae-93f6-b3cf5d6768a9\" width=\"308\" /> Prowadzenie własnej firmy w Polsce to duże wyzwanie finansowe i organizacyjne. Z najnowszego raportu Erste Leasing wynika, że początkujący przedsiębiorcy często zderzają się z wyższymi kosztami, niż zakładali. Mimo trudności, większość z nich nie żałuje podjętej decyzji o",
-      "published": "Mon, 07 Dec 2026 15:19:22 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "\"Kill switch\". Bruksela szykuje potężny cios w Chiny",
-      "link": "https://www.money.pl/gospodarka/kill-switch-bruksela-szykuje-potezny-cios-w-chiny-7359052136442240a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/a70e1c33-8be0-4f7a-bfa9-75bfee81a571\" width=\"308\" /> Unia Europejska szykuje nowe narzędzia, które mają ograniczyć jej zależność gospodarczą od Chin. Jak informuje Bloomberg, Bruksela rozważa cła, ograniczenia importu i eksportu oraz wprowadzenie mechanizmu określanego jako \"kill switch\" (wyłącznik awaryjny), pozwalającego ",
-      "published": "Mon, 07 Dec 2026 13:13:21 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Trzy podwyżki w jeden dzień. Zmiana na stacjach od wtorku",
-      "link": "https://www.money.pl/gospodarka/we-wtorek-zmiana-na-stacjach-minister-oglosil-nowe-ceny-paliw-7359057191877056a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/6b444c9e-ce51-49e8-b7c6-2966ab1e769d\" width=\"308\" /> We wtorek 8 grudnia, włącznie, maksymalna cena dla benzyny Pb95 wynosić będzie 5,99 zł/l, dla benzyny Pb98 6,60 zł/l, a dla oleju napędowego 7,23 zł/l – poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw. Wszystkie paliwa więc podrożeją względem poni",
-      "published": "Mon, 07 Dec 2026 13:05:32 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
       "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
       "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
       "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
@@ -658,26 +658,66 @@
       "category": "us"
     },
     {
-      "title": "USA/ Bolton, były doradca, a następnie krytyk Trumpa skazany na pół roku więzienia",
-      "link": "https://www.bankier.pl/wiadomosc/USA-Bolton-byly-doradca-a-nastepnie-krytyk-Trumpa-skazany-na-pol-roku-wiezienia-9240501.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>John Bolton, były doradca, a następnie krytyk prezydenta Donalda Trumpa, został w piątek skazany na sześć miesięcy pozbawienia wolności za przekazywanie informacji niejawnych członkom rodziny. Prokuratorzy określili jego działania jako lekkomyślne narażenie bezpieczeństwa narodowego USA.</p>",
-      "published": "Fri, 4 Dec 2026 20:20:00 +0100",
+      "title": "Europa w tym Ukraina wzywają Rosję do zaangażowania się w negocjacje ws. zakończenia wojny",
+      "link": "https://www.bankier.pl/wiadomosc/Europa-w-tym-Ukraina-wzywaja-Rosje-do-zaangazowania-sie-w-negocjacje-ws-zakonczenia-wojny-9240540.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Kraje E5, w tym Polska, a także NATO, UE i Ukraina wezwały w piątek we wspólnym oświadczeniu Rosję do tego, by bez zwłoki zaangażowała się w merytoryczne negocjacje dotyczące zakończenia wojny. Tego dnia przeprowadzono kolejne rozmowy z USA na temat działań na rzecz pokoju.</p>",
+      "published": "Fri, 4 Dec 2026 23:38:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "Bartol: koperta narodowa w planowanym budżecie UE to ok. 122 mld euro",
-      "link": "https://www.bankier.pl/wiadomosc/Bartol-koperta-narodowa-w-planowanym-budzecie-UE-to-ok-122-mld-euro-9240500.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>W przygotowywanym budżecie UE na lata 2028–2034 główna koperta narodowa dla Polski dot. wspólnej polityki rolnej i funduszy polityki spójności to ok. 122 mld euro – poinformowała PAP minister funduszy i polityki regionalnej Agnieszka Bartol, która w piątek była w Zielonej Górze.</p>",
-      "published": "Fri, 4 Dec 2026 20:16:00 +0100",
+      "title": "Komunikat Totalizatora Sportowego (04-12-2026)",
+      "link": "https://www.bankier.pl/wiadomosc/Komunikat-Totalizatora-Sportowego-04-12-2026-9240538.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Komunikat Totalizatora Sportowego</p>",
+      "published": "Fri, 4 Dec 2026 22:49:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "AFP: Christine Lagarde została wybrana na przewodniczącą Światowego Forum Ekonomicznego (opis)",
-      "link": "https://www.bankier.pl/wiadomosc/AFP-Christine-Lagarde-zostala-wybrana-na-przewodniczaca-Swiatowego-Forum-Ekonomicznego-opis-9240490.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Prezeska Europejskiego Banku Centralnego (EBC) Christine Lagarde została w piątek wybrana na przewodniczącą Światowego Forum Ekonomicznego (WEF), które organizuje coroczny gospodarczy szczyt w szwajcarskim Davos - podała AFP. </p>",
-      "published": "Fri, 4 Dec 2026 19:57:00 +0100",
+      "title": "DZIEŃ NA RYNKACH: Giełdy w USA wyraźnie w dół, Spadkom przewodziła Nvidia",
+      "link": "https://www.bankier.pl/wiadomosc/DZIEN-NA-RYNKACH-Gieldy-w-USA-wyraznie-w-dol-Spadkom-przewodzila-Nvidia-9240532.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Piątkowa sesja na Wall Street zakończyła się wyraźnymi spadkami głównych indeksów. Nasdaq zniżkował ponad 2 proc., a liderem przeceny był producent chipów Nvidia. </p>",
+      "published": "Fri, 4 Dec 2026 22:16:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "RCB odwołało alert dla woj. lubelskiego; brak zagrożenia na terenie Polski (opis)",
+      "link": "https://www.bankier.pl/wiadomosc/RCB-odwolalo-alert-dla-woj-lubelskiego-brak-zagrozenia-na-terenie-Polski-opis-9240533.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>W piątek ok. godz. 21.30 Rządowe Centrum Bezpieczeństwa odwołało alert o zagrożeniu atakiem z powietrza na terenie części woj. lubelskiego, związany z uderzeniami Rosji na cele w zachodniej Ukrainie. Żaden obiekt nie naruszył polskiej przestrzeni powietrznej - poinformowało Dowództwo Operacyjne RSZ.</p>",
+      "published": "Fri, 4 Dec 2026 22:16:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "USA/ CBS: „strategiczny partner” Nvidii powiązany z chińskim państwem",
+      "link": "https://www.bankier.pl/wiadomosc/USA-CBS-strategiczny-partner-Nvidii-powiazany-z-chinskim-panstwem-9240531.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Hongkońska firma VSETECS, przedstawiająca się jako „kluczowy partner strategiczny” Nvidii w Azji Południowo-Wschodniej, jest częściowo własnością chińskiego koncernu państwowego - podała w piątek telewizja CBS. Jego władze mają też powiązania z chińskim wojskiem.</p>",
+      "published": "Fri, 4 Dec 2026 22:11:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Advanced Medical Equipment SA: Zakończenie subskrypcji lub sprzedaży, związanej z wprowadzeniem instrumentów finansowych emitenta do obrotu w alternatywnym systemie",
+      "link": "https://www.bankier.pl/wiadomosc/Advanced-Medical-Equipment-SA-Zakonczenie-subskrypcji-lub-sprzedazy-zwiazanej-z-wprowadzeniem-instrumentow-finansowych-emitenta-do-obrotu-w-alternatywnym-systemie-9240528.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Poniższe streszczenie ma charakter wyłącznie informacyjny i zostało przygotowane przy wykorzystaniu sztucznej inteligencji. Oficjalną wersją komunikatu jest pełna treść zawarta w załącznikach do raportu. Przed podjęciem decyzji inwestycyjnych...</p>",
+      "published": "Fri, 4 Dec 2026 22:03:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "KALENDARIUM - WYKAZ WYDARZEŃ sobota, 5 grudnia 2026",
+      "link": "https://www.bankier.pl/wiadomosc/KALENDARIUM-WYKAZ-WYDARZEN-sobota-5-grudnia-2026-9240520.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Uwaga: nie wszystkie wymienione w kalendarium imprezy są przez PAP obsługiwane!</p>",
+      "published": "Fri, 4 Dec 2026 21:31:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Szczecin/ Premiera dokumentu o strajku milicjantów w stoczni przed stanem wojennym",
+      "link": "https://www.bankier.pl/wiadomosc/Szczecin-Premiera-dokumentu-o-strajku-milicjantow-w-stoczni-przed-stanem-wojennym-9240516.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Film dokumentalny „Centrala nie ocali” Pawła Domańskiego i Marcina Majerskiego, o głodówce milicjantów tuż przed wprowadzeniem stanu wojennego i pomagającym im stoczniowcach, obejrzeli w piątek bohaterowie strajku w 1981 r. i kilkuset szczecinian.</p>",
+      "published": "Fri, 4 Dec 2026 21:29:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
@@ -690,18 +730,18 @@
       "category": "pl"
     },
     {
-      "title": "Wrocław/ Wydawnictwo Ossolineum laureatem Nagrody Edytorskiej Pióro Fredry",
-      "link": "https://www.bankier.pl/wiadomosc/Wroclaw-Wydawnictwo-Ossolineum-laureatem-Nagrody-Edytorskiej-Pioro-Fredry-9240488.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Wydawnictwo Ossolineum otrzymało Pióro Fredry – główną nagrodę w konkursie na najlepszą edytorsko publikację – za książkę „O człowieku, który chciał objąć cały świat. Leksykon”. Nagrodę wręczono w piątek podczas 34. Wrocławskich Targów Dobrych Książek.</p>",
-      "published": "Fri, 4 Dec 2026 19:50:00 +0100",
+      "title": "Sejm/ Projekt podnoszący wysokość dziennej stawki grzywny - do komisji",
+      "link": "https://www.bankier.pl/wiadomosc/Sejm-Projekt-podnoszacy-wysokosc-dziennej-stawki-grzywny-do-komisji-9240487.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Dziesięciokrotne podniesienie dolnej i pięciokrotne górnej granicy stawki dziennej grzywny -przewiduje projekt noweli Kodeksu karnego, który w piątek został skierowany do dalszych prac w sejmowej komisji. Gdyby zmiany weszły w życie, minimalna grzywna wynosiłaby 1 tys. zł a maksymalna - 5 mln 400 tys.</p>",
+      "published": "Fri, 4 Dec 2026 19:41:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "MKiŚ: Rozmowy o przyszłości transportu do Morskiego Oka (komunikat)",
-      "link": "https://www.bankier.pl/wiadomosc/MKiS-Rozmowy-o-przyszlosci-transportu-do-Morskiego-Oka-komunikat-9240486.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>- Ministerstwo Klimatu i Środowiska informuje:4 grudnia 2026 r. w Ministerstwie Klimatu i Środowiska odbyło się spotkanie z udziałem Starosty Tatrzańskiego, przedstawicieli Tatrzańskiego Parku Narodowego, fiakrów oraz organizacji prozwierzęcych.Ministerstwo...</p>",
-      "published": "Fri, 4 Dec 2026 19:40:00 +0100",
+      "title": "Mazowieckie/ Samochód ominął rogatki i wjechał pod pociąg koło Grójca; kierowca zginął (aktl.)",
+      "link": "https://www.bankier.pl/wiadomosc/Mazowieckie-Samochod-ominal-rogatki-i-wjechal-pod-pociag-kolo-Grojca-kierowca-zginal-aktl-9240483.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Na strzeżonym przejeździe kolejowym w okolicach Grójca samochód osobowy ominął opuszczoną rogatkę i zderzył się z pociągiem Intercity. 33-letni kierowca zginął, nikomu z pasażerów i załogi pociągu nic się nie stało - powiedziała sierż. sztab. Elżbieta Dąbrowska z policji w Grójcu.</p>",
+      "published": "Fri, 4 Dec 2026 19:36:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
@@ -714,50 +754,42 @@
       "category": "pl"
     },
     {
-      "title": "Karol Strasburger o Kazimierzu Kaczorze: był świetnym aktorem, świetnym kolegą; był człowiekiem pozytywnym",
-      "link": "https://www.bankier.pl/wiadomosc/Karol-Strasburger-o-Kazimierzu-Kaczorze-byl-swietnym-aktorem-swietnym-kolega-byl-czlowiekiem-pozytywnym-9240479.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Był świetnym aktorem, świetnym kolegą, a przede wszystkim wnosił swoją osobą bardzo dużo takiej radości, optymizmu. Był człowiekiem pozytywnym — wspominał Kazimierza Kaczora aktor i prezenter telewizyjny Karol Strasburger.</p>",
-      "published": "Fri, 4 Dec 2026 19:28:00 +0100",
+      "title": "Tatry/ Powiat przywróci przewozy konne do Morskiego Oka mimo sprzeciwu resortu klimatu",
+      "link": "https://www.bankier.pl/wiadomosc/Tatry-Powiat-przywroci-przewozy-konne-do-Morskiego-Oka-mimo-sprzeciwu-resortu-klimatu-9240470.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Powiat tatrzański samodzielnie zorganizuje przewozy konne na pełnej trasie do Morskiego Oka – zapowiedział w piątek starosta Andrzej Skupień. Resort klimatu podtrzymuje stanowisko, że konie nie powinny jeździć powyżej Wodogrzmotów Mickiewicza.</p>",
+      "published": "Fri, 4 Dec 2026 18:58:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "Christine Lagarde wybrana na przewodniczącą Światowego Forum Ekonomicznego",
-      "link": "https://www.bankier.pl/wiadomosc/Christine-Lagarde-wybrana-na-przewodniczaca-Swiatowego-Forum-Ekonomicznego-9240469.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Prezeska Europejskiego Banku Centralnego (EBC) Christine Lagarde została w piątek wybrana na przewodniczącą Światowego Forum Ekonomicznego (WEF), które organizuje coroczny gospodarczy szczyt w szwajcarskim Davos - podała AFP. </p>",
-      "published": "Fri, 4 Dec 2026 18:54:00 +0100",
+      "title": "Państwowa Inspekcja Pracy uruchomi infolinię do zgłaszania zbyt niskiej temperatury w miejscu pracy",
+      "link": "https://www.bankier.pl/wiadomosc/Panstwowa-Inspekcja-Pracy-uruchomi-infolinie-do-zglaszania-zbyt-niskiej-temperatury-w-miejscu-pracy-9240463.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Państwowa Inspekcja Pracy od poniedziałku uruchomi infolinię, za pośrednictwem której będzie można zgłosić zbyt niską temperaturę w miejscu pracy. Numer: 22 626 43 67, będzie dostępny dla pracowników w godzinach 9.00–15.00 we wszystkie dni robocze – poinformowała w piątek PIP.</p>",
+      "published": "Fri, 4 Dec 2026 18:47:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "MONNARI TRADE S.A.: Skup akcji własnych",
-      "link": "https://www.bankier.pl/wiadomosc/MONNARI-TRADE-S-A-Skup-akcji-wlasnych-9240460.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘSpis załączników:Zestawienie skup 4.12.2026.pdf td.td-text, th.td-text { word-break:...</p>",
-      "published": "Fri, 4 Dec 2026 18:26:00 +0100",
+      "title": "Energa wybuduje hybrydowe instalacje OZE z magazynami energii",
+      "link": "https://www.bankier.pl/wiadomosc/Energa-wybuduje-hybrydowe-instalacje-OZE-z-magazynami-energii-9240437.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Grupa Energa wybuduje hybrydowe instalacje OZE z magazynami energii. Generalnym wykonawcą projektów została firma Electrum - podała Energa w komunikacie.</p>",
+      "published": "Fri, 4 Dec 2026 17:53:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "Urugwaj/ Prezydent Argentyny: wejście w życie umowy z UE priorytetem przewodnictwa w Mercosurze",
-      "link": "https://www.bankier.pl/wiadomosc/Urugwaj-Prezydent-Argentyny-wejscie-w-zycie-umowy-z-UE-priorytetem-przewodnictwa-w-Mercosurze-9240456.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Prezydent Argentyny Javier Milei oświadczył w piątek podczas szczytu Mercosuru w stolicy Urugwaju, że priorytetem argentyńskiego przewodnictwa w bloku będzie usunięcie wszelkich przeszkód stojących na drodze do pełnego wejścia w życie umowy handlowej z UE - podała agencja Reutera.</p>",
-      "published": "Fri, 4 Dec 2026 18:20:00 +0100",
+      "title": "MZ zmieniło zasady finansowania części szpitali i przedłużyło abolicję za brak lekarza w karetkach",
+      "link": "https://www.bankier.pl/wiadomosc/MZ-zmienilo-zasady-finansowania-czesci-szpitali-i-przedluzylo-abolicje-za-brak-lekarza-w-karetkach-9240436.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Gwarantowany ryczałt finansowy dla kluczowych terytorialnie szpitali oraz przedłużenie okresu bez kar dla pogotowia ratowniczego za brak lekarzy w karetkach – to zmiany, które wprowadza rozporządzenie Ministerstwa Zdrowia opublikowane w piątek w Dzienniku Ustaw. Wchodzi ono w życie w sobotę.</p>",
+      "published": "Fri, 4 Dec 2026 17:51:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "MS: Sąd odmówił wstrzymania decyzji o odwołaniu Michała Sopińskiego z funkcji Rektora-Komendanta AWS (komunikat)",
-      "link": "https://www.bankier.pl/wiadomosc/MS-Sad-odmowil-wstrzymania-decyzji-o-odwolaniu-Michala-Sopinskiego-z-funkcji-Rektora-Komendanta-AWS-komunikat-9240451.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>- Ministerstwo Sprawiedliwości informuje:Wojewódzki Sąd Administracyjny w Warszawie w pełni podzielił stanowisko Ministra Sprawiedliwości i odmówił wstrzymania wykonania decyzji o odwołaniu Michała Sopińskiego z funkcji Rektora-Komendanta...</p>",
-      "published": "Fri, 4 Dec 2026 18:15:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "PHN SA (21/2026) Powołanie Członka Zarządu ds. Zarządzania Aktywami Nieruchomościowymi",
-      "link": "https://www.bankier.pl/wiadomosc/PHN-SA-21-2026-Powolanie-Czlonka-Zarzadu-ds-Zarzadzania-Aktywami-Nieruchomosciowymi-9240426.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Raport bieżący z plikiem 21/2026</p>",
-      "published": "Fri, 4 Dec 2026 17:33:00 +0100",
+      "title": "Kuba/ Władze o zrzucie ulotek nad Hawaną: kontrrewolucyjna prowokacja i agresywna eskalacja",
+      "link": "https://www.bankier.pl/wiadomosc/Kuba-Wladze-o-zrzucie-ulotek-nad-Hawana-kontrrewolucyjna-prowokacja-i-agresywna-eskalacja-9240435.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Władze Kuby kategorycznie zaprotestowały w piątek przeciw zrzutowi ulotek nad Hawaną, do którego doszło tego dnia rano. Akcję, do przeprowadzenia której jak dotąd nikt się nie przyznał, określono mianem „kontrrewolucyjnej prowokacji” i „agresywnej eskalacji”.</p>",
+      "published": "Fri, 4 Dec 2026 17:48:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
@@ -770,50 +802,18 @@
       "category": "pl"
     },
     {
-      "title": "Syria/ Cztery osoby zginęły w izraelskim ostrzale w pobliżu Wzgórz Golan",
-      "link": "https://www.bankier.pl/wiadomosc/Syria-Cztery-osoby-zginely-w-izraelskim-ostrzale-w-poblizu-Wzgorz-Golan-9240402.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Co najmniej cztery osoby zginęły w ostrzale na południa Syrii w pobliżu Wzgórz Golan - poinformował w piątek izraelski minister obrony Israel Kac. Według izraelskiej armii „dżihadyści” weszli do kontrolowanej przez Izrael strefy. Władze w Damaszku zapowiedziały dochodzenie.</p>",
-      "published": "Fri, 4 Dec 2026 17:01:00 +0100",
+      "title": "ECC GAMES S.A.: Informacja o transakcjach wykonywanych przez osoby pełniące obowiązki zarządcze",
+      "link": "https://www.bankier.pl/wiadomosc/ECC-GAMES-S-A-Informacja-o-transakcjach-wykonywanych-przez-osoby-pelniace-obowiazki-zarzadcze-9240413.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. MESSAGE (ENGLISH VERSION)3. INFORMACJE O PODMIOCIE4. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘSpis załączników:pdf td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word;...</p>",
+      "published": "Fri, 4 Dec 2026 17:11:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "REMAK: Aneks do Umowy",
-      "link": "https://www.bankier.pl/wiadomosc/REMAK-Aneks-do-Umowy-9240383.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing:...</p>",
-      "published": "Fri, 4 Dec 2026 16:27:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "AGENCJA ROZWOJU INNOWACJI S.A.: Ustalenie szczegółowych warunków oferty publicznej akcji serii G oraz rezygnacja z wprowadzenia praw poboru do obrotu",
-      "link": "https://www.bankier.pl/wiadomosc/AGENCJA-ROZWOJU-INNOWACJI-S-A-Ustalenie-szczegolowych-warunkow-oferty-publicznej-akcji-serii-G-oraz-rezygnacja-z-wprowadzenia-praw-poboru-do-obrotu-9240371.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. MESSAGE (ENGLISH VERSION)3. INFORMACJE O PODMIOCIE4. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing: border-box;...</p>",
-      "published": "Fri, 4 Dec 2026 16:05:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "TFI Allianz Polska SA wartości jednostek uczestnictwa",
-      "link": "https://www.bankier.pl/wiadomosc/TFI-Allianz-Polska-SA-wartosci-jednostek-uczestnictwa-9240346.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>TFI Allianz Polska SA wartości jednostek na dzień: 2026-12-03</p>",
-      "published": "Fri, 4 Dec 2026 15:38:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "USA/ Trump: chciałbym, by przesłuchania Nvidii skończyły się, by Huang mógł wrócić do pracy",
-      "link": "https://www.bankier.pl/wiadomosc/USA-Trump-chcialbym-by-przesluchania-Nvidii-skonczyly-sie-by-Huang-mogl-wrocic-do-pracy-9240342.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Prezydent USA Donald Trump powiedział w piątek, że podczas przesłuchań szefa Nvidii Jensena Huanga przed komisją Senatu nie widział nic, co mogłoby zmusić Huanga do opuszczenia firmy. Oznajmił, że chce zakończenia wysłuchań przed Kongresem, by Huang mógł wrócić do pracy.</p>",
-      "published": "Fri, 4 Dec 2026 15:33:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Francja/ Sikorski o rzekomej rozmowie Macrona z Burnhamem: niemożliwa, zdumiewające, że ktoś uwierzył",
-      "link": "https://www.bankier.pl/wiadomosc/Francja-Sikorski-o-rzekomej-rozmowie-Macrona-z-Burnhamem-niemozliwa-zdumiewajace-ze-ktos-uwierzyl-9240322.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Wicepremier i szef MSZ Radosław Sikorski powiedział w piątek, komentując rozpowszechnioną przez rosyjską propagandę rzekomą rozmowę liderów Francji i Wielkiej Brytanii Emmanuela Macrona i Andy'ego Burnhama, że taka rozmowa jest niemożliwa i to, że ktoś w nią uwierzył, jest zdumiewające.</p>",
-      "published": "Fri, 4 Dec 2026 14:57:00 +0100",
+      "title": "Powrót do czasów Barclays Premier League w EA SPORTS FC",
+      "link": "https://www.bankier.pl/wiadomosc/Powrot-do-czasow-Barclays-Premier-League-w-EA-SPORTS-FC-9240453.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Premier League Barclaysmen wracają do gry przywołując wspomnienia jednych z najbardziej kultowych czasów angielskiej piłki w trybie FUT w EA SPORTS FC 27. Klimat czasów Barclays Premier League powraca...</p>",
+      "published": "Fri, 4 Dec 2026 16:33:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
