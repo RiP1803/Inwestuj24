@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:12:32.358960",
+  "generated_at": "2026-12-12T14:33:21.786982",
   "articles": [
     {
       "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
@@ -18,14 +18,6 @@
       "category": "us"
     },
     {
-      "title": "Ministerstwo szykuje zmiany w podatkach. Ekspert ostrzega małe firmy",
-      "link": "https://www.money.pl/gospodarka/ministerstwo-szykuje-zmiany-w-podatkach-ekspert-ostrzega-male-firmy-7359681805617600a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/7360c87e-2902-44ff-a570-5019a1ee81a8\" width=\"308\" /> Ministerstwo Finansów chce skończyć z bezterminowymi interpretacjami podatkowymi. Dokumenty wydane przed 2023 rokiem, o ile nie zostaną przedłużone, mają stracić ważność z końcem czerwca 2028 r. Chodzi o setki tysięcy rozstrzygnięć podatkowych. – Mały przedsiębiorca, któr",
-      "published": "Wed, 09 Dec 2026 20:45:59 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
       "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
       "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
       "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
@@ -42,28 +34,12 @@
       "category": "us"
     },
     {
-      "title": "Nie będzie żadnej likwidacji PIT, CIT i ZUS. I Braun to wie [OPINIA]",
-      "link": "https://www.money.pl/gospodarka/nie-bedzie-zadnej-likwidacji-pit-cit-i-zus-i-braun-to-wie-opinia-7359788398041120a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/db40ff71-8908-44e5-8760-89d0a0c18eea\" width=\"308\" /> Choć Grzegorz Braun i skupiona wokół niego grupa mniej lub bardziej ekscentrycznych postaci nazywają się konserwatystami, to w rzeczywistości proponują wersję świata dla entuzjastów filmów z żółtymi napisami. Nie będzie żadnego \"wygaszania\" PIT-u, CIT-u, ZUS-u i VAT-u – p",
-      "published": "Wed, 09 Dec 2026 18:13:01 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
       "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
       "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
       "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
       "published": "Wed, 09 Dec 2026 17:22:45 GMT",
       "source": "CNBC",
       "category": "us"
-    },
-    {
-      "title": "Zwolnienia i niewypłacalność Orlenu na Litwie? Prezes spółki ostrzega",
-      "link": "https://www.money.pl/gospodarka/zwolnienia-i-niewyplacalnosc-orlenu-na-litwie-prezes-spolki-ostrzega-7359789190846944a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/4c3d56df-d66b-4801-8ad5-4d3f590fc597\" width=\"308\" /> Wprowadzenie na Litwie tzw. podatku od nadzwyczajnych zysków może doprowadzić do czasowej niewypłacalności rafinerii Orlen Lietuva w Możejkach i zwolnienia blisko 150 pracowników – ostrzegł prezes spółki Dariusz Zonenberg.",
-      "published": "Wed, 09 Dec 2026 14:57:00 +0100",
-      "source": "Money.pl",
-      "category": "pl"
     },
     {
       "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
@@ -80,6 +56,30 @@
       "published": "Wed, 09 Dec 2026 12:51:21 GMT",
       "source": "CNBC",
       "category": "us"
+    },
+    {
+      "title": "USA/ Media: szef Pentagonu rozważa wstrzymanie wsparcia dla Ukrainy i wycofanie sił z Europy (krótka)",
+      "link": "https://www.bankier.pl/wiadomosc/USA-Media-szef-Pentagonu-rozwaza-wstrzymanie-wsparcia-dla-Ukrainy-i-wycofanie-sil-z-Europy-krotka-9241416.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Szef Pentagonu Pete Hegseth rozważa wstrzymanie wszelkiego wsparcia dla Ukrainy oraz wycofanie amerykańskich żołnierzy z Europy w razie paraliżu finansowania rządu (shutdownu) - wynika z projektu dokumentu, który cytuje dziennik „Wall Street Journal” („WSJ”).</p>",
+      "published": "Tue, 8 Dec 2026 01:31:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "USA/ Media: Demokraci zbadają losy 300 mln dol. z ugody z TikTokiem; w tle projekty budowlane Trumpa",
+      "link": "https://www.bankier.pl/wiadomosc/USA-Media-Demokraci-zbadaja-losy-300-mln-dol-z-ugody-z-TikTokiem-w-tle-projekty-budowlane-Trumpa-9241415.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Demokraci ogłosili w poniedziałek wszczęcie dochodzenia w sprawie decyzji administracji Donalda Trumpa o przeznaczeniu 300 mln dol. z ugody z TikTokiem na projekty budowlane prezydenta, w tym na łuk triumfalny, który ma powstać pod Waszyngtonem.</p>",
+      "published": "Tue, 8 Dec 2026 01:09:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Serbia/ Akt oskarżenia wobec podejrzanych o przerzut materiałów wybuchowych z Rosji do UE",
+      "link": "https://www.bankier.pl/wiadomosc/Serbia-Akt-oskarzenia-wobec-podejrzanych-o-przerzut-materialow-wybuchowych-z-Rosji-do-UE-9241414.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Prokuratura w Suboticy na północy Serbii poinformowała w poniedziałek, że wniosła akt oskarżenia przeciwko siedmiu podejrzanym o przerzut materiałów wybuchowych oraz dronów z terytorium Rosji do krajów Unii Europejskiej w okresie od grudnia 2025 r. do października 2026 r.</p>",
+      "published": "Tue, 8 Dec 2026 00:26:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
     },
     {
       "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
@@ -162,220 +162,388 @@
       "category": "pl"
     },
     {
-      "title": "GPW: w sprawie zmiany Szczegółowych Zasad Obrotu Giełdowego",
-      "link": "https://www.bankier.pl/wiadomosc/GPW-w-sprawie-zmiany-Szczegolowych-Zasad-Obrotu-Gieldowego-9241342.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Uchwała Nr 1675/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 7 grudnia 2026 r. w sprawie zmiany Szczegółowych Zasad Obrotu Giełdowego </p>",
-      "published": "Mon, 7 Dec 2026 18:58:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Watykan/ Na Placu Świętego Piotra zapalono lampki na choince i odsłonięto szopkę",
-      "link": "https://www.bankier.pl/wiadomosc/Watykan-Na-Placu-Swietego-Piotra-zapalono-lampki-na-choince-i-odslonieto-szopke-9241338.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Na choince stojącej na Placu Świętego Piotra zapalono w poniedziałek lampki. Po raz pierwszy jednocześnie zainaugurowano też największą na świecie świetlną choinkę, czyli instalację z lamp na wzgórzu w miejscowości Gubbio w Umbrii. Przed bazyliką watykańską została odsłonięta szopka.</p>",
-      "published": "Mon, 7 Dec 2026 18:44:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "RPO: zwróciłam się do MSWiA o zmianę przepisów o zgromadzeniach cyklicznych",
-      "link": "https://www.bankier.pl/wiadomosc/RPO-zwrocilam-sie-do-MSWiA-o-zmiane-przepisow-o-zgromadzeniach-cyklicznych-9241329.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Rzeczniczka Praw Obywatelskich Sylwia Gregorczyk-Abram zwróciła się do MSWiA o zmianę przepisów o zgromadzeniach cyklicznych. Uzasadniając w poniedziałek swoją decyzję, podkreśliła, że obecne rozwiązania budzą poważne wątpliwości konstytucyjne m.in. w zakresie wolności zgromadzeń.</p>",
-      "published": "Mon, 7 Dec 2026 18:25:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Prezydent podpisał nowelę umożliwiającą ubezpieczycielom dostęp do numerów PESEL ich klientów",
-      "link": "https://www.bankier.pl/wiadomosc/Prezydent-podpisal-nowele-umozliwiajaca-ubezpieczycielom-dostep-do-numerow-PESEL-ich-klientow-9241325.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Ubezpieczyciele będą mogli odpłatnie sprawdzić w rejestrze PESEL, czy dane z dowodów osobistych ich klientów są aktualne - zakłada ustawa, którą w poniedziałek podpisał prezydent Karol Nawrocki.</p>",
-      "published": "Mon, 7 Dec 2026 18:19:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "cyber_Folks S.A.: Powiadomienie o transakcjach w trybie art. 19 MAR",
-      "link": "https://www.bankier.pl/wiadomosc/cyber-Folks-S-A-Powiadomienie-o-transakcjach-w-trybie-art-19-MAR-9241324.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘSpis załączników:26_12_03_MAR19-Fundacja_Rodzina_J._i_M_Dwernickich.pdf td.td-text,...</p>",
-      "published": "Mon, 7 Dec 2026 18:15:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "S&P Global Ratings podtrzymał rating kredytowy MOL na poziomie \"BBB-\"",
-      "link": "https://www.bankier.pl/wiadomosc/S-P-Global-Ratings-podtrzymal-rating-kredytowy-MOL-na-poziomie-BBB-9241319.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Agencja S&amp;P Global Ratings podtrzymała rating kredytowy MOL na poziomie \"BBB-\" - podała spółka w komunikacie. (PAP Biznes)</p>",
-      "published": "Mon, 7 Dec 2026 18:12:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Zamknięcia na giełdach w Europie (tabela)",
-      "link": "https://www.bankier.pl/wiadomosc/Zamkniecia-na-gieldach-w-Europie-tabela-9241311.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Poniżej zamknięcia i zmiany wybranych indeksów giełdowych w Europie.</p>",
-      "published": "Mon, 7 Dec 2026 18:02:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Comp zaprasza do składania ofert sprzedaży do 291.667 akcji spółki po cenie 120 zł za papier",
-      "link": "https://www.bankier.pl/wiadomosc/Comp-zaprasza-do-skladania-ofert-sprzedazy-do-291-667-akcji-spolki-po-cenie-120-zl-za-papier-9241312.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Comp zaprosił do składania ofert sprzedaży nie więcej niż 291.667 akcji własnych, stanowiących do 1,48 proc. ogólnej liczby głosów, po cenie 120 zł za akcję - poinformowała spółka w komunikacie. </p>",
-      "published": "Mon, 7 Dec 2026 18:02:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "PAP planuje (wtorek, 8 grudnia)",
-      "link": "https://www.bankier.pl/wiadomosc/PAP-planuje-wtorek-8-grudnia-9241307.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Przekazujemy informacje o planowanych na wtorek materiałach własnych i ważniejszych obsługach.W godz. 5.00-9.00 nadamy m.in.:- depeszę w związku z uroczystością Niepokalanego Poczęcia Najświętszej Maryi Panny, obchodzoną w Kościele...</p>",
-      "published": "Mon, 7 Dec 2026 18:01:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Niemcy/ Bundeswehra przywróciła obronę przeciwlotniczą wojsk lądowych",
-      "link": "https://www.bankier.pl/wiadomosc/Niemcy-Bundeswehra-przywrocila-obrone-przeciwlotnicza-wojsk-ladowych-9241293.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Bundeswehra ponownie utworzyła siły obrony przeciwlotniczej wojsk lądowych, które mają zwalczać drony i pociski atakujące oddziały na polu walki; formacja ta została rozwiązana ponad 14 lat temu - poinformowała w poniedziałek agencja dpa.</p>",
-      "published": "Mon, 7 Dec 2026 17:48:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Wyniki wezwania do zapisywania się na sprzedaż akcji spółki ZEPAK S.A",
-      "link": "https://www.bankier.pl/wiadomosc/Wyniki-wezwania-do-zapisywania-sie-na-sprzedaz-akcji-spolki-ZEPAK-S-A-9241290.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Wyniki wezwania do zapisywania się na sprzedaż akcji spółki ZEPAK S.A - komunikat</p>",
-      "published": "Mon, 7 Dec 2026 17:47:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "BENEFIT SYSTEMS SA (53/2026) Rezygnacja Członka Rady Nadzorczej",
-      "link": "https://www.bankier.pl/wiadomosc/BENEFIT-SYSTEMS-SA-53-2026-Rezygnacja-Czlonka-Rady-Nadzorczej-9241278.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Raport bieżący z plikiem 53/2026</p>",
-      "published": "Mon, 7 Dec 2026 17:24:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "BENEFIT SYSTEMS S.A.: Rezygnacja Członka Rady Nadzorczej",
-      "link": "https://www.bankier.pl/wiadomosc/BENEFIT-SYSTEMS-S-A-Rezygnacja-Czlonka-Rady-Nadzorczej-9241280.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing:...</p>",
-      "published": "Mon, 7 Dec 2026 17:23:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "PEPEES SA (30/2026) Powołanie Prezesa Zarządu",
-      "link": "https://www.bankier.pl/wiadomosc/PEPEES-SA-30-2026-Powolanie-Prezesa-Zarzadu-9241261.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Raport bieżący z plikiem 30/2026</p>",
-      "published": "Mon, 7 Dec 2026 16:57:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "KGL S.A.: Zawarcie aneksu do umowy kredytowej z Bankiem Pekao S.A.",
-      "link": "https://www.bankier.pl/wiadomosc/KGL-S-A-Zawarcie-aneksu-do-umowy-kredytowej-z-Bankiem-Pekao-S-A-9241260.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing:...</p>",
-      "published": "Mon, 7 Dec 2026 16:51:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Szef BBN o spotkaniu w Pałacu Prezydenckim: rozmowy m.in. o obronie przestrzeni powietrznej i stacjonowaniu wojsk USA w Polsce",
-      "link": "https://www.bankier.pl/wiadomosc/Szef-BBN-o-spotkaniu-w-Palacu-Prezydenckim-rozmowy-m-in-o-obronie-przestrzeni-powietrznej-i-stacjonowaniu-wojsk-USA-w-Polsce-9241242.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Szef BBN Bartosz Grodecki poinformował w poniedziałek, że rozmowa prezydenta Karola Nawrockiego z szefem MON i szefem Sztabu Generalnego WP dotyczyła m.in. współpracy sojuszniczej, obrony polskiej przestrzeni powietrznej, stacjonowania wojsk amerykańskich w Polsce i Strategii Bezpieczeństwa Narodowego.</p>",
-      "published": "Mon, 7 Dec 2026 16:34:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Suwałki/ Akt oskarżenia wobec pięciu osób za oszustwo bankowe na kwotę 646 mln zł",
-      "link": "https://www.bankier.pl/wiadomosc/Suwalki-Akt-oskarzenia-wobec-pieciu-osob-za-oszustwo-bankowe-na-kwote-646-mln-zl-9241225.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Prokuratura Regionalna w Białymstoku skierowała do sądu akt oskarżenia wobec pięciu osób, które poprzez pozorne operacje gotówkowe udaremniły zaspokojenie wierzytelności jednej z suwalskich spółek paliwowych wobec Skarbu Państwa na kwotę 21,5 mln zł. Ostatecznie z konta zniknęło 646 mln zł.</p>",
-      "published": "Mon, 7 Dec 2026 16:14:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Poznań/ Podpisano umowę na budowę ponad 260 mieszkań komunalnych",
-      "link": "https://www.bankier.pl/wiadomosc/Poznan-Podpisano-umowe-na-budowe-ponad-260-mieszkan-komunalnych-9241211.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Poznański Zarząd Komunalnych Zasobów Lokalowych podpisał w poniedziałek umowę z wykonawcą dwóch osiedli, na których powstaną 263 mieszkania. Inwestycje otrzymały 117 mln zł wsparcia z Funduszu Dopłat. Budynki powstaną do połowy 2028 r.</p>",
-      "published": "Mon, 7 Dec 2026 16:05:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Gdańsk/ Ogłoszono program obchodów 45. rocznicy stanu wojennego i Dni Pamięci Grudnia '70",
-      "link": "https://www.bankier.pl/wiadomosc/Gdansk-Ogloszono-program-obchodow-45-rocznicy-stanu-wojennego-i-Dni-Pamieci-Grudnia-70-9241184.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Władze samorządowe Gdańska i województwa pomorskiego oraz Europejskie Centrum Solidarności ogłosiły w poniedziałek program obchodów 45. rocznicy wprowadzenia stanu wojennego oraz Dni Pamięci Grudnia 1970.</p>",
-      "published": "Mon, 7 Dec 2026 15:42:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Paweł Pawlikowski: „Ojczyzna” jest najbardziej osobistym filmem, jaki zrealizowałem",
-      "link": "https://www.bankier.pl/wiadomosc/Pawel-Pawlikowski-Ojczyzna-jest-najbardziej-osobistym-filmem-jaki-zrealizowalem-9241169.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Choć „Ojczyzna” opowiada o rodzinie Mannów, jest najbardziej osobistym filmem, jaki zrealizowałem. Czuję to, co oni – mówił Paweł Pawlikowski w Cannes. Jego obraz z Hannsem Zischlerem i Sandrą Hüller w obsadzie został nominowany do Złotego Globu w kategorii najlepszy film nieanglojęzyczny.</p>",
-      "published": "Mon, 7 Dec 2026 15:26:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "New York Times to acquire film review platform Letterboxd",
-      "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-      "summary": "The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
-      "published": "Mon, 07 Dec 2026 17:15:51 GMT",
-      "source": "CNBC",
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "published": "Sat, 12 Dec 2026 14:30:00 GMT",
+      "source": "MarketWatch",
       "category": "us"
     },
     {
-      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-      "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-      "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
-      "published": "Mon, 07 Dec 2026 11:30:01 GMT",
-      "source": "CNBC",
+      "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+      "published": "Sat, 12 Dec 2026 14:23:00 GMT",
+      "source": "MarketWatch",
       "category": "us"
+    },
+    {
+      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+      "published": "Sat, 12 Dec 2026 14:22:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Cyberatak na LOT. Hakerzy wykradli dane narodowego przewoźnika",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/cyberatak-na-lot-hakerzy-wykradli-dane-narodowego-przewoznik/nef7ztm",
+      "summary": "Doszło do cyberataku na zewnętrzną firmę obsługującą systemy reklamacyjne PLL LOT. Cyberprzestępcy uzyskali dostęp do części danych przewoźnika i zdążyli je pobrać, zanim dostęp został zablokowany — poinformowała w sobotę Polska Grupa Lotnicza.",
+      "published": "Sat, 12 Dec 2026 14:16:29 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+      "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
+      "published": "Sat, 12 Dec 2026 14:16:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "published": "Sat, 12 Dec 2026 14:00:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Akcje Nvidii mocno tracą: spółka na rocznym minimum. Mimo to analitycy widzą ponad 80% wzrostu",
+      "link": "https://comparic.pl/akcje-nvidii-mocno-traca-spolka-na-rocznym-minimum-mimo-to-analitycy-widza-ponad-80-wzrostu/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/08/hossa-bessa-wyniki-zyski-straty-AI-23423523235-freepik-cc-32325325-7-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Nvidia (NVDA) zaliczyły gwałtowną przecenę, ustanawiając nowe minimum 52-tygodniowe, a kurs znalazł się pod pres",
+      "published": "Sat, 12 Dec 2026 13:53:30 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Szykuje się upadek europejskiego rządu. Wszystko przez dziurę budżetową",
+      "link": "https://businessinsider.com.pl/polityka/szykuje-sie-upadek-europejskiego-rzadu-wszystko-przez-dziure-budzetowa/822zjs9",
+      "summary": "Premier Belgii Bart De Wever zamierza złożyć rezygnację na ręce króla Filipa. Powodem jest przedłużający się impas w negocjacjach budżetowych. Kraj musi znaleźć sposób na załatanie 10 mld euro dziury w finansach publicznych, ale rozmowy koalicyjne nie przynoszą rezultatów.",
+      "published": "Sat, 12 Dec 2026 13:50:40 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "summary": "“I finally decided on two separate brokerage accounts.”",
+      "published": "Sat, 12 Dec 2026 13:32:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+      "link": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+      "summary": "Three corners of the market are showing surprising strength during the technology selloff",
+      "published": "Sat, 12 Dec 2026 13:30:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "\"Gramy w rosyjską ruletkę\". Inwestor Anthropic żąda zatrzymania rozwoju AI",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/inwestor-anthropic-ostrzega-przed-ai-gramy-w-rosyjska-ruletke/64dyb8y",
+      "summary": "Jaan Tallinn, współzałożyciel Skype’a i jeden z pierwszych inwestorów Anthropic, ostrzega, że największe firmy sztucznej inteligencji przedkładają zyski i przewagę rynkową nad bezpieczeństwem technologii. Jego zdaniem tempo rozwoju AI wymyka się spod kontroli, a samo spowolnienie prac nie wystarczy. Postuluje wstrzymanie treningu kolejnych, coraz bardziej zaawansowanych modeli.",
+      "published": "Sat, 12 Dec 2026 13:28:16 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
     },
     {
       "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
       "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
       "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-      "published": "Fri, 11 Dec 2026 22:33:00 GMT",
+      "published": "Sat, 12 Dec 2026 13:17:00 GMT",
       "source": "MarketWatch",
       "category": "us"
     },
     {
-      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-      "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-      "published": "Fri, 11 Dec 2026 22:27:00 GMT",
+      "title": "Eksperci zalecają kupno tych akcji. Ulubieńcy profesionalistów",
+      "link": "https://comparic.pl/eksperci-zalecaja-kupno-tych-akcji-ulubiency-profesionalistow/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2023/04/freepik-byk-bull-market-hossa-growth-zysk-profit-chart-8-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Analitycy z Wall Street ponownie przyglądają się akcjom Tesli, Nvidii i SpaceX, wskazując na potencjał wzrostu, ale jednocześnie ko",
+      "published": "Sat, 12 Dec 2026 13:16:42 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "published": "Sat, 12 Dec 2026 12:30:00 GMT",
       "source": "MarketWatch",
       "category": "us"
     },
     {
-      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-      "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
-      "published": "Fri, 11 Dec 2026 22:23:00 GMT",
+      "title": "Portugalia zmienia strategię obronną. Po 13 latach Rosja przestaje być partnerem",
+      "link": "https://businessinsider.com.pl/wiadomosci/portugalia-zmienia-strategie-rosja-to-bezposrednie-zagrozenie/xl61erg",
+      "summary": "Portugalia zaostrza stanowisko wobec Rosji. Rząd premiera Luísa Montenegro uznał Moskwę za bezpośrednie zagrożenie dla bezpieczeństwa Europy, a także dla portugalskich sił zbrojnych i sojuszników z NATO. To istotna zmiana w polityce obronnej kraju, której główne założenia pozostawały niezmienione od 2013 r.",
+      "published": "Sat, 12 Dec 2026 12:08:49 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+      "published": "Sat, 12 Dec 2026 12:00:01 GMT",
+      "source": "CNBC",
+      "category": "us"
+    },
+    {
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+      "published": "Sat, 12 Dec 2026 12:00:01 GMT",
+      "source": "CNBC",
+      "category": "us"
+    },
+    {
+      "title": "Nowy właściciel TVN likwiduje kanał naziemny. To pierwsza taka decyzja w regionie",
+      "link": "https://businessinsider.com.pl/media/nowy-wlasciciel-tvn-likwiduje-kanal-naziemny-to-pierwsza-taka-decyzja-w-regionie/sm9ffbr",
+      "summary": "Zmiany w portfolio Warner Bros. Discovery po przejęciu przez Skydance obejmują kolejny europejski rynek. Koncern zdecydował o zakończeniu nadawania czeskiej wersji Warner TV. Bezpłatny kanał naziemny zniknie z anteny wraz z końcem 2026 r. Na razie nie zapowiedziano uruchomienia stacji, która zajęłaby jego miejsce.",
+      "published": "Sat, 12 Dec 2026 10:44:33 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Liga Traderów XV – Wielki Finał – mecz numer 2",
+      "link": "https://comparic.pl/liga-traderow-xv-wielki-final-mecz-numer-2/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/08/successful-trader-liga-traderow-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Trwają rozgrywki w ramach XV edycji Ligi Traderów &#8211; najstarszego konkursu tradingowego w Polsce. W turnieju bierze udział 90 zawodników. Życzymy wszy",
+      "published": "Sat, 12 Dec 2026 10:38:19 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Sukcesja u Solorza sfinalizowana. Wiadomo, kto przejmie miliardowe imperium",
+      "link": "https://businessinsider.com.pl/media/koniec-wojny-o-imperium-solorza-dzieci-miliardera-przejma-kontrole-nad-majatkiem/3vpe8qw",
+      "summary": "Po blisko dwóch latach konfliktu rodzinnego sukcesja w imperium Zygmunta Solorza nabiera ostatecznego kształtu. Zmiany w statutach dwóch fundacji kontrolujących kluczowe aktywa biznesmena potwierdzają, że po jego śmierci prawa do majątku i zysków przejmą jego troje dzieci: Piotr Żak, Tobias Solorz i Aleksandra Żak — podają Wirtualne Media.",
+      "published": "Sat, 12 Dec 2026 09:51:06 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "To produkuje fabryka, w której doszło do gigantycznego wybuchu. Ważne ogniwo serbskiego przemysłu",
+      "link": "https://businessinsider.com.pl/wiadomosci/eksplozja-w-fabryce-pod-belgradem-to-produkuje-serbski-zaklad-zbrojeniowy/vemdm2h",
+      "summary": "W sobotę nad ranem w fabryce Prva Iskra pod Belgradem doszło do potężnych eksplozji i pożaru. To jeden z ważniejszych zakładów serbskiego przemysłu zbrojeniowego, specjalizujący się w produkcji materiałów wybuchowych wykorzystywanych do wytwarzania amunicji i uzbrojenia.",
+      "published": "Sat, 12 Dec 2026 08:42:19 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Lekarstwo gorsze od choroby. Wcześniejsza emerytura nie pomoże spracowanym [OPINIA]",
+      "link": "https://www.money.pl/finanse/lekarstwo-gorsze-od-choroby-wczesniejsza-emerytura-nie-pomoze-spracowanym-opinia-7360498917612000a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/405fc2a6-6989-4bda-b81d-5cfba5e02325\" width=\"308\" /> Polski rynek pracy nie jest zbyt przyjazny dla osób po 50. roku życia, szczególnie schorowanych i bez odpowiednich kwalifikacji. Ten fakt sprawia, że propozycja wprowadzenia emerytur stażowych może wydawać się atrakcyjna. W rzeczywistości skutki tego pomysłu byłyby gorsze",
+      "published": "Sat, 12 Dec 2026 08:26:37 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Nowo otwarty, a już bestseller. Hotel w Szklarskiej Porębie zachwyca. Każdy detal w punkt",
+      "link": "https://businessinsider.com.pl/lifestyle/podroze/ledwo-otwarty-a-juz-bestseller-hotel-w-szklarskiej-porebie-zachwyca-kazdy-detal-w/vjyfdrn",
+      "summary": "Ledwo pojawił się na mapie Karkonoszy, a już wzbudza duże zainteresowanie wśród osób szukających komfortowego wypoczynku w górach. Mariental Hotel &amp; SPA w Szklarskiej Porębie przyciąga nowoczesnym designem, dopracowanymi wnętrzami i ofertą nastawioną na relaks w wysokim standardzie. To miejsce, w którym estetyka idzie w parze z wygodą. Doskonała lokalizacja, strefa wellness i bliskość górskich",
+      "published": "Sat, 12 Dec 2026 08:26:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Shorty atakują GPW! Fundusze zwiększają presję na Kruka i Grupę Azoty. Czy JSW daje sygnał do odwrotu?",
+      "link": "https://comparic.pl/shorty-atakuja-gpw-fundusze-zwiekszaja-presje-na-kruka-i-grupe-azoty-czy-jsw-daje-sygnal-do-odwrotu/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/shorty-spadki-bessa-AI-32423-gpw-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Ostatnie dni przyniosły kolejne istotne przetasowania w krótkich pozycjach na GPW. Największą aktywność widać na Kruku, gdzie trzy fundusze zwiększały zaa",
+      "published": "Sat, 12 Dec 2026 08:22:36 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Cyberatak na Ryanaira, Jet2 i Wizz Air. Wyciekły dane ponad 575 tys. pasażerów",
+      "link": "https://businessinsider.com.pl/wiadomosci/cyberatak-na-ryanaira-jet2-i-wizz-air-wyciekly-dane-ponad-575-tys-pasazerow/vydec93",
+      "summary": "Dane ponad 575 tys. pasażerów trzech europejskich tanich linii lotniczych zostały skradzione w wyniku cyberataków. Incydent dotyczył zewnętrznego operatora płatności APEXX. Największe straty poniósł Ryanair, którego klientów dotyczy około 500 tys. przypadków — podaje Reuters.",
+      "published": "Sat, 12 Dec 2026 08:21:55 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Seria eksplozji w fabryce zbrojeniowej w Serbii. Setki rannych, są ofiary śmiertelne",
+      "link": "https://businessinsider.com.pl/wiadomosci/eksplozje-w-fabryce-zbrojeniowej-w-serbii-ewakuowano-cala-miejscowosc/513h87q",
+      "summary": "Co najmniej 700 osób zostało rannych w wyniku serii potężnych eksplozji w fabryce zbrojeniowej Prva Iskra Namenska w miejscowości Barič pod Belgradem. Serbskie władze potwierdziły również ofiary śmiertelne, nie podając na razie ich liczby. Władze zarządziły ewakuację całej miejscowości, a na terenie gminy Obrenovac ogłoszono stan wyjątkowy.",
+      "published": "Sat, 12 Dec 2026 08:14:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Wyjątki i przywileje emerytalne trzeba usuwać, a nie tworzyć nowe [OPINIA]",
+      "link": "https://www.money.pl/emerytury/wyjatki-i-przywileje-emerytalne-trzeba-usuwac-a-nie-tworzyc-nowe-opinia-7360516880013344a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/58e0a821-621a-4eb8-b2ff-9cc4f45fb419\" width=\"308\" /> Polski system emerytalny jest pełen wyjątków i przywilejów. Tzw. emerytury stażowe byłyby kolejnym. Ich konsekwencją byłoby dalsze zniechęcanie ludzi do wydłużania okresu aktywności zawodowej i systematycznego odkładania na emeryturę — przekonuje dr Radosław Piwowarski, e",
+      "published": "Sat, 12 Dec 2026 08:08:27 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Będzie podwyżka ulgi rehabilitacyjnej do 4500 zł? Jest stanowisko MF",
+      "link": "https://businessinsider.com.pl/prawo/podatki/niepelnosprawni-walcza-o-wyzszy-limit-ulgi-na-samochod-ministerstwo-odpowiada/6hpt5ff",
+      "summary": "Limit odliczenia wydatków związanych z używaniem samochodu osobowego w ramach ulgi rehabilitacyjnej nie zmienił się od 2003 r. i nadal wynosi 2280 zł. Osoby z niepełnosprawnościami i ich opiekunowie chcieliby, aby został zwiększony co najmniej do 4,5 tys. zł, a więc o tyle, ile wzrosła inflacja w ciągu 23 lat. Czy jest na to szansa?",
+      "published": "Sat, 12 Dec 2026 08:08:12 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Dzisiejsze konflikty to \"skrzyżowanie I wojny i Gwiezdnych Wojen\". Padają więc pytania: \"po co nam te czołgi?\"",
+      "link": "https://businessinsider.com.pl/gospodarka/polska-ciagle-stawia-na-armie-starego-wzoru-pytamy-czy-to-ma-sens/27rn927",
+      "summary": "Współczesne pole bitwy — co pokazuje chociażby Ukraina — właściwie w niczym nie przypomina wojen sprzed dekady czy dwóch. Nasza armia tymczasem pakuje grube miliardy w \"tradycyjny\" sprzęt — czołgi, artylerię, załogowe samoloty. Niektórzy porównują to do inwestowania w dwupłatowce w przededniu II wojny światowej. Ale eksperci przestrzegają: obraz jest bardziej zniuansowany, a same drony wojny nie w",
+      "published": "Sat, 12 Dec 2026 08:00:15 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "\"Kusząca pułapka\". Emerytury stażowe to przepis na emerytalną biedę [ANALIZA]",
+      "link": "https://www.money.pl/finanse/kuszaca-pulapka-emerytury-stazowe-to-przepis-na-emerytalna-biede-analiza-7360581679716832a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/ce1fc7ba-c2d8-429c-9663-649fb639cde6\" width=\"308\" /> Zakończenie aktywności zawodowej sporo przed 60. rokiem życia — tak w praktyce mogłyby działać emerytury stażowe, do których wprowadzenia w Polsce przychylnie odnosi się resort pracy. Ekonomiści ostrzegają jednak, że to rozwiązanie byłoby kuszącą pułapką dla wielu pracown",
+      "published": "Sat, 12 Dec 2026 07:52:44 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Akcje tych spółek musisz posiadać w tym tygodniu (14-18.12.26), aby wziąć udział w dywidendzie!",
+      "link": "https://comparic.pl/akcje-tych-spolek-musisz-posiadac-w-tym-tygodniu-14-18-12-26-aby-wziac-udzial-w-dywidendzie/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/01/freepik-dividends-dywidenda-dywidendy-inwestowanie-dywidendowe-3-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Za chwilę minie ostatnia szansa na zakup akcji spółek, aby załapać się na wypłatę dywidendy, czyli części zysku wypłacanego",
+      "published": "Sat, 12 Dec 2026 06:55:26 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+      "published": "Sat, 12 Dec 2026 02:30:00 GMT",
       "source": "MarketWatch",
       "category": "us"
     },
     {
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "summary": "While some S&amp;P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
-      "published": "Fri, 11 Dec 2026 22:08:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
+      "title": "Władze Chorwacji i Słowenii z zadowoleniem przyjęły wiadomość o pielgrzymce papieża",
+      "link": "https://www.bankier.pl/wiadomosc/Wladze-Chorwacji-i-Slowenii-z-zadowoleniem-przyjely-wiadomosc-o-pielgrzymce-papieza-9241413.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Przedstawiciele władz oraz przywódcy kościelni w Chorwacji i Słowenii z zadowoleniem przyjęli w poniedziałek informację o planowanej pielgrzymce papieża Leona XIV w maju przyszłego roku.</p>",
+      "published": "Mon, 7 Dec 2026 23:52:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
     },
     {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "published": "Fri, 11 Dec 2026 22:00:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
+      "title": "Oman/ UKMTO: płonie tankowiec z gazem w cieśninie Ormuz",
+      "link": "https://www.bankier.pl/wiadomosc/Oman-UKMTO-plonie-tankowiec-z-gazem-w-ciesninie-Ormuz-9241412.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Agencja Reutera poinformowała w poniedziałek, powołując się na Brytyjskie Centrum Operacji Morskich (UKMTO), że w pobliżu Omanu, w cieśninie Ormuz w wyniku ostrzału stanął w ogniu tankowiec z gazem. Nie wiadomo, kto dokonał ostrzału; nie ujawniono też nazwy jednostki. </p>",
+      "published": "Mon, 7 Dec 2026 23:11:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Prezydent Nawrocki przybył do Wielkiej Brytanii z wizytą roboczą",
+      "link": "https://www.bankier.pl/wiadomosc/Prezydent-Nawrocki-przybyl-do-Wielkiej-Brytanii-z-wizyta-robocza-9241411.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>W poniedziałek wieczorem prezydent Karol Nawrocki przybył z wizytą roboczą do Londynu. We wtorek spotka się z przedstawicielami brytyjskiej Polonii, a w środę - z królem Karolem III.</p>",
+      "published": "Mon, 7 Dec 2026 23:05:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "USA/ Giełdy w poniedziałek ponownie w dół, rynek czeka na decyzję Fed",
+      "link": "https://www.bankier.pl/wiadomosc/USA-Gieldy-w-poniedzialek-ponownie-w-dol-rynek-czeka-na-decyzje-Fed-9241409.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Poniedziałkowa sesja na Wall Street zakończyła się wyraźnymi spadkami głównych indeksów, już drugi dzień z rzędu. Inwestorzy czekają na środową decyzję Fed w sprawie stóp proc.</p>",
+      "published": "Mon, 7 Dec 2026 23:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "GTC ma nową strategię na lata 2027-2029",
+      "link": "https://www.bankier.pl/wiadomosc/GTC-ma-nowa-strategie-na-lata-2027-2029-9241408.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Zarząd Globe Trade Center zdecydował o przyjęciu nowej strategii spółki i jej grupy kapitałowej na lata 2027-2029 pod nazwą \"ONE GTC\", która zastępuje dotychczas ogłoszoną i realizowaną strategię spółki - poinformowało GTC w komunikacie. Ze sprzedaży aktywów grupa chce pozyskać około 700 mln euro.</p>",
+      "published": "Mon, 7 Dec 2026 22:48:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Komunikat Totalizatora Sportowego (07-12-2026)",
+      "link": "https://www.bankier.pl/wiadomosc/Komunikat-Totalizatora-Sportowego-07-12-2026-9241407.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Komunikat Totalizatora Sportowego</p>",
+      "published": "Mon, 7 Dec 2026 22:37:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Nawrocki o zestrzeliwaniu rakiet nad Ukrainą: tego typu decyzja byłaby bardzo kłopotliwa",
+      "link": "https://www.bankier.pl/wiadomosc/Nawrocki-o-zestrzeliwaniu-rakiet-nad-Ukraina-tego-typu-decyzja-bylaby-bardzo-klopotliwa-9241405.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Tego typu decyzja byłaby bardzo kłopotliwa - powiedział prezydent Karol Nawrocki pytany o kwestię zestrzeliwania rosyjskich rakiet i dronów nad terytorium Ukrainy, zanim znalazłyby się w polskiej przestrzeni powietrznej.</p>",
+      "published": "Mon, 7 Dec 2026 22:36:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "NATO/ Rutte: obecność sił Sojuszu na wschodniej flance nie będzie przedmiotem rozmów pokojowych w sprawie Ukrainy",
+      "link": "https://www.bankier.pl/wiadomosc/NATO-Rutte-obecnosc-sil-Sojuszu-na-wschodniej-flance-nie-bedzie-przedmiotem-rozmow-pokojowych-w-sprawie-Ukrainy-9241404.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Obecność wojsk NATO w państwach członkowskich na wschodniej flance Sojuszu nie będzie przedmiotem żadnych rozmów pokojowych dotyczących zakończenia wojny w Ukrainie - oświadczył w poniedziałek sekretarz generalny NATO Mark Rutte, cytowany przez agencję Reutera.</p>",
+      "published": "Mon, 7 Dec 2026 22:25:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Nawrocki: przy ustawach nie będę korzystał z Trybunału Konstytucyjnego",
+      "link": "https://www.bankier.pl/wiadomosc/Nawrocki-przy-ustawach-nie-bede-korzystal-z-Trybunalu-Konstytucyjnego-9241402.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Prezydent Karol Nawrocki powiedział w poniedziałek, że ze względu na sytuację wokół Trybunału Konstytucyjnego nie zamierza kierować do niego ustaw. Jego zdaniem TK został „pogrzebany” i „nie działa”, a przez najbliższy rok, czyli do wyborów, nie odzyska swojej roli.</p>",
+      "published": "Mon, 7 Dec 2026 22:09:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Modivo ma wstępne porozumienie z CVC dot. wspólnego JV z markami HalfPrice i ShockPrice (opis)",
+      "link": "https://www.bankier.pl/wiadomosc/Modivo-ma-wstepne-porozumienie-z-CVC-dot-wspolnego-JV-z-markami-HalfPrice-i-ShockPrice-opis-9241400.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Modivo zawarło z CVC Capital Partners wstępne porozumienie dotyczące potencjalnej transakcji polegającej na utworzeniu wspólnego przedsięwzięcia JV, obejmującego działalność prowadzoną przez grupę w segmencie off-price, w tym marki HalfPrice i ShockPrice - podała spółka w komunikacie.</p>",
+      "published": "Mon, 7 Dec 2026 22:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Włochy/Podczas premiery w teatrze La Scala wyrażono solidarność z Operą Narodową w Kijowie",
+      "link": "https://www.bankier.pl/wiadomosc/Wlochy-Podczas-premiery-w-teatrze-La-Scala-wyrazono-solidarnosc-z-Opera-Narodowa-w-Kijowie-9241399.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Poniedziałkowa inauguracja sezonu w mediolańskim teatrze La Scala, podczas której wystawiona została opera „Otello” Giuseppe Verdiego, rozpoczęła się od gestu solidarności z Operą Narodową Ukrainy w Kijowie, zaatakowaną przez wojska rosyjskie 2 grudnia. </p>",
+      "published": "Mon, 7 Dec 2026 21:58:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "USA/ CNN: administracja poważnie traktuje groźbę wycofania sił z Europy (opis)",
+      "link": "https://www.bankier.pl/wiadomosc/USA-CNN-administracja-powaznie-traktuje-grozbe-wycofania-sil-z-Europy-opis-9241398.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Administracja Donalda Trumpa traktuje poważnie groźbę zakończenia wsparcia dla Ukrainy i wycofania sił z Europy, jeśli dojdzie do paraliżu finansowania rządu USA - przekazał w poniedziałek CNN przedstawiciel Pentagonu.</p>",
+      "published": "Mon, 7 Dec 2026 21:56:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych wyemitowanych przez BNP PARIBAS ISSUANCE B.V.",
+      "link": "https://www.bankier.pl/wiadomosc/GPW-w-sprawie-dopuszczenia-do-obrotu-gieldowego-na-Glownym-Rynku-GPW-certyfikatow-strukturyzowanych-wyemitowanych-przez-BNP-PARIBAS-ISSUANCE-B-V-9241346.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Uchwała Nr 1677/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 7 grudnia 2026 r. w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych wyemitowanych przez BNP PARIBAS ISSUANCE B.V. </p>",
+      "published": "Mon, 7 Dec 2026 19:06:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "XTPL S.A.: Dopuszczenie i warunkowe wprowadzenie akcji zwykłych na okaziciela serii Z Spółki do obrotu giełdowego na głównym rynku GPW",
+      "link": "https://www.bankier.pl/wiadomosc/XTPL-S-A-Dopuszczenie-i-warunkowe-wprowadzenie-akcji-zwyklych-na-okaziciela-serii-Z-Spolki-do-obrotu-gieldowego-na-glownym-rynku-GPW-9241348.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing:...</p>",
+      "published": "Mon, 7 Dec 2026 19:04:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Kolejkowo S.A.: Uzyskanie pozwolenia na budowę zewnętrznego Parku Kolejek w Jeleniej Górze",
+      "link": "https://www.bankier.pl/wiadomosc/Kolejkowo-S-A-Uzyskanie-pozwolenia-na-budowe-zewnetrznego-Parku-Kolejek-w-Jeleniej-Gorze-9241347.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. MESSAGE (ENGLISH VERSION)3. INFORMACJE O PODMIOCIE4. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing: border-box;...</p>",
+      "published": "Mon, 7 Dec 2026 19:03:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "FORBUILD POLSKA S.A.: Zawarcie umów z bankami finansującymi Spółkę - zmiana struktury finansowania oraz zwiększenie limitów kredytowych.",
+      "link": "https://www.bankier.pl/wiadomosc/FORBUILD-POLSKA-S-A-Zawarcie-umow-z-bankami-finansujacymi-Spolke-zmiana-struktury-finansowania-oraz-zwiekszenie-limitow-kredytowych-9240360.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. MESSAGE (ENGLISH VERSION)3. INFORMACJE O PODMIOCIE4. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing: border-box;...</p>",
+      "published": "Fri, 4 Dec 2026 15:47:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
     },
     {
       "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
@@ -391,46 +559,6 @@
       "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
       "published": "Fri, 11 Dec 2026 21:41:41 GMT",
       "source": "CNBC",
-      "category": "us"
-    },
-    {
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
-      "published": "Fri, 11 Dec 2026 21:41:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-      "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-      "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
-      "published": "Fri, 11 Dec 2026 21:29:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-      "published": "Fri, 11 Dec 2026 21:00:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-      "published": "Fri, 11 Dec 2026 20:59:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
-      "link": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
-      "summary": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
-      "published": "Fri, 11 Dec 2026 20:56:00 GMT",
-      "source": "MarketWatch",
       "category": "us"
     },
     {
@@ -554,22 +682,6 @@
       "category": "other"
     },
     {
-      "title": "Nie kupuj złotej Lavazzy: ta wysokogórska wersja ma lepsze opinie i jest tańsza",
-      "link": "https://businessinsider.com.pl/nie-kupuj-zlotej-lavazzy-ta-wersja-ma-lepsze-opinie-i-jest-tansza/c2817sj",
-      "summary": "Klasyczną złotą Lavazzę zna niemal każdy miłośnik kawy, ale mniej osób sięga po jej wysokogórski wariant. Lavazza Qualità Oro Mountain Grown powstaje w 100 proc. z ziaren Arabiki uprawianych na wysokości do 2000 m n.p.m., a w sieci można ją teraz kupić w bardzo dobrej cenie – taniej niż zwykłą wersję w marketach. Ma wyższą intensywność 7/10, aksamitną cremę i wyrazisty owocowo-kwiatowy profil z nu",
-      "published": "Fri, 11 Dec 2026 16:29:09 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Wall Street próbuje odbijać po sporych spadkach. W tle wielka przecena ropy",
-      "link": "https://businessinsider.com.pl/gielda/wall-street-z-nowym-rekordem-handel-na-amerykanskich-gieldach-przez-cala-dobe/pyqmnxp",
-      "summary": "Piątkowe otwarcie za oceanem przynosi nieśmiałą próbę odreagowania po jednej z najgorszych sesji ostatnich miesięcy. Główne amerykańskie indeksy świecą na zielono, choć nastroje w Europie pozostają słabe, a na rynku trwa wyprzedaż. Wszystko to pod koniec historycznego tygodnia, w którym Wall Street przeszła na niemal całodobowy tryb pracy.",
-      "published": "Fri, 11 Dec 2026 15:59:27 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
       "title": "Gold Flow: Złoto chwilowo zanurkowało. Chwilo, bo duża szansa na odreagowanie",
       "link": "https://comparic.pl/gold-flow-zloto-chwilowo-zanurkowalo-chwilo-bo-duza-szansa-na-odreagowanie/",
       "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/12/cc-psv-gold-flow-max-1-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Kurs złota spadł w czwartek o 4,1 procent co zawdzięczamy CPI i reakcji na upartość inflacji. Dziś złoto ma jeszcze &#8220;poduszkę&#8221; dodatniej gammy, tyle że p",
@@ -578,44 +690,12 @@
       "category": "pl"
     },
     {
-      "title": "Zmiany dla pacjentów i przedsiębiorców. Prezydent podpisał ustawę",
-      "link": "https://businessinsider.com.pl/gospodarka/karol-nawrocki-podpisal-ustawe-o-leczeniu-chorob-rzadkich-nowe-zasady-dla-pacjentow/31wbs7y",
-      "summary": "Podpis prezydenta Karola Nawrockiego oznacza wejście na dalszy etap prac nad przepisami dotyczącymi leczenia chorób rzadkich. Regulacja porządkuje działanie specjalistycznych placówek, a jednocześnie obejmuje kwestie zwrotu kosztów terapii poza Polską oraz nadpłat składki zdrowotnej u przedsiębiorców.",
-      "published": "Fri, 11 Dec 2026 15:41:56 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Karol Nawrocki wetuje ustawę o artystach. Rząd i środowisko kultury reagują",
-      "link": "https://businessinsider.com.pl/wiadomosci/prezydent-karol-nawrocki-nie-podpisal-ustawy-dla-artystow-ministra-kultury-reaguje/echdnwh",
-      "summary": "W piątek prezydent Karol Nawrocki nie zgodził się na wejście w życie ustawy dotyczącej zabezpieczenia społecznego artystów. Regulacja miała objąć osoby wykonujące zawody artystyczne systemem ubezpieczeń społecznych, jednak głowa państwa uznała, że zaproponowany model pomocy jest niesprawiedliwy, drogi i nadmiernie obciążony procedurami.",
-      "published": "Fri, 11 Dec 2026 15:28:04 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
       "title": "XTB i GLOBE SOCCER Awards nagrodzą najlepsze transfery piłkarskie 2026 roku",
       "link": "https://comparic.pl/xtb-i-globe-soccer-awards-nagrodza-najlepsze-transfery-pilkarskie-2026-roku/",
       "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/XTB-x-Globe-Soccer-Awards-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Treść artykułu dostarczona przez Partnera w ramach współpracy komercyjnej. XTB, polska platforma inwestycyjna o zasięgu globalnym, zostało Złotym Sponsorem 17. e",
       "published": "Fri, 11 Dec 2026 15:24:39 +0000",
       "source": "Comparic.pl",
       "category": "pl"
-    },
-    {
-      "title": "Pożyczasz pieniądze rodzinie lub znajomym? Zobacz, jak często kończy się to stratą gotówki i relacji",
-      "link": "https://businessinsider.com.pl/finanse/pozyczki-w-rodzinie-moga-drogo-kosztowac-eksperci-ostrzegaja-przed-ryzykiem/t0qkeck",
-      "summary": "Zwykle boimy się nieznajomych sprzedawców i podejrzanych firm, ale statystyki pokazują, że finansowy cios często przychodzi z zupełnie innej strony. Wystarczy jedna przysługa przed świętami, by stracić nie tylko gotówkę, ale i popsuć sobie relację. Dane BIK pokazują, że w czasie przedświątecznych wydatków problem nabiera większego znaczenia.",
-      "published": "Fri, 11 Dec 2026 15:10:09 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Karol Nawrocki podpisał ważną ustawę. Chodzi o lotniska, porty i kolej",
-      "link": "https://businessinsider.com.pl/gospodarka/karol-nawrocki-podpisal-ustawe-o-strategicznych-inwestycjach-co-sie-zmieni/ngm2307",
-      "summary": "Podpis prezydenta Karola Nawrockiego znalazł się w piątek pod ustawą mającą ułatwić prowadzenie strategicznych przedsięwzięć infrastrukturalnych. Regulacje obejmują między innymi prace przy najważniejszych trasach kolejowych, zewnętrzny port w Świnoujściu oraz inwestycje dotyczące rozbudowy albo przebudowy pięciu portów lotniczych.",
-      "published": "Fri, 11 Dec 2026 15:06:26 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
     },
     {
       "title": "Bitcoin może wyprzedzić banki w walce z zagrożeniem kwantowym. Doomberg wskazuje na szansę dla BTC",
@@ -650,22 +730,6 @@
       "category": "pl"
     },
     {
-      "title": "Karol Nawrocki zawetował kolejną ustawę. Chodzi o zasady pracy sędziów",
-      "link": "https://businessinsider.com.pl/prawo/karol-nawrocki-o-nowelizacji-ustawy-sadowej-nic-sie-nie-poprawi/19q4c9e",
-      "summary": "Karol Nawrocki odmówił podpisania zmian obejmujących między innymi ustawę Prawo o ustroju sądów powszechnych. Przygotowana nowelizacja miała zmodyfikować tryb dalszego pełnienia służby przez sędziów po ukończeniu 65. roku życia oraz uporządkować zasady kierowania sędziów do obowiązków niezwiązanych z orzekaniem.",
-      "published": "Fri, 11 Dec 2026 14:38:51 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Wsuń w niego nogi na 15 minut. Pobudzi przepływ limfy i zmniejszy obrzęki",
-      "link": "https://businessinsider.com.pl/technologie/wsun-w-niego-nogi-na-15-minut-pobudzi-przeplyw-limfy-i-zmniejszy-obrzeki/zfpfw2g",
-      "summary": "Po całym dniu spędzonym na nogach marzysz tylko o tym, żeby wygodnie się położyć i wreszcie odpocząć? W takiej chwili przyda się urządzenie, które zadba o zmęczone łydki, uda i stopy. Znaleźliśmy świetną propozycję dla osób, które chcą wprowadzić odrobinę regeneracji do codziennej rutyny. Wystarczy założyć specjalne mankiety, wybrać program i pozwolić, by powietrzny ucisk zrobił swoje.",
-      "published": "Fri, 11 Dec 2026 14:33:08 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
       "title": "Jest kolejne weto. Dopłaty dla artystów. Prezydent zdecydował",
       "link": "https://www.money.pl/finanse/doplaty-dla-artystow-jest-decyzja-prezydenta-7360423300172256a.html",
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/bc31a6ed-6ec9-4ce3-83cd-21ced052f9ee\" width=\"308\" /> Prezydent zawetował ustawę, uchwaloną przez Sejm 19 listopada, która miała na celu włączenie artystów do systemu ubezpieczeń społecznych. Zakładała, że państwo będzie dopłacało artystom do emerytury i składek ZUS. Pod pewnymi warunkami. Przepisy miały objąć ok. 20 tys. os",
@@ -680,38 +744,6 @@
       "published": "Fri, 11 Dec 2026 14:13:05 +0000",
       "source": "Comparic.pl",
       "category": "pl"
-    },
-    {
-      "title": "Setki budynków mogą zyskać dofinansowanie. Prezydent dał zielone światło",
-      "link": "https://businessinsider.com.pl/gospodarka/nowelizacja-ustawy-mieszkaniowej-karol-nawrocki-zwieksza-pule-na-remonty/2lvp99s",
-      "summary": "W piątek prezydent Karol Nawrocki złożył podpis pod nowelizacją, która zwiększa pulę pieniędzy na programy związane z termomodernizacją, a jednocześnie zmienia część zasad dotyczących budownictwa socjalnego i komunalnego.",
-      "published": "Fri, 11 Dec 2026 14:12:06 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Tańszego zegarka do koszuli nie kupisz. Jest elegancki i wzbudza szacunek",
-      "link": "https://businessinsider.com.pl/tanszego-zegarka-do-koszuli-nie-kupisz-jest-elegancki-i-wzbudza-szacunek/fjt0591",
-      "summary": "Elegancki zegarek do koszuli i marynarki wcale nie musi kosztować kilku tysięcy złotych. Można kupić bardzo tani zegarek i bez żadnego wstydu nosić go nawet z drogim garniturem. Jest jeden warunek: wybierz markę, która ma jakieś osiągnięcia w zegarmistrzostwie. Legendą bez wątpienia jest Casio, a my dzisiaj polecamy zakup MTP-1302PD-2AVEF. To klasyczny czasomierz japońskiej marki o ponadczasowym w",
-      "published": "Fri, 11 Dec 2026 14:08:33 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Portfele Polaków pod presją. Rośnie odsetek gospodarstw zmuszonych do pożyczania",
-      "link": "https://businessinsider.com.pl/finanse/slabsze-nastroje-konsumenckie-co-czwarty-polak-zaciska-pasa-mniej-osob-odklada/yb2cwmc",
-      "summary": "Sytuacja finansowa polskich gospodarstw domowych pogorszyła się w ujęciu rocznym, a skłonność do oszczędzania wyraźnie wyhamowała — wynika z najnowszego badania \"Nastroje konsumenckie\" CBOS. W listopadzie połowa ankietowanych zdołała odłożyć część dochodów, jednak duża grupa musiała ograniczyć bieżące wydatki.",
-      "published": "Fri, 11 Dec 2026 14:03:41 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Gdzie wyjechać w styczniu? Te trzy miejsca są w zasięgu jazdy samochodem. Świetne ceny!",
-      "link": "https://businessinsider.com.pl/lifestyle/podroze/gdzie-wyjechac-w-styczniu-te-trzy-miejsca-sa-w-zasiegu-jazdy-samochodem-swietne-ceny/0dstsjd",
-      "summary": "Weekend w eleganckim SPA, poranna kawa z widokiem na jezioro, relaksujący masaż po dniu spędzonym w górach lub nad morzem i do tego atrakcyjna cena pakietu? Brzmi jak plan idealny na krótki odpoczynek od codzienności. W różnych zakątkach Polski nie brakuje hoteli, które łączą malownicze położenie, wysoki standard i rozbudowane strefy wellness. Wybraliśmy cztery wyjątkowe obiekty ze SPA, które zach",
-      "published": "Fri, 11 Dec 2026 14:00:05 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
     },
     {
       "title": "Kurs dolara oddaje zyski po najlepszej sesji od lipca 2025 r.",
@@ -746,52 +778,12 @@
       "category": "pl"
     },
     {
-      "title": "Panicza ucieczka do gotówki na rynkach. Analityk Capital.com widzi pęknięcia wokół AI",
-      "link": "https://comparic.pl/panicza-ucieczka-do-gotowki-na-rynkach-analityk-capital-com-widzi-pekniecia-wokol-ai/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/12/freepik-wall-street-stock-market-krach-crash-panic-stres-2-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Na globalnych rynkach zapanowała mentalność „sprzedaj wszystko” &#8211; przeceniono akcje, metale szlachetne i Bitcoina, a ochron",
-      "published": "Fri, 11 Dec 2026 13:03:40 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Dolar przerywa wzrosty, euro atakuje 4,47 zł. Co dzieje się z kursem złotego 11.12.2026 r.?",
-      "link": "https://comparic.pl/dolar-przerywa-wzrosty-euro-atakuje-447-zl-co-dzieje-sie-z-kursem-zlotego-11-12-2026-r/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/ChatGPT-Image-25-maj-2026-13_31_01-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W piątek, 11 grudnia 2026 r. kurs złotego traci, a średnie kursy walut Narodowego Banku Polskiego (NBP) kształtują się następująco: dolar amerykański ",
-      "published": "Fri, 11 Dec 2026 12:33:09 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "CD Projekt wyceniany 28% wyżej w najnowszej rekomendacji! Nowe prognozy i mocny sygnał z The Game Awards",
-      "link": "https://comparic.pl/cd-projekt-wyceniany-28-wyzej-w-najnowszej-rekomendacji-nowe-prognozy-i-mocny-sygnal-z-the-game-awards/",
-      "summary": "<p><img alt=\"Wiedźmin 3 cd projekt Pieśni przeszlości\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/Zrzut-ekranu-2026-05-27-124950-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>CD Projekt otrzymał rekomendację „kupuj” od Noble Securities, a cenę docelową akcji podniesiono z 250 zł do 376 zł",
-      "published": "Fri, 11 Dec 2026 12:22:48 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Koniec dyktatu deweloperów? Sprzedaż mieszkań spadła o ponad 27%, a oferta znów rośnie",
-      "link": "https://comparic.pl/koniec-dyktatu-deweloperow-sprzedaz-mieszkan-spadla-o-ponad-27-a-oferta-znow-rosnie/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/freepik-nieruchomosci-5-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Jeszcze w październiku rynek nowych mieszkań notował rekordowe wyniki, ale kolejny miesiąc przyniósł zupełnie inny obraz sytuacji. Klienci wyraźnie ograniczyli zak",
-      "published": "Fri, 11 Dec 2026 12:07:02 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
       "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
       "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
       "summary": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
       "published": "Fri, 11 Dec 2026 12:00:01 GMT",
       "source": "CNBC",
       "category": "us"
-    },
-    {
-      "title": "Katastrofa wyników Forte! EBITDA spadła o 99%, a zadłużenie zaczyna niepokoić rynek",
-      "link": "https://comparic.pl/katastrofa-wynikow-forte-ebitda-spadla-o-99-a-zadluzenie-zaczyna-niepokoic-rynek/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/Forte-akcje-gpw-AI-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Fabryki Mebli Forte przechodzą jeden z najtrudniejszych okresów finansowych, a inwestorzy coraz mocniej reagują na pogarszające się wyniki. W pierwszym półroczu roku ob",
-      "published": "Fri, 11 Dec 2026 12:00:01 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
     },
     {
       "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
