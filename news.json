@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:42:24.249048",
+  "generated_at": "2026-12-15T11:56:16.798260",
   "articles": [
     {
       "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
@@ -34,14 +34,6 @@
       "category": "us"
     },
     {
-      "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-      "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-      "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
-      "published": "Wed, 09 Dec 2026 17:22:45 GMT",
-      "source": "CNBC",
-      "category": "us"
-    },
-    {
       "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
       "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
       "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
@@ -50,179 +42,643 @@
       "category": "us"
     },
     {
-      "title": "Lululemon says it will exit footwear category, reports declining sales",
-      "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-      "published": "Wed, 09 Dec 2026 12:51:21 GMT",
-      "source": "CNBC",
+      "title": "MF: stan środków na rachunkach budżetowych na koniec listopada wyniósł 208,9 mld zł",
+      "link": "https://www.bankier.pl/wiadomosc/MF-stan-srodkow-na-rachunkach-budzetowych-na-koniec-listopada-wyniosl-208-9-mld-zl-9241803.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Na koniec listopada 2026 roku na rachunkach budżetowych zgromadzono równowartość 208,9 mld zł - poinformował resort finansów. Wcześniej MF szacowało, że stan środków na rachunkach budżetowych na koniec listopada wyniesie ok. 200 mld zł.</p>",
+      "published": "Tue, 8 Dec 2026 14:43:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Bosak: Łukasz Kolada będzie kandydatem Konfederacji na prezydenta Częstochowy (korekta)",
+      "link": "https://www.bankier.pl/wiadomosc/Bosak-Lukasz-Kolada-bedzie-kandydatem-Konfederacji-na-prezydenta-Czestochowy-korekta-9241800.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Kandydatem Konfederacji w przedterminowych wyborach prezydenta Częstochowy będzie Łukasz Kolada - poinformował we wtorek jeden z liderów ugrupowania, wicemarszałek Sejmu Krzysztof Bosak. Brak związków Kolady z Częstochową Bosak przedstawił jako zaletę w sytuacji, w jakiej znalazło się miasto.</p>",
+      "published": "Tue, 8 Dec 2026 14:42:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Chorzów/ Uruchomiono ostatni odcinek kolei linowej Elka w Parku Śląskim",
+      "link": "https://www.bankier.pl/wiadomosc/Chorzow-Uruchomiono-ostatni-odcinek-kolei-linowej-Elka-w-Parku-Slaskim-9241782.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Ostatni odcinek kolei linowej Elka – od Planetarium Śląskiego do Stadionu Śląskiego – uruchomiono we wtorek w Parku Śląskim w Chorzowie. Po ponad 20 latach przerwy można znów przejechać całą trasę, która ma ponad 5,5 km długości.</p>",
+      "published": "Tue, 8 Dec 2026 14:28:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Plan ograniczeń dla Polskiej Spółki Gazownictwa zatwierdzony przez prezes URE (MediaRoom)",
+      "link": "https://www.bankier.pl/wiadomosc/Plan-ograniczen-dla-Polskiej-Spolki-Gazownictwa-zatwierdzony-przez-prezes-URE-MediaRoom-9241780.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>W dniu 2 grudnia 2026 r. prezes Urzędu Regulacji Energetyki zatwierdziła aktualizację Planu wprowadzania ograniczeń w poborze gazu ziemnego Nr 1/2026 dla Polskiej Spółki Gazownictwa sp. z o.o. (PSG). Dokument obowiązuje od dnia zatwierdzenia do jego kolejnej aktualizacji.</p>",
+      "published": "Tue, 8 Dec 2026 14:27:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Komunikat Totalizatora Sportowego (08-12-2026)",
+      "link": "https://www.bankier.pl/wiadomosc/Komunikat-Totalizatora-Sportowego-08-12-2026-9241774.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Komunikat Totalizatora Sportowego</p>",
+      "published": "Tue, 8 Dec 2026 14:23:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Chiny/ Premier Tusk: wierzę, że po mojej wizycie w Chinach sytuacja na granicy polsko-białoruskiej będzie stabilniejsza (krótka4)",
+      "link": "https://www.bankier.pl/wiadomosc/Chiny-Premier-Tusk-wierze-ze-po-mojej-wizycie-w-Chinach-sytuacja-na-granicy-polsko-bialoruskiej-bedzie-stabilniejsza-krotka4-9241769.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Premier Donald Tusk wyraził przekonanie, że sytuacja na granicy polsko-białoruskiej będzie stabilniejsza po wtorkowych rozmowach z przedstawicielami Chin. Zaznaczył przy tym, dotyczyły one m.in. przejścia granicznego w Małaszewiczach, które jest bardzo ważne m.in. z punktu widzenia relacji Chiny-Polska-Europa”. </p>",
+      "published": "Tue, 8 Dec 2026 14:20:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "PGE SA (98/2026) Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+      "link": "https://www.bankier.pl/wiadomosc/PGE-SA-98-2026-Informacja-o-transakcjach-w-trybie-art-19-Rozporzadzenia-MAR-9241764.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Raport bieżący z plikiem 98/2026</p>",
+      "published": "Tue, 8 Dec 2026 14:18:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "MRiRW: Znak ekologiczny w gastronomii: nowe możliwości dla polskich rolników (komunikat)",
+      "link": "https://www.bankier.pl/wiadomosc/MRiRW-Znak-ekologiczny-w-gastronomii-nowe-mozliwosci-dla-polskich-rolnikow-komunikat-9241763.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>- Ministerstwo Rolnictwa i Rozwoju Wsi informuje: Rząd przyjął projekt ustawy, która wprowadza znak ekologiczny w gastronomii. Najważniejsze założenia projektowanych przepisów to możliwość oznaczenia lokali gastronomicznych, które...</p>",
+      "published": "Tue, 8 Dec 2026 14:18:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+      "link": "https://www.bankier.pl/wiadomosc/PGE-POLSKA-GRUPA-ENERGETYCZNA-S-A-Informacja-o-transakcjach-w-trybie-art-19-Rozporzadzenia-MAR-9241772.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘSpis załączników:RB98_2026_zalacznik.pdfCR98_2026_appendix.pdf td.td-text, th.td-text...</p>",
+      "published": "Tue, 8 Dec 2026 14:17:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Francja potwierdza budowę ośmiu nowych reaktorów nuklearnych, prezydent Macron wskazał lokalizację",
+      "link": "https://www.bankier.pl/wiadomosc/Francja-potwierdza-budowe-osmiu-nowych-reaktorow-nuklearnych-prezydent-Macron-wskazal-lokalizacje-9241762.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Prezydent Francji Emmanuel Macron wskazał we wtorek cztery miejsca, gdzie powstać ma osiem nowych reaktorów nuklearnych. Szef państwa mówił o tym na spotkaniu Rady ds. Polityki Nuklearnej. Decyzje Rady potwierdzają, że oprócz sześciu już zaplanowanych reaktorów zostanie zbudowanych jeszcze osiem.</p>",
+      "published": "Tue, 8 Dec 2026 14:17:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Łódź/ Aquapark „Fala” uruchomił automatyczny system detekcji ryzyka utonięcia",
+      "link": "https://www.bankier.pl/wiadomosc/Lodz-Aquapark-Fala-uruchomil-automatyczny-system-detekcji-ryzyka-utoniecia-9241760.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Aquapark „Fala” w Łodzi uruchomił system wykrywania ryzyka utonięcia. Sztuczna inteligencja analizuje w czasie rzeczywistym obraz z kamer nad niecką basenu, a kiedy wykryje pod wodą nieruchomy obiekt, włącza alarm i wyświetla lokalizację osoby i czas, jaki upłynął od jej zanurzenia.</p>",
+      "published": "Tue, 8 Dec 2026 14:16:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "AC SA (20/2026) Rejestracja przez Sąd zmiany Statutu AC S.A.",
+      "link": "https://www.bankier.pl/wiadomosc/AC-SA-20-2026-Rejestracja-przez-Sad-zmiany-Statutu-AC-S-A-9241758.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Raport bieżący z plikiem 20/2026</p>",
+      "published": "Tue, 8 Dec 2026 14:15:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "AC S.A.: Rejestracja przez Sąd zmiany Statutu AC S.A.",
+      "link": "https://www.bankier.pl/wiadomosc/AC-S-A-Rejestracja-przez-Sad-zmiany-Statutu-AC-S-A-9241766.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘSpis załączników:statut_AC_S.A._na_dzien_30.06.2026.pdf td.td-text, th.td-text...</p>",
+      "published": "Tue, 8 Dec 2026 14:14:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Rząd przyjął projekt ws. cyfrowych danych o drogach, przystankach i rozkładach jazdy",
+      "link": "https://www.bankier.pl/wiadomosc/Rzad-przyjal-projekt-ws-cyfrowych-danych-o-drogach-przystankach-i-rozkladach-jazdy-9241757.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Rada Ministrów przyjęła we wtorek projekt nowelizacji ustawy o drogach publicznych, który przewiduje utworzenie krajowych punktów dostępu do danych drogowych i pasażerskich oraz wprowadza obowiązek cyfrowego udostępniania rozkładów jazdy przez przewoźników - podano na stronie kancelarii premiera.</p>",
+      "published": "Tue, 8 Dec 2026 14:14:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Laboratorium narkotykowe w Podlaskiem - utrzymane kary wobec skazanych Meksykanów (krótka)",
+      "link": "https://www.bankier.pl/wiadomosc/Laboratorium-narkotykowe-w-Podlaskiem-utrzymane-kary-wobec-skazanych-Meksykanow-krotka-9241756.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Sąd Apelacyjny w Białymstoku utrzymał we wtorek kary 10 i 11 lat więzienia wobec czterech obywateli Meksyku, oskarżonych o prowadzenie laboratorium metamfetaminy w Orli (Podlaskie). Według śledczych możliwości produkcyjne zlikwidowanej fabryki sięgały 800 kg narkotyków.</p>",
+      "published": "Tue, 8 Dec 2026 14:12:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Chiny/ Tusk: podpisaliśmy trzy umowy z Chinami, które są otwarciem pewnych istotnych spraw (krótka3)",
+      "link": "https://www.bankier.pl/wiadomosc/Chiny-Tusk-podpisalismy-trzy-umowy-z-Chinami-ktore-sa-otwarciem-pewnych-istotnych-spraw-krotka3-9241752.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Premier Donald Tusk poinformował o podpisaniu w Chinach umowy o współpracy między resortami oraz porozumień dotyczących współpracy w sektorze rolnym. Jego zdaniem umowy te są „otwarciem pewnych istotnych spraw”. </p>",
+      "published": "Tue, 8 Dec 2026 14:09:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Prawniczka o druku 3003: granica między walką z dezinformacją a cenzurą jest bardzo cienka",
+      "link": "https://www.bankier.pl/wiadomosc/Prawniczka-o-druku-3003-granica-miedzy-walka-z-dezinformacja-a-cenzura-jest-bardzo-cienka-9241742.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Uchwalona przez parlament ustawa o środkach ograniczających (druk nr 3003) porządkuje przepisy sankcyjne, ale budzi wątpliwości ze względu na uznaniowość decyzji o nakładaniu sankcji za dezinformację – powiedziała PAP adwokatka Oliwia Sentysz. Opozycja obawia się ograniczenia wolności mediów.</p>",
+      "published": "Tue, 8 Dec 2026 13:59:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Pekin/ Premier: Xi zadeklarował, że Chiny są zainteresowane udziałem Polski w budowie globalnej wspólnoty",
+      "link": "https://www.bankier.pl/wiadomosc/Pekin-Premier-Xi-zadeklarowal-ze-Chiny-sa-zainteresowane-udzialem-Polski-w-budowie-globalnej-wspolnoty-9241738.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Usłyszałem od Xi Jingpinga deklarację, że Chiny są zainteresowane tym, aby Polska uczestniczyła z nimi w budowie globalnej wspólnoty politycznej, która weźmie większą odpowiedzialność za przyszłość świata - powiedział we wtorek premier Donald Tusk.</p>",
+      "published": "Tue, 8 Dec 2026 13:56:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "SOPHARMA AD (321/2026) Notification from \"Kaliman RT\" AD in accordance with Regulation 596/2014 for transactions with rights of \"Sopharma\" AD on 07.12.2026",
+      "link": "https://www.bankier.pl/wiadomosc/SOPHARMA-AD-321-2026-Notification-from-Kaliman-RT-AD-in-accordance-with-Regulation-596-2014-for-transactions-with-rights-of-Sopharma-AD-on-07-12-2026-9241733.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Report no 321/2026</p>",
+      "published": "Tue, 8 Dec 2026 13:53:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Tajemnice dna Bałtyku. Naukowcy z Uniwersytetu Gdańskiego odkryli i przebadali kilkaset głębokowodnych pokmarków",
+      "link": "https://www.bankier.pl/wiadomosc/Tajemnice-dna-Baltyku-Naukowcy-z-Uniwersytetu-Gdanskiego-odkryli-i-przebadali-kilkaset-glebokowodnych-pokmarkow-9241761.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Podwodne zagłębienia przypominające kratery, pióropusze metanu sięgające nawet 60 metrów ponad dno morskie, wypływy wód słodkich i niezwykłe zbiorowiska mikroorganizmów - to tylko niektóre z odkryć naukowców...</p>",
+      "published": "Tue, 8 Dec 2026 11:30:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Analitycy prognozują rajd spółki z GPW. Ten typ jest wart 100% wzrostu, przez 13 lat kurs wzrósł o 10 000%, teraz 48% korekta",
+      "link": "https://comparic.pl/analitycy-prognozuja-rajd-spolki-z-gpw-ten-typ-jest-wart-100-wzrostu-przez-13-lat-kurs-wzrosl-o-10-000-teraz-48-korekta/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/bloober_team-AI-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Bloober Team w ciągu 13 lat zyskały na wartości ponad 10 000%, co plasuje spółkę wśród najlepszych długoterminowych wyników na GPW. Ostatnie miesiące przyniosły jedn",
+      "published": "Tue, 15 Dec 2026 12:41:59 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Akcje Oracle rosną 3% po wynikach! Gigant ma za sobą jednak ponad 70% wyprzedaż",
+      "link": "https://comparic.pl/akcje-oracle-rosna-3-po-wynikach-gigant-ma-za-soba-jednak-ponad-70-wyprzedaz/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/hossa-freepik-2-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Oracle zyskują około 3% w handlu posesyjnym po publikacji wyników za II kwartał roku fiskalnego 2027. To reakcja inwestorów na fakt, że amerykański gigant technologi",
+      "published": "Tue, 15 Dec 2026 12:34:52 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Co jest w testamencie Warrena Buffetta? Ponad 99% majątku na cele charytatywne",
+      "link": "https://comparic.pl/co-jest-w-testamencie-warrena-buffetta-zona-dostanie-100-mln-usd-pracownicy-po-100-tys-usd/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/Warren-Buffett-e1458254557753-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Warren Buffett zapisał żonie 100 mln USD, a każdemu z trojga dzieci po 20 mln USD – kwotę równą ok. 0,01% swojego majątku, którego trzon stanowią akcje Berks",
+      "published": "Tue, 15 Dec 2026 12:24:05 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Wielki deficyt handlowy Polski. I ciągle rośnie",
+      "link": "https://www.money.pl/gospodarka/wielki-deficyt-handlowy-polski-i-ciagle-rosnie-7361873661593696a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/79eed13d-e70a-4a91-b17d-11f4b4e04829\" width=\"308\" /> Polska sprowadziła w okresie od stycznia do października towary za 1457,6 mld zł, a sprzedała za granicę za 1420 mld zł. Deficyt w obrotach towarowych zwiększył się w ciągu roku o ponad 16 mld zł – podaje \"Rzeczpospolita\".",
+      "published": "Tue, 15 Dec 2026 12:15:08 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Banki obniżają ceny kredytów hipotecznych. Tak taniego finansowania nie było od dawna",
+      "link": "https://comparic.pl/banki-obnizaja-ceny-kredytow-hipotecznych-tak-taniego-finansowania-nie-bylo-od-dawna/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/12/freepik-rynek-nieruchomosci-sprzedaz-domow-dom-house-home-budownictwo-budowlanka-klucze-mieszkanie-1-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Grudzień przynosi wyraźną zmianę na rynku kredytów mieszkaniowych. Banki coraz śmielej ",
+      "published": "Tue, 15 Dec 2026 12:01:00 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Eksperci widzą duży potencjał wzrostu akcji z GPW. Rekordowy kwartał i nadal jedna z najtańszych spółek swojej branży",
+      "link": "https://comparic.pl/eksperci-widza-duzy-potencjal-wzrostu-akcji-z-gpw-rekordowy-kwartal-i-nadal-jedna-z-najtanszych-spolek-swojej-branzy/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/ailleron_finanse-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Ailleron wypracował w III kwartale 2026 roku rekordowe 162,78 mln zł przychodów, a jego zysk operacyjny wzrósł do 21,7 mln zł wobec 11,9 mln zł rok wcześniej. EBITDA zwię",
+      "published": "Tue, 15 Dec 2026 11:54:33 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+      "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+      "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
+      "published": "Tue, 15 Dec 2026 11:53:00 GMT",
+      "source": "MarketWatch",
       "category": "us"
     },
     {
-      "title": "DZIEŃ NA GPW: Na giełdzie przeważają spadki; Modivo traci 4,8 proc.",
-      "link": "https://www.bankier.pl/wiadomosc/DZIEN-NA-GPW-Na-gieldzie-przewazaja-spadki-Modivo-traci-4-8-proc-9241596.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Po rozpoczęciu wtorkowej sesji na GPW przeważają spadki. Negatywnie wyróżnia się Modivo, które zniżkuje o 4,8 proc. przy wysokich obrotach. Korygują się kursy m.in. Allegro, PKO BP i CD Projekt RED, natomiast rosną Kruk i Kęty, a Pepco zwyżkuje piąty raz z rzędu. Lekko przecenione są akcje spółek z sektora energetycznego.</p>",
-      "published": "Tue, 8 Dec 2026 11:28:00 +0100",
-      "source": "Bankier.pl",
+      "title": "80 proc. Polaków oszczędza, ale tylko 20 proc. inwestuje. Dlaczego?",
+      "link": "https://businessinsider.com.pl/biznes/80-proc-polakow-oszczedza-ale-tylko-20-proc-inwestuje-dlaczego/sy1gck3",
+      "summary": "Aż 80 proc. Polaków oszczędza pieniądze, ale tylko 20 proc. decyduje się na inwestowanie. Dlaczego tak wielu z nas wciąż obawia się inwestycji i czy rzeczywiście trzeba mieć duży kapitał, żeby zacząć? Najnowszy raport \"Portret finansowy Polaków\" pokazuje, jak zarządzamy swoimi oszczędnościami i co daje nam poczucie bezpieczeństwa finansowego. Okazuje się, że pierwsze kroki w inwestowaniu można sta",
+      "published": "Tue, 15 Dec 2026 11:44:29 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Akcje z GPW wzrosły o 105% w kilka dni, ale poprzednia euforia skończyła się katastrofą. Czy tym razem będzie inaczej?",
+      "link": "https://comparic.pl/akcje-z-gpw-wzrosly-o-105-w-kilka-dni-ale-poprzednia-euforia-skonczyla-sie-katastrofa-czy-tym-razem-bedzie-inaczej/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/09/inside-trading-gpw-AI-423243423-hossa-bessa-freepik-cc-32325-3-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Genomtec zaliczyły spektakularny rajd, zyskując ponad 105% w ciągu zaledwie pięciu dni przy wysokich obrotach. Impulse",
+      "published": "Tue, 15 Dec 2026 11:40:21 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "AIRWAY MEDIX S.A.: Powołanie Członka Zarządu Airway Medix S.A.",
-      "link": "https://www.bankier.pl/wiadomosc/AIRWAY-MEDIX-S-A-Powolanie-Czlonka-Zarzadu-Airway-Medix-S-A-9241598.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing:...</p>",
-      "published": "Tue, 8 Dec 2026 11:26:00 +0100",
-      "source": "Bankier.pl",
+      "title": "AI zmienia branże kreatywne. Prezes dużej firmy mówi o rewolucji",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/ai-zmienia-gry-i-filmy-jakosc-wzrosnie-dziesieciokrotnie/4k6tmjr",
+      "summary": "Najnowsze modele AI pozwalają użytkownikom tworzyć treści medialne w całości dzięki sztucznej inteligencji. Prezes Box Aaron Levie powiedział, że agenci AI pozwolą twórcom produkować \"treści najwyższej jakości\". Jak dodał Levie, przewagę zachowają ci, którzy mają dobry gust.",
+      "published": "Tue, 15 Dec 2026 11:34:38 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Bank centralny sprzedał niemal połowę złota. RBA pozbył się 36 ton po 4 140 USD za uncję",
+      "link": "https://comparic.pl/bank-centralny-sprzedal-niemal-polowe-zlota-rba-pozbyl-sie-36-ton-po-4-140-usd-za-uncje/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/freepik-zloto-GOLD-XAU-13-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Rezerwowy Bank Australii pozbył się niemal połowy złota ze swojego skarbca, a transakcje zamknął jeszcze przed listopadowymi spadkami. Kruszec został sprzedany p",
+      "published": "Tue, 15 Dec 2026 11:33:11 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE",
-      "link": "https://www.bankier.pl/wiadomosc/W-2025-r-naklady-na-badania-i-rozwoj-w-Polsce-stanowily-1-5-proc-PKB-mniej-niz-srednia-w-UE-9241594.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>W 2025 r. nakłady na badania i rozwój w Polsce stanowiły 1,5 proc. PKB, mniej niż średnia w UE - podał Eurostat.</p>",
-      "published": "Tue, 8 Dec 2026 11:24:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Węgry zasypują dziurę budżetową. Pierwszy budżet Magyara",
+      "link": "https://www.money.pl/finanse/wegry-zasypuja-dziure-budzetowa-pierwszy-budzet-magyara-7361855138118112a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/d2c4848f-4ce7-416c-b53e-4deb8a4a1551\" width=\"308\" /> Węgierski parlament przyjął budżet na 2027&nbsp;r. (zakłada zmniejszenie deficytu z 7,5 do 4,9 proc. PKB). To pierwszy budżet przygotowany przez Petera Magyara i Tiszę, która w wyniku kwietniowych wyborów parlamentarnych odsunęła od władzy ówczesnego premiera Viktora Orbá",
+      "published": "Tue, 15 Dec 2026 11:29:36 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "PLN pozostanie słabszy w '27, niepewność polityczna może ograniczać popyt na obligacje - Erste (opinia)",
-      "link": "https://www.bankier.pl/wiadomosc/PLN-pozostanie-slabszy-w-27-niepewnosc-polityczna-moze-ograniczac-popyt-na-obligacje-Erste-opinia-9241593.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Złoty osłabił się do poziomu, który może utrzymać się również w 2027 r., ze względu na niekorzystną kombinację czynników globalnych i krajowych, w tym relatywnie gołębiej RPP, a impas polityczny oraz niepewność związana z wyborami mogą ograniczać popyt zagranicznych inwestorów na polskie obligacje skarbowe - oceniają ekonomiści Erste.</p>",
-      "published": "Tue, 8 Dec 2026 11:22:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Inflacja w Polsce spadła. Ekonomiści mają dobre i złe wiadomości",
+      "link": "https://businessinsider.com.pl/gospodarka/paliwa-tanieja-inflacja-zwalnia-co-czeka-kredytobiorcow-w-2027-r/b6l824k",
+      "summary": "Inflacja w Polsce wyraźnie wyhamowała, ale ekonomiści przestrzegają przed nadmiernym optymizmem. Za spadkiem wskaźnika stoją przede wszystkim tańsze paliwa, podczas gdy ceny usług nadal szybko rosną. Eksperci wskazują, że najbliższe miesiące przyniosą stabilizację inflacji, ale w 2027 r. sytuacja może się zmienić. Dużo zależy od decyzji dotyczących cen energii i paliw.",
+      "published": "Tue, 15 Dec 2026 11:21:09 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+      "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+      "summary": "Tesla’s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent.",
+      "published": "Tue, 15 Dec 2026 11:17:00 GMT",
+      "source": "MarketWatch",
+      "category": "eu"
+    },
+    {
+      "title": "Trzy lotniska na liście polskiego giganta. \"Niestandardowy\" model zakupu energii",
+      "link": "https://businessinsider.com.pl/gospodarka/tauron-wygral-wazny-przetarg-na-liscie-lotnisko-chopina-i-dwa-inne/f4cqdb8",
+      "summary": "Jeden z największych polskich koncernów energetycznych — spółka Tauron — będzie zasilać w energię trzy polskie lotniska. Jednym z nich jest port lotniczy Chopina w Warszawie. Model dostarczania energii ma być niestandardowy.",
+      "published": "Tue, 15 Dec 2026 10:54:39 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kolejna poważna awaria Microsoftu. Problemy trwały ponad 11 godzin",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/najpierw-facebook-i-instagram-teraz-microsoft-doszlo-do-kolejnej-awarii/nwnrjm4",
+      "summary": "Microsoft ma za sobą kolejny trudny weekend. Awaria infrastruktury chmurowej Azure trwała ponad 11 godzin i zakłóciła działanie usług wykorzystywanych przez firmy w różnych regionach świata. Skutki odczuła między innymi największa linia lotnicza w Indiach, która musiała odwołać setki lotów. Dochodzenie wskazuje na błąd w oprogramowaniu zarządzającym serwerami. Microsoft przyznaje też, że sam proce",
+      "published": "Tue, 15 Dec 2026 10:40:29 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Zużywa mało prądu, robi 4 porcje za jednym razem. Ten hitowy air fryer zachwycił Polaków",
+      "link": "https://businessinsider.com.pl/technologie/zuzywa-malo-pradu-robi-4-porcje-za-jednym-razem-ten-hitowy-air-fryer-zachwycil/qqw8n9g",
+      "summary": "To jedna z najpopularniejszych frytkownic beztłuszczowych na naszym rynku. Klienci ją pokochali, ponieważ jest bardzo pojemna i przyrządzi nawet kilka dań jednocześnie. Niektóre potrawy będą gotowe nawet w 12 minut. Ten air fryer zużywa też mniej prądu niż klasyczny piekarnik.",
+      "published": "Tue, 15 Dec 2026 10:33:52 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "summary": "The final tally of his estate reads much like his investment decisions.",
+      "published": "Tue, 15 Dec 2026 10:30:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Putin zwrócił się do Europy podczas szczytu G20. Ostrzegł przed wojną handlową",
+      "link": "https://businessinsider.com.pl/polityka/putin-ostrzega-przed-wojna-handlowa-wskazal-kto-zaplaci-cene/0ef6dxh",
+      "summary": "Władimir Putin wykorzystał wystąpienie podczas szczytu G20 w Miami, by przedstawić swoją wizję zmian w światowej gospodarce i ponownie zaapelować do Zachodu o dialog z Rosją. W przemówieniu nie zabrakło odniesień do wojny w Ukrainie, sankcji nakładanych na Moskwę oraz relacji z Unią Europejską. Najmocniej wybrzmiało jednak ostrzeżenie przed eskalacją konfliktów gospodarczych.",
+      "published": "Tue, 15 Dec 2026 10:23:35 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "\"Nikt nie jest zadowolony\". Burza po wyborze nowych banknotów euro",
+      "link": "https://www.money.pl/finanse/nikt-nie-jest-zadowolony-burza-po-wyborze-nowych-banknotow-euro-7361834841135584a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/dfbeb8f8-8f42-4c61-927f-be7f313a8f30\" width=\"308\" /> Europejski Bank Centralny zaprezentował nowe banknoty euro, które trafią do obiegu w 2030 r. Będą przedstawiać ptaki oraz unijne urzędy. \"Woleli wydrukować symbole biurokracji\" – czytamy w jednym z wpisów na portalu X. W sieci zaroiło się od komentarzy.",
+      "published": "Tue, 15 Dec 2026 10:21:13 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "Konsolidacja daje spółkom telekomunikacyjnym większą przestrzeń do inwestycji; Grupa Orange stawia m.in. na AI (wywiad)",
-      "link": "https://www.bankier.pl/wiadomosc/Konsolidacja-daje-spolkom-telekomunikacyjnym-wieksza-przestrzen-do-inwestycji-Grupa-Orange-stawia-m-in-na-AI-wywiad-9241587.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Konsolidacja rynku telekomunikacyjnego daje możliwość do zwiększania skali inwestycji, a ukryty potencjał branży w następnej dekadzie kryje się w sztucznej inteligencji, satelitach i cyberbezpieczeństwie - poinformowała PAP Biznes prezeska Grupy Orange, Christel Heydemann. </p>",
-      "published": "Tue, 8 Dec 2026 11:04:00 +0100",
-      "source": "Bankier.pl",
+      "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+      "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+      "summary": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&amp;P 500 target prices for 2027 are starting to buckle already.",
+      "published": "Tue, 15 Dec 2026 10:16:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "summary": "“My career was in finance, so I am savvier than many about money.”",
+      "published": "Tue, 15 Dec 2026 10:15:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Miliardy dolarów w USDT zamrożone. Tether ujawnia skalę swoich działań",
+      "link": "https://comparic.pl/miliardy-dolarow-w-usdt-zamrozone-tether-ujawnia-skale-swoich-dzialan/",
+      "summary": "<p><img alt=\"Tether\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/AI-Tether-USDT-stablecoin-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Emitent największego stablecoina na świecie podsumował swoją współpracę z organami ścigania. W samym 2026 roku Tether zamroził aktywa o wartości ponad 3,7 ",
+      "published": "Tue, 15 Dec 2026 10:11:08 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "Słupsk przed zimą uruchomił interaktywną mapę do sprawdzenia, kto odpowiada za odśnieżanie chodników",
-      "link": "https://www.bankier.pl/wiadomosc/Slupsk-przed-zima-uruchomil-interaktywna-mape-do-sprawdzenia-kto-odpowiada-za-odsniezanie-chodnikow-9241583.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Na stronie internetowej słupskiego magistratu można sprawdzić, kto zarządza chodnikiem przy konkretnej ulicy, nieruchomości, odpowiada za jego utrzymanie, w tym odśnieżanie. Interaktywna mapa to efekt doświadczeń z ubiegłej zimy, bardzo śnieżnej w Słupsku – powiedziała rzeczniczka magistratu Monika Rapacewicz. </p>",
-      "published": "Tue, 8 Dec 2026 11:02:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Kraj UE kiedyś przekazał ogromny depozyt złota Rosji. Teraz chce jego zwrotu",
+      "link": "https://businessinsider.com.pl/wiadomosci/ten-kraj-ue-zada-od-rosji-zlota/fdbxjc4",
+      "summary": "Rumunia ponownie domaga się od Rosji zwrotu ogromnego depozytu złota, który trafił do Moskwy ponad 110 lat temu. Chodzi o 91,5 tony kruszcu, przekazane przez rumuńskie władze na przechowanie podczas I wojny światowej. Część historycznych zbiorów wróciła już do kraju, ale złoto do dziś pozostaje przedmiotem sporu.",
+      "published": "Tue, 15 Dec 2026 10:06:10 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Aż 22 rekomendacje kupna! Anthropic rośnie mimo ryzyka podaży",
+      "link": "https://comparic.pl/az-22-rekomendacje-kupna-anthropic-rosnie-mimo-ryzyka-podazy/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/05/freepik-buy-or-sell-kupno-zakup-long-sprzedaz-wzrosty-spadki-1-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Anthropic znalazł się w centrum zainteresowania Wall Street, a 22 rekomendacje kupna i prognozy wielomiliardowych przychodów ",
+      "published": "Tue, 15 Dec 2026 10:03:11 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "Lubuskie/ Po zderzeniu dwóch aut zablokowana DK29 w pow. krośnieńskim",
-      "link": "https://www.bankier.pl/wiadomosc/Lubuskie-Po-zderzeniu-dwoch-aut-zablokowana-DK29-w-pow-krosnienskim-9241576.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Po zderzeniu dwóch samochodów osobowych został wstrzymany ruch na drodze krajowej nr 29 niedaleko wsi Gęstowice (Lubuskie). Na razie nie wiadomo jak długo potrwają utrudnienia – poinformowała nadkom. Justyna Kulka z KPP w Krośnie Odrzańskim.</p>",
-      "published": "Tue, 8 Dec 2026 10:54:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Wlej do odpływu. \"Wyżre\" gnijące resztki i zaoszczędzisz na hydrauliku",
+      "link": "https://businessinsider.com.pl/technologie/wlej-do-odplywu-wyzre-gnijace-resztki-i-zaoszczedzisz-na-hydrauliku/vjtsl58",
+      "summary": "Woda stojąca w zlewie po myciu naczyń i nieprzyjemny zapach wydobywający się z brodzika potrafią zepsuć nawet najbardziej udany dzień. Zamiast w panice szukać numeru do hydraulika, sięgnij po sprawdzone domowe sposoby. Odpowiedni preparat lub sprytne narzędzie błyskawicznie przywrócą rurze pełną drożność.",
+      "published": "Tue, 15 Dec 2026 09:58:45 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Donald Trump zaprosił go na szczyt G20. Biznesmen wycofał się w ostatniej chwili",
+      "link": "https://businessinsider.com.pl/biznes/jensen-huang-byl-zaproszony-na-szczyt-g20-wycofal-sie-w-ostatniej-chwili/lz3tf17",
+      "summary": "Wśród zaproszonych przez Donalda Trumpa na tegoroczny szczyt G20 przedsiębiorców znalazł się m.in. Jensen Huang — prezes spółki Nvidia, który wrócił na swoje stanowisko po ujawnionym skandalu. W ostatniej chwili biznesmen wycofał się z udziału w wydarzeniu — podały zaznajomione ze sprawą cztery źródła \"Politico\".",
+      "published": "Tue, 15 Dec 2026 09:55:11 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Wyciek danych w znanej firmie. Dotyczy także klientów z Polski",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/znana-drogeria-informuje-o-wycieku-danych-klienci-z-polski-zagrozeni/7nnrpjy",
+      "summary": "Dane klientów sieci perfumerii Douglas zostały ujawnione po cyberataku wymierzonym w jeden z firmowych systemów. Spółka przekazała Polskiej Agencji Prasowej, że chodzi między innymi o imiona, nazwiska oraz informacje kontaktowe, a zdarzenie dotyczy osób z kilku państw, także z Polski.",
+      "published": "Tue, 15 Dec 2026 09:45:11 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Stopa bezrobocia drgnęła po kilku miesiącach stabilizacji. Tyle osób nie ma pracy",
+      "link": "https://businessinsider.com.pl/praca/bezrobocie-w-polsce-rosnie-tyle-osob-nie-mialo-pracy-w-listopadzie-2026-r/zwwmqw2",
+      "summary": "Bezrobocie w Polsce wzrosło. W listopadzie stopa bezrobocia rejestrowanego osiągnęła 5,9 proc. Z najnowszych szacunków Ministerstwa Rodziny, Pracy i Polityki Społecznej wynika, że w ciągu zaledwie miesiąca liczba osób zarejestrowanych jako bezrobotne zwiększyła się o prawie 6 tys.",
+      "published": "Tue, 15 Dec 2026 09:37:18 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+      "published": "Tue, 15 Dec 2026 09:34:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Dolar wznawia wzrosty, euro odzyskuje 4,46 zł. Co z kursami USD, EUR, CHF i PLN?",
+      "link": "https://comparic.pl/dolar-wznawia-wzrosty-euro-odzyskuje-446-zl-co-z-kursami-usd-eur-chf-i-pln/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/08/freepik-dolar-dollar-USD-4-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>We wtorek, 15.12.2026 r. o poranku polski złoty traci względem głównych konkurentów na rynku Forex. Dzisiejsza sesja charakteryzuje się następującymi zmianami na",
+      "published": "Tue, 15 Dec 2026 09:16:50 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "NBP obejmie 1 stycznia przewodnictwo w Europejskiej Konferencji Banknotowej",
-      "link": "https://www.bankier.pl/wiadomosc/NBP-obejmie-1-stycznia-przewodnictwo-w-Europejskiej-Konferencji-Banknotowej-9241552.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Narodowy Bank Polski obejmie od 1 stycznia 2027 r. przewodnictwo w Europejskiej Konferencji Banknotowej – forum współpracy w obszarze gotówki, zrzeszającego 24 banki centralne – podała we wtorek instytucja.</p>",
-      "published": "Tue, 8 Dec 2026 10:19:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Nie wytrzymali konkurencji. \"Polska jest za droga\". Zwolnią wszystkich",
+      "link": "https://www.money.pl/gospodarka/polska-jest-za-droga-firma-zwolni-wszystkich-pracownikow-7361806354799072a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/0978579a-067e-4e67-9306-0f954cd28a58\" width=\"308\" /> Firma Born Poland z Wielunia, szyjąca m.in. swetry na Oktoberfest, zgłosiła do zwolnienia całą 22-osobową załogę – podaje \"Gazeta Wyborcza\". Firmy odzieżowe w woj. łódzkim ograniczają zatrudnienie z powodu wysokich kosztów produkcji i mniejszej liczby zamówień.",
+      "published": "Tue, 15 Dec 2026 09:05:27 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "Nowa nić na Jedwabnym Szlaku. LOT połączy Warszawę z Szanghajem (MediaRoom)",
-      "link": "https://www.bankier.pl/wiadomosc/Nowa-nic-na-Jedwabnym-Szlaku-LOT-polaczy-Warszawe-z-Szanghajem-MediaRoom-9241549.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>- Polskie Linie Lotnicze LOT ogłosiły uruchomienie nowego połączenia do Szanghaju.- Całoroczna trasa do jednego z najważniejszych ośrodków gospodarczych i handlowych Chin zostanie zainaugurowana 3 sierpnia 2027 i będzie realizowana...</p>",
-      "published": "Tue, 8 Dec 2026 10:16:00 +0100",
-      "source": "Bankier.pl",
+      "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+      "link": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
+      "summary": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
+      "published": "Tue, 15 Dec 2026 08:51:00 GMT",
+      "source": "MarketWatch",
+      "category": "eu"
+    },
+    {
+      "title": "Od sprzedaży książek od drzwi do drzwi do własnej agencji. Jak jedno doświadczenie może otworzyć drzwi do biznesu?",
+      "link": "https://businessinsider.com.pl/biznes/od-sprzedazy-ksiazek-od-drzwi-do-drzwi-do-wlasnej-agencji-jak-jedno-doswiadczenie/vlvphf1",
+      "summary": "Kiedy jako studentka biologii wyjechała do Stanów Zjednoczonych, jej angielski był na tyle słaby, że nie zawsze rozumiała, kiedy potencjalny klient uprzejmie odmawiał zakupu. Dziś Jagoda Lewandowska prowadzi agencję marketingową, rozwija kolejne przedsięwzięcia i współpracuje z międzynarodowymi firmami. Droga do własnego biznesu rozpoczęła się jednak od pracy, którą wielu młodych ludzi mogłoby uzn",
+      "published": "Tue, 15 Dec 2026 08:49:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Rośnie zadłużenie polskiego przemysłu. Raport wskazuje najbardziej zadłużone branże",
+      "link": "https://businessinsider.com.pl/gospodarka/dlugi-przemyslu-siegaja-144-mld-zl-te-branze-sa-najbardziej-zadluzone/xs13d99",
+      "summary": "Zadłużenie polskich przedsiębiorstw przemysłowych sięga obecnie 1,44 mld zł — wynika z danych Krajowego Rejestru Długów (KRD). Zaległości płatnicze ma ponad 23 tys. firm, a najwięcej do spłacenia mają producenci wyrobów metalowych.",
+      "published": "Tue, 15 Dec 2026 08:48:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Spór gigantów. O co poszło? Prezes Allegro o Brzosce",
+      "link": "https://www.money.pl/pieniadze/kulisy-konfliktu-z-brzoska-prezes-allegro-ujawnia-7361613743503392v.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/wptv-upload-api.wphcdn.cloud/89029833-3230-48d0-9584-2e48d204cbff.jpg\" width=\"308\" /> Allegro i InPost przez pewien czas były na kursie kolizyjnym. Dziś mają długoterminową umowę. Marcin Kuśmierz, prezes Allegro, opowiada w \"Biznes Klasie\", jak wyglądała droga od konfliktu do współpracy i co myśli, gdy widzi paczkomat za granicą. Zobacz fragment rozmowy.",
+      "published": "Tue, 15 Dec 2026 08:46:54 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "MC: Świąteczne zakupy bez przykrych niespodzianek. Jak chronić się przed oszustami w internecie? (komunikat)",
-      "link": "https://www.bankier.pl/wiadomosc/MC-Swiateczne-zakupy-bez-przykrych-niespodzianek-Jak-chronic-sie-przed-oszustami-w-internecie-komunikat-9241543.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>- Ministerstwo Cyfryzacji informuje: Coraz więcej codziennych spraw załatwiamy przez internet. Dzięki temu łatwiej przygotowujemy się do świąt - zamawiamy prezenty, porównujemy ceny i śledzimy przesyłki. Warto jednak zachować czujność....</p>",
-      "published": "Tue, 8 Dec 2026 09:55:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Ceny usług notarialnych rosną. \"Zmiana po ponad 20 latach to krok w dobrym kierunku\"",
+      "link": "https://businessinsider.com.pl/nieruchomosci/podwyzki-u-notariusza-po-22-latach-co-sie-zmienia-dla-kupujacych-nieruchomosci/1gqrmr3",
+      "summary": "Od 5 listopada obowiązują nowe maksymalne stawki taksy notarialnej. Podwyżki dotyczą m.in. testamentów, pełnomocnictw, czynności spadkowych i wypisów aktów notarialnych. Więcej mogą zapłacić również kupujący mieszkania. Środowisko notarialne od lat zabiegało o waloryzację wynagrodzeń, ale przekonuje, że wprowadzone zmiany nie rozwiązują wszystkich problemów.",
+      "published": "Tue, 15 Dec 2026 08:46:43 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Podwyżki cen wyhamowały przed świętami. Inflacja jest bliżej celu NBP",
+      "link": "https://businessinsider.com.pl/gospodarka/inflacja-w-polsce-spadla-w-listopadzie-2026-r-tak-rosna-ceny/vjj9wxq",
+      "summary": "Inflacja w Polsce w listopadzie 2026 r. znalazła się w górnej części przedziału akceptowanego przez Narodowy Bank Polski. Wyniosła 3,1 proc. Porównanie cen w skali roku wychodzi korzystniej niż miesiąc wcześniej.",
+      "published": "Tue, 15 Dec 2026 08:32:47 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Bitmine kupuje kolejne Ethereum i skupuje własne akcje. Tom Lee uważa, że najgorsze już za nami",
+      "link": "https://comparic.pl/bitmine-kupuje-kolejne-ethereum-i-skupuje-wlasne-akcje-tom-lee-uwaza-ze-najgorsze-juz-za-nami/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/09/tom-lee-ethereum-cc-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Bitmine Immersion Technologies zwiększyło swoje rezerwy Ethereum do ponad 6,109 mln ETH, jednocześnie przeznaczając około 121 mln USD na skup własnych akcji. Tom Lee, ",
+      "published": "Tue, 15 Dec 2026 08:11:19 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "Dzięki naukowcom z Łukasiewicza tysiące ton odpadów PET mogą zyskać drugie życie jako wartościowe plastyfikatory (MediaRoom)",
-      "link": "https://www.bankier.pl/wiadomosc/Dzieki-naukowcom-z-Lukasiewicza-tysiace-ton-odpadow-PET-moga-zyskac-drugie-zycie-jako-wartosciowe-plastyfikatory-MediaRoom-9241539.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>PET, czyli politereftalan etylenu, jest termoplastycznym tworzywem sztucznym, z którym mamy do czynienia właściwie nieustannie. Dzięki swej lekkości, odporności i przezroczystości jest on powszechnie stosowany m.in. w produkcji butelek oraz opakowań dla napojów i produktów spożywczych. Wielki popyt na PET oznacza jednak wielką ilość jego odpadów wymagających recyklingu. Innowacyjną metodę ich w",
-      "published": "Tue, 8 Dec 2026 09:48:00 +0100",
-      "source": "Bankier.pl",
+      "title": "USA i Indie zawarły porozumienie handlowe. Stawką setki miliardów dolarów",
+      "link": "https://businessinsider.com.pl/finanse/handel/nowa-era-w-relacjach-usa-indie-ogromne-zakupy-i-zmiany-w-clach/yl6pgkq",
+      "summary": "Porozumienie handlowe między USA a Indiami jest już na finiszu, ale jego wejście w życie wymaga jeszcze formalności prawnych. Donald Trump i Narendra Modi uzgodnili warunki tymczasowej umowy podczas szczytu G20 na Florydzie. W centrum porozumienia znalazły się cła, większy dostęp do rynków obu państw oraz ogromne zakupy amerykańskich produktów przez Indie.",
+      "published": "Tue, 15 Dec 2026 07:54:59 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Polimex Mostostal i Budimex vs Alior Bank i mBank. Budowlanka szykuje się na boom, a banki tracą blask – oto nowi faworyci GPW",
+      "link": "https://comparic.pl/polimex-mostostal-i-budimex-vs-alior-bank-i-mbank-budowlanka-szykuje-sie-na-boom-a-banki-traca-blask-oto-nowi-faworyci-gpw/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/10/przeglad-gpw-przeglad-gorace-hot-stocks-AI-234232567657-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Poniedziałkowa sesja przyniosła wyraźne ożywienie w sektorze budowlanym na GPW, a akcje Polimeksu-Mostostal zyskiwały nawet 10%. Im",
+      "published": "Tue, 15 Dec 2026 07:47:22 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "Uwaga redakcje! (dot. konferencji pras. z udziałem m.in. minister zdrowia J. Sobierańskiej-Grendy)",
-      "link": "https://www.bankier.pl/wiadomosc/Uwaga-redakcje-dot-konferencji-pras-z-udzialem-m-in-minister-zdrowia-J-Sobieranskiej-Grendy-9241538.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>W środę, 9 grudnia o godz. 10 w siedzibie Ministerstwa Zdrowia (ul. Miodowa 15, Sala Kolumnowa) odbędzie się konferencja prasowa „Kierunki Polityki Lekowej na lata 2027–2032” z udziałem minister zdrowia Jolanty Sobierańskiej - Grendy,...</p>",
-      "published": "Tue, 8 Dec 2026 09:47:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Ruszają zwolnienia grupowe w dużym banku. Redukcje będą kosztowały miliony",
+      "link": "https://businessinsider.com.pl/praca/ruszaja-zwolnienia-grupowe-w-bnp-paribas-w-polsce-400-osob-straci-prace/hjefpbs",
+      "summary": "Bank BNP Paribas Polska poinformował, że w poniedziałek porozumiał się ze związkami zawodowymi w sprawie planowanych grupowych zwolnień. Pracę w banku ma stracić maksymalnie 400 osób. Firma podała, jakie będą koszty redukcji.",
+      "published": "Tue, 15 Dec 2026 07:35:55 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Akcje Amazona z potencjałem 29,3%. Wall Street wskazuje cel",
+      "link": "https://comparic.pl/akcje-amazona-z-potencjalem-293-wall-street-wskazuje-cel/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/10/freepik-wzrost-byk-bull-growth-hossa-5-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Netflix wygrywa z Amazonem walkę o warte miliardy dolarów prawa do transmisji Mistrzostw Świata FIFA 2030 i 2034, ale przegrany przetarg może okazać ",
+      "published": "Tue, 15 Dec 2026 07:33:26 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "EFL: 43 proc. firm handlowych ograniczy inwestycje, nastroje w branży słabną",
-      "link": "https://www.bankier.pl/wiadomosc/EFL-43-proc-firm-handlowych-ograniczy-inwestycje-nastroje-w-branzy-slabna-9241535.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Subindeks Barometru EFL dla handlu spadł w IV kwartale 2026 r. do 47,4 pkt., notując czwarty kwartalny spadek z rzędu. Aż 43 proc. firm spodziewa się ograniczenia inwestycji, a tylko 8 proc. planuje zwiększyć nakłady – wynika z badania Europejskiego Funduszu Leasingowego.</p>",
-      "published": "Tue, 8 Dec 2026 09:44:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Akcje JSW z katastrofalną rekomendacją! Wycena przy 21 zł i 16% potencjał dalszego spadku",
+      "link": "https://comparic.pl/akcje-jsw-z-katastrofalna-rekomendacja-wycena-przy-21-zl-i-16-potencjal-dalszego-spadku/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/JSW-AI-546546468-spadki-bessa-freepik-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje JSW taniały podczas wczorajszej sesji o 3,36%, osiągając poziom 24,99 zł. Towarzyszyły temu najwyższe obroty od początku listopada, co pokazuje",
+      "published": "Tue, 15 Dec 2026 07:24:44 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "Afganistan/ Władze: co najmniej trzech członków sił bezpieczeństwa zginęło w pakistańskich nalotach",
-      "link": "https://www.bankier.pl/wiadomosc/Afganistan-Wladze-co-najmniej-trzech-czlonkow-sil-bezpieczenstwa-zginelo-w-pakistanskich-nalotach-9241518.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Co najmniej trzech członków afgańskich sił bezpieczeństwa zginęło, a czterech zostało rannych w atakach sił powietrznych Pakistanu na prowincję Nimroz w południowo-zachodniej części Afganistanu - poinformowały we wtorek regionalne władze, cytowane przez agencję Reutera. </p>",
-      "published": "Tue, 8 Dec 2026 09:05:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Jak Polacy budują majątek? Oto Portret Finansowy Polaków 2026",
+      "link": "https://businessinsider.com.pl/poradnik-finansowy/portret-finansowy-polakow-od-tej-kwoty-zaczyna-sie-bogactwo/vw4jhe3",
+      "summary": "Czy majątek to mieszkanie, oszczędności czy może wiedza? Dlaczego część Polaków inwestuje, a część nigdy nie zrobiła pierwszego kroku? Co powstrzymuje nas przed pomnażaniem kapitału? Na te pytania odpowiada druga edycja raportu pt. Portret Finansowy Polaków. Business Insider Polska przygotował go wspólnie z największym polskim bankiem PKO BP.",
+      "published": "Tue, 15 Dec 2026 07:19:05 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Bogactwo zaczyna się od 2 mln zł. Tak uważa większość Polaków",
+      "link": "https://businessinsider.com.pl/poradnik-finansowy/polacy-zmieniaja-definicje-bogactwa-dwa-miliony-zlotych-to-za-malo/6m7z1sf",
+      "summary": "Ile trzeba mieć na koncie i w nieruchomościach, aby móc nazwać się człowiekiem zamożnym? Według najnowszej edycji badania \"Portret Finansowy Polaków 2026\" poprzeczka wisi bardzo wysoko. Blisko 80 proc. badanych uważa, że \"naprawdę bogaty\" jest ten, kto ma co najmniej 2 mln zł. Niemal nikt z ankietowanych nie uważa za bogatego.",
+      "published": "Tue, 15 Dec 2026 07:12:29 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Akcje Orlenu próbują odrabiać straty, ale ceny ropy ciągną kurs w dół. Czy odbicie okaże się trwałe? – analiza",
+      "link": "https://comparic.pl/akcje-orlenu-probuja-odrabiac-straty-ale-ceny-ropy-ciagna-kurs-w-dol-czy-odbicie-okaze-sie-trwale-analiza/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/Orlen-cc-2-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Orlenu rosły podczas wczorajszej sesji o 3,1%, osiągając poziom 116,30 zł. Było to odreagowanie po wcześniejszych spadkach, które na razie nie zmienia szerszego, negatywn",
+      "published": "Tue, 15 Dec 2026 07:11:38 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "Spis tematów Serwisu Infograficznego PAP 8.12.2026 r.",
-      "link": "https://www.bankier.pl/wiadomosc/Spis-tematow-Serwisu-Infograficznego-PAP-8-12-2026-r-9241511.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>GUS-WSKAŹNIKI</p>",
-      "published": "Tue, 8 Dec 2026 09:00:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Koniec zakładu w Bydgoszczy. Przegrali z Chinami. Ruszają zwolnienia",
+      "link": "https://www.money.pl/gospodarka/zlikwiduja-zaklad-branza-przegrywa-z-chinami-7361794610342368a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/b466611d-f31a-4635-9f29-28b4a7925f43\" width=\"308\" /> Shapers' Polska kończy działalność produkcyjną w Bydgoszczy. Zakład wytwarzający wielkogabarytowe formy wtryskowe dla branży motoryzacyjnej przechodzi likwidację, a do Powiatowego Urzędu Pracy zgłoszono zwolnienia grupowe obejmujące ponad 40 pracowników – informuje \"Gazet",
+      "published": "Tue, 15 Dec 2026 07:09:23 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "Kolędnicy misyjni w tym roku pomogą dzieciom w Ziemi Świętej",
-      "link": "https://www.bankier.pl/wiadomosc/Kolednicy-misyjni-w-tym-roku-pomoga-dzieciom-w-Ziemi-Swietej-9241506.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Pieniądze z tegorocznej zbiórki prowadzonej przez kolędników misyjnych zostaną przeznaczone na pomoc dzieciom w Ziemi Świętej – poinformowały PAP Papieskie Działa Misyjne w Polsce. W 2025 r. dzieci z Papieskiego Dzieła Misyjnego Dzieci w Polsce zebrały blisko 1,5 mln zł.</p>",
-      "published": "Tue, 8 Dec 2026 08:45:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 15.12.2026",
+      "link": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-15-12-2026-7361800721373216a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/b1c04e3f-7bce-4c35-b03c-7a8d7b0adc65\" width=\"308\" /> Kurs franka szwajcarskiego - 15.12.2026. We wtorek za jednego franka (CHF) trzeba zapłacić 4.7861 zł.",
+      "published": "Tue, 15 Dec 2026 07:03:52 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "Reuters: samolot rządowy USA wylądował w Moskwie po raz drugi w ciągu kilku dni",
-      "link": "https://www.bankier.pl/wiadomosc/Reuters-samolot-rzadowy-USA-wyladowal-w-Moskwie-po-raz-drugi-w-ciagu-kilku-dni-9241497.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Samolot wykorzystywany przez ministerstwo sprawiedliwości USA wylądował we wtorek na lotnisku Wnukowo w Moskwie - podała agencja Reutera, powołując się na dane dotyczące ruchu lotniczego. Trzy dni wcześniej, w niedzielę, ta sama maszyna przybyła na to lotnisko, po czym po godzinie odleciała na Łotwę. </p>",
-      "published": "Tue, 8 Dec 2026 08:20:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 15.12.2026",
+      "link": "https://www.money.pl/pieniadze/ile-kosztuje-dolar-kurs-dolara-do-zlotego-pln-usd-15-12-2026-7361800707258848a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e0ba71a8-9c02-482d-85dd-ebac5362ee3b\" width=\"308\" /> Kurs dolara - 15.12.2026. We wtorek za jednego dolara (USD) trzeba zapłacić 4.1538 zł.",
+      "published": "Tue, 15 Dec 2026 07:03:48 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "MIRACULUM S.A.: Informacja o transakcjach na akcjach Spółki.",
-      "link": "https://www.bankier.pl/wiadomosc/MIRACULUM-S-A-Informacja-o-transakcjach-na-akcjach-Spolki-9241498.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘSpis załączników:Powiadomienie o transakcjach na akcjach M. Kamola.pdf td.td-text,...</p>",
-      "published": "Tue, 8 Dec 2026 08:17:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Akcje tej spółki wzrosły o 32 proc. Analitycy nadal widzą potencjał",
+      "link": "https://comparic.pl/akcje-tej-spolki-wzrosly-o-32-proc-analitycy-nadal-widza-potencjal/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/01/freepik-hossa-bull-byk-wzrost-6-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Eli Lilly umacnia swoją pozycję na rynku leków przeciw otyłości, a najnowsze wyniki badań retatrutide, nowy program skupu akcji własnych za 30 mld dolarów i",
+      "published": "Tue, 15 Dec 2026 07:03:28 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
-      "title": "DRAGO ENTERTAINMENT S.A.: Ustalenie daty premiery bezpłatnego dodatku do gry Gas Station Simulator – Bikers DLC",
-      "link": "https://www.bankier.pl/wiadomosc/DRAGO-ENTERTAINMENT-S-A-Ustalenie-daty-premiery-bezplatnego-dodatku-do-gry-Gas-Station-Simulator-Bikers-DLC-9241494.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing:...</p>",
-      "published": "Tue, 8 Dec 2026 08:13:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Ile kosztuje funt? Kurs funta do złotego PLN/GBP 15.12.2026",
+      "link": "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-15-12-2026-7361800600832032a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/c374eefc-9e8b-424a-aaa7-91759b47d116\" width=\"308\" /> Kurs funta szterlinga - 15.12.2026. We wtorek za jednego funta brytyjskiego (GBP) trzeba zapłacić 5.337 zł.",
+      "published": "Tue, 15 Dec 2026 07:03:22 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "Najważniejsze indeksy giełdowe w Azji",
-      "link": "https://www.bankier.pl/wiadomosc/Najwazniejsze-indeksy-gieldowe-w-Azji-9241481.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Poniżej aktualne indeksy wybranych giełd w Azji:</p>",
-      "published": "Tue, 8 Dec 2026 07:55:00 +0100",
-      "source": "Bankier.pl",
+      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 15.12.2026",
+      "link": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-15-12-2026-7361800592972256a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/cf3a8300-d9c9-461f-9fbc-2f314332a28c\" width=\"308\" /> Kurs euro - 15.12.2026. We wtorek za jedno euro (EUR) trzeba zapłacić 4.4605 zł.",
+      "published": "Tue, 15 Dec 2026 07:03:20 +0100",
+      "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-      "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-      "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-      "published": "Tue, 08 Dec 2026 23:58:53 GMT",
-      "source": "CNBC",
+      "title": "Jak sprawdzić, czy telefon firmowy jest na podsłuchu?",
+      "link": "https://comparic.pl/jak-sprawdzic-czy-telefon-firmowy-jest-na-podsluchu/",
+      "summary": "<p><img alt=\"Jak sprawdzić, czy telefon firmowy jest na podsłuchu\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/Jak-sprawdzic-czy-telefon-firmowy-jest-na-podsluchu-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Chociaż przepisy prawa dopuszczają monitorowanie sprzętu używanego przez pracownikó",
+      "published": "Tue, 15 Dec 2026 07:03:10 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Dolar zyskuje, euro traci. EUR/USD spada do 1,0737",
+      "link": "https://comparic.pl/dolar-zyskuje-euro-traci-eur-usd-spada-do-10737/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/04/freepik-USD-dolar-dollar-USA-4-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Euro traci na wartości, a kurs EUR/USD spada do najniższego poziomu od marca 2025 r. Inwestorzy koncentrują uwagę na czwartkowych decyzjach EBC i Banku Angli",
+      "published": "Tue, 15 Dec 2026 06:27:53 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Kolejny wyciek danych klientów Trezora. Ponad 114 tys. użytkowników zagrożonych",
+      "link": "https://comparic.pl/kolejny-wyciek-danych-klientow-trezora-ponad-114-tys-uzytkownikow-zagrozonych/",
+      "summary": "<p><img alt=\"Trezor\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/10/AI-trezor-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Trezor, jeden z najbardziej rozpoznawalnych producentów sprzętowych portfeli kryptowalutowych, poinformował o rozszerzeniu skali wycieku danych swoich klientów. Incydent u",
+      "published": "Tue, 15 Dec 2026 06:11:42 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Strategia PSV: Nasdaq 100 spada, inwestorzy czekali na wyniki Micron i Oracle",
+      "link": "https://comparic.pl/strategia-psv-nasdaq-100-spada-inwestorzy-czekali-na-wyniki-micron-i-oracle/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/cc-psv-AI-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Wall Street traci impet, Nasdaq ponownie znalazł się pod presją, a obawy o rentowność ogromnych inwestycji w sztuczną inteligencję coraz mocniej ciążą sektorowi technologiczne",
+      "published": "Tue, 15 Dec 2026 05:59:58 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Wygrała z bankiem. Teraz może stracić mieszkanie",
+      "link": "https://www.money.pl/finanse/wygrala-z-bankiem-teraz-moze-stracic-mieszkanie-7361550978795552a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/1b77b039-1c89-40a0-a212-59186f0e3afb\" width=\"308\" /> W sporach frankowych pojawiła się pokusa, by nie oddawać bankom nawet pożyczonych pieniędzy. Aneta wygrała z bankiem i uwierzyła w mieszkanie za darmo. Teraz bank żąda zwrotu kapitału, a odsetki rosną o ok. 2,7 tys. zł miesięcznie. Kancelaria wypowiedziała jej umowę. Powó",
+      "published": "Tue, 15 Dec 2026 05:43:08 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "published": "Tue, 15 Dec 2026 02:15:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "published": "Tue, 15 Dec 2026 01:15:00 GMT",
+      "source": "MarketWatch",
       "category": "us"
     },
     {
@@ -250,52 +706,12 @@
       "category": "us"
     },
     {
-      "title": "Why Gen Z is choosing screen-free gifts this holiday season",
-      "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-      "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
-      "published": "Thu, 10 Dec 2026 18:05:25 GMT",
-      "source": "CNBC",
-      "category": "us"
-    },
-    {
-      "title": "Stawka CIT wzrośnie w przyszłym roku aż do 30 proc. I nie chodzi tu o banki",
-      "link": "https://www.money.pl/podatki/malgorzata-samborska/stawka-cit-wzrosnie-w-przyszlym-roku-az-do-30-proc-i-nie-chodzi-tu-o-banki-7360649732741600a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/f352a948-647f-4a89-b68b-9832e6f6cb7c\" width=\"308\" /> Dyskusja o zmianach w CIT koncentrowała się przede wszystkim na zawetowanym ostatecznie podwyższeniu stawki do 22 proc. dla największych podatników. Znacznie mniej mówiło się o regulacji, która dla wybranych przedsiębiorstw z sektora energetycznego i paliwowego przewiduje",
-      "published": "Sun, 13 Dec 2026 15:00:57 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Jaki wpływ ma G20? Skupia większość potencjału gospodarczego świata",
-      "link": "https://www.money.pl/gospodarka/jaki-wplyw-ma-g20-skupia-wiekszosc-potencjalu-gospodarczego-swiata-7361184857704480a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/85f7652d-5fd1-42dc-8b19-c54fb6e04167\" width=\"308\" /> Do G20 należy 19 państw oraz Unia Europejska i Unia Afrykańska. Choć grupa nie obejmuje wszystkich największych gospodarek świata, jej członkowie odpowiadają za 78,8 proc. globalnego produktu brutto. W Miami na Florydzie odbędzie się tegoroczny szczyt G20, na który zapros",
-      "published": "Sun, 13 Dec 2026 13:27:19 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
       "title": "AI is changing how shoppers find gifts this holiday season",
       "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
       "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
       "published": "Sun, 13 Dec 2026 13:00:01 GMT",
       "source": "CNBC",
       "category": "us"
-    },
-    {
-      "title": "O tej branży w Polsce mało się mówi. Jest na krawędzi. Powód to Chiny",
-      "link": "https://www.money.pl/gospodarka/branza-ktorej-sie-nie-widzi-boja-sie-chin-bez-naszych-produktow-nie-bedzie-przemyslu-7359117013502336a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/8aec31ad-968b-4a8f-9b42-78dda5ae3cb7\" width=\"308\" /> - Niewiele się o nas mówi, ale bez naszych produktów nie będzie przemysłu. Jeśli nic się nie zmieni, to za kilka lat zaczną się masowe zwolnienia i zamykanie firm – mówi o przyszłości branży formierskiej w Polsce Piotr Wojciechowski. Dyrektor Bydgoskiego Klastra Przemysło",
-      "published": "Sun, 13 Dec 2026 05:37:04 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Koniec giełdowej hossy może zaboleć. Ekspert wskazuje zagrożenie",
-      "link": "https://www.money.pl/gielda/koniec-gieldowej-hossy-moze-zabolec-ekspert-wskazuje-zagrozenie-7359178753194432v.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/wptv.wphcdn.cloud/3113180-01prevb.jpg\" width=\"308\" /> Inwestowanie na giełdzie przez lata przynosiło wielu osobom zyski, ale eksperci przypominają, że dobra passa nie trwa wiecznie. Grzegorz Zalewski ostrzega, że portfel akcji nie zastąpi finansowej poduszki bezpieczeństwa. W czasie recesji może stracić na wartości właśnie wtedy, gdy najbardziej potrzebujemy pieni",
-      "published": "Sat, 12 Dec 2026 17:13:21 +0100",
-      "source": "Money.pl",
-      "category": "pl"
     },
     {
       "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
@@ -314,36 +730,52 @@
       "category": "us"
     },
     {
-      "title": "Lekarstwo gorsze od choroby. Wcześniejsza emerytura nie pomoże spracowanym [OPINIA]",
-      "link": "https://www.money.pl/finanse/lekarstwo-gorsze-od-choroby-wczesniejsza-emerytura-nie-pomoze-spracowanym-opinia-7360498917612000a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/405fc2a6-6989-4bda-b81d-5cfba5e02325\" width=\"308\" /> Polski rynek pracy nie jest zbyt przyjazny dla osób po 50. roku życia, szczególnie schorowanych i bez odpowiednich kwalifikacji. Ten fakt sprawia, że propozycja wprowadzenia emerytur stażowych może wydawać się atrakcyjna. W rzeczywistości skutki tego pomysłu byłyby gorsze",
-      "published": "Sat, 12 Dec 2026 08:26:37 +0100",
+      "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+      "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+      "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
+      "published": "Mon, 14 Dec 2026 22:12:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+      "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+      "published": "Mon, 14 Dec 2026 21:18:33 GMT",
+      "source": "CNBC",
+      "category": "us"
+    },
+    {
+      "title": "Donald Trump chce wysyłać amerykańską ropę do chińskich rafinerii",
+      "link": "https://www.money.pl/gospodarka/donald-trump-chce-wysylac-amerykanska-rope-do-chinskich-rafinerii-7361652393592864a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/2ad1224f-1a3e-44be-887a-f5873bf2b9cf\" width=\"308\" /> Prezydent USA Donald Trump zapowiedział na szczycie G20 w Miami współpracę z Chinami przy rafinacji ropy naftowej. Amerykański przywódca liczy na porozumienie z Xi Jinpingiem, które pozwoliłoby kierować surowiec ze Stanów Zjednoczonych do chińskich rafinerii.",
+      "published": "Mon, 14 Dec 2026 21:17:47 +0100",
       "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "Wyjątki i przywileje emerytalne trzeba usuwać, a nie tworzyć nowe [OPINIA]",
-      "link": "https://www.money.pl/emerytury/wyjatki-i-przywileje-emerytalne-trzeba-usuwac-a-nie-tworzyc-nowe-opinia-7360516880013344a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/58e0a821-621a-4eb8-b2ff-9cc4f45fb419\" width=\"308\" /> Polski system emerytalny jest pełen wyjątków i przywilejów. Tzw. emerytury stażowe byłyby kolejnym. Ich konsekwencją byłoby dalsze zniechęcanie ludzi do wydłużania okresu aktywności zawodowej i systematycznego odkładania na emeryturę — przekonuje dr Radosław Piwowarski, e",
-      "published": "Sat, 12 Dec 2026 08:08:27 +0100",
+      "title": "Boeing to cut more than 800 workers in Washington state",
+      "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+      "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+      "published": "Mon, 14 Dec 2026 19:25:52 GMT",
+      "source": "CNBC",
+      "category": "us"
+    },
+    {
+      "title": "Maria Skłodowska-Curie nie trafi na banknot 20 euro. EBC wybrał żołny",
+      "link": "https://www.money.pl/waluty/maria-sklodowska-curie-nie-trafi-na-banknot-20-euro-ebc-wybral-zolny-7361617406298592a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/976055a1-f871-43a0-92fc-f1e44435a1be\" width=\"308\" /> Maria Skłodowska-Curie nie znajdzie się na nowych banknotach euro. Europejski Bank Centralny zdecydował, że zwyciężyły motywy przyrodnicze. Na banknocie o nominale 20 euro pojawią się ptaki żołny, a nowa seria ma trafić do obiegu w 2030 r.",
+      "published": "Mon, 14 Dec 2026 18:48:04 +0100",
       "source": "Money.pl",
       "category": "pl"
     },
     {
-      "title": "\"Kusząca pułapka\". Emerytury stażowe to przepis na emerytalną biedę [ANALIZA]",
-      "link": "https://www.money.pl/finanse/kuszaca-pulapka-emerytury-stazowe-to-przepis-na-emerytalna-biede-analiza-7360581679716832a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/ce1fc7ba-c2d8-429c-9663-649fb639cde6\" width=\"308\" /> Zakończenie aktywności zawodowej sporo przed 60. rokiem życia — tak w praktyce mogłyby działać emerytury stażowe, do których wprowadzenia w Polsce przychylnie odnosi się resort pracy. Ekonomiści ostrzegają jednak, że to rozwiązanie byłoby kuszącą pułapką dla wielu pracown",
-      "published": "Sat, 12 Dec 2026 07:52:44 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Morgan Stanley i JPMorgan wskazują faworytów na 2027 rok. Trzy spółki dominują",
-      "link": "https://comparic.pl/morgan-stanley-i-jpmorgan-wskazuja-faworytow-na-2027-rok-trzy-spolki-dominuja/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/03/freepik-wzrost-chart-wykres-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Największe banki inwestycyjne, domy maklerskie i firmy zarządzające aktywami wskazują spółki, które ich zdaniem mogą wyróżniać się na Wall Street w 2027 roku. P",
-      "published": "Mon, 14 Dec 2026 14:40:42 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
+      "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+      "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+      "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
+      "published": "Mon, 14 Dec 2026 17:20:01 GMT",
+      "source": "CNBC",
+      "category": "us"
     },
     {
       "title": "Było weto, odchodzi. Szef NCK rezygnuje z prezydenckiej rady",
@@ -354,108 +786,12 @@
       "category": "pl"
     },
     {
-      "title": "EBC i Bank Anglii podnoszą stopy. Co to oznacza dla euro i funta w 2027 r.",
-      "link": "https://comparic.pl/ebc-i-bank-anglii-podnosza-stopy-co-to-oznacza-dla-euro-i-funta-w-2027-r/",
-      "summary": "<p><img alt=\"Łukasz Zembik\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2021/01/DSC_0255-Edit_bez_odbic-scaled-e1610720695644-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W ostatnim pełnym tygodniu handlu w tym roku uwaga inwestorów skupia się na spotkaniach przywódców i decyzjach banków centralnych",
-      "published": "Mon, 14 Dec 2026 14:25:51 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Akcje Helio +25% na wysokich obrotach po ponad 40% korekcie. Sezon na bakalie zazwyczaj wspierał kurs",
-      "link": "https://comparic.pl/akcje-helio-25-na-wysokich-obrotach-po-ponad-40-korekcie-sezon-na-bakalie-zazwyczaj-wspieral-kurs/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/08/hossa-wyniki-AI-23423523235-freepik-cc-345325235-13-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Helio przeznaczy 11,2 mln zł na dywidendę, co oznacza wypłatę 2,50 zł na każdą akcję. Dzień dywidendy wyznaczono na 16 grudnia 2026 rok",
-      "published": "Mon, 14 Dec 2026 13:43:52 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Kurs EUR/USD znów celuje w parytet. FED silniejszy niż EBC?",
-      "link": "https://comparic.pl/kurs-eur-usd-znow-celuje-w-parytet-fed-silniejszy-niz-ebc/",
-      "summary": "<p><img alt=\"Maciej Przygorzewski InternetowyKantor.pl\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/Maciej_Przygorzewski_InternetowyKantor-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Patrząc na zachowanie rynków walutowych, powoli znów wraca temat parytetu euro do dolara. Powodem jest rozb",
-      "published": "Mon, 14 Dec 2026 13:40:26 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Nowe AI na WhatsAppie. Potrafi robić zakupy i rezerwować usługi",
-      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/nowe-ai-na-whatsappie-czy-trzeba-wylaczyc-muse/tcymgy8",
-      "summary": "Użytkownicy WhatsAppa zaczęli zauważać w aplikacji nową ikonę przypominającą puszystego stworka z guzikowymi oczami. Nie jest to kolejna ozdoba komunikatora, lecz dostęp do Muse — nowego agenta sztucznej inteligencji od Meta. W przeciwieństwie do tradycyjnego chatbota nie ogranicza się on do odpowiadania na pytania. Może samodzielnie wyszukiwać produkty, porównywać ceny, organizować podróże, a naw",
-      "published": "Mon, 14 Dec 2026 13:35:23 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Fabrity odbije po 43% przecenie? Nowa rekomendacja i konkretne prognozy na 2027 rok",
-      "link": "https://comparic.pl/fabrity-odbije-po-43-przecenie-nowa-rekomendacja-i-konkretne-prognozy-na-2027-rok/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/hossa-przeglad-AI-gpw-wzrosty-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Fabrity otrzymało nową wycenę od analityków Trigon DM. W raporcie z 14 grudnia podtrzymano rekomendację „trzymaj”, ale cenę docelową podniesiono z 30 do 32 z",
-      "published": "Mon, 14 Dec 2026 13:29:02 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Eksmisja zimą ma być niemożliwa! Rząd chce chronić lokatorów. Zmiany obejmą też kobiety w ciąży i dzieci",
-      "link": "https://comparic.pl/eksmisja-zima-ma-byc-niemozliwa-rzad-chce-chronic-lokatorow-zmiany-obejma-tez-kobiety-w-ciazy-i-dzieci/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/05/freepik-rynek-nieruchomosci-sprzedaz-domow-dom-house-home-budownictwo-budowlanka-klucze-mieszkanie-1-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Dotychczasowe przepisy nie zapewniały wszystkim osobom eksmitowanym takiej samej ochron",
-      "published": "Mon, 14 Dec 2026 13:23:57 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Nowa wycena Atende zaskakuje! Phoenix Systems zmienia podejście analityków",
-      "link": "https://comparic.pl/nowa-wycena-atende-zaskakuje-phoenix-systems-zmienia-podejscie-analitykow/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/03/atende-graf-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Analitycy BM Pekao podwyższyli rekomendację dla Atende z „trzymaj” do „kupuj”, a cenę docelową akcji zwiększyli z 3,76 zł do 5,11 zł. Nowa wycena oznacza około 17% potencjału ",
-      "published": "Mon, 14 Dec 2026 13:21:49 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Chiny kupują złoto już 25. miesiąc z rzędu. Wyprzedziły Francję i Włochy",
-      "link": "https://businessinsider.com.pl/gielda/surowce/zlota-twierdza-pekinu-to-dlatego-chiny-kupuja-zloto-25-miesiac-z-rzedu/nccft3t",
-      "summary": "Pekin konsekwentnie zwiększa swoje zasoby złota, a ostatnie zakupy przyniosły istotną zmianę w światowym zestawieniu największych posiadaczy tego kruszcu. Chiński bank centralny dokupił w listopadzie niemal 20 ton, dzięki czemu oficjalne rezerwy kraju wzrosły do ponad 2455 ton. To prawdopodobnie wystarczyło, by Chiny wyprzedziły Francję i Włochy. Za strategią stoją m.in. chęć uniezależnienia się o",
-      "published": "Mon, 14 Dec 2026 13:13:43 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Dolar wznawia wzrosty, euro atakuje 4,46 zł. Co dzieje się z kursem złotego 14.12.2026 r.?",
-      "link": "https://comparic.pl/dolar-wznawia-wzrosty-euro-atakuje-446-zl-co-dzieje-sie-z-kursem-zlotego-14-12-2026-r/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/05/ChatGPT-Image-25-maj-2026-13_31_01-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W poniedziałek, 14 grudnia 2026 r. kurs złotego traci, a średnie kursy walut Narodowego Banku Polskiego (NBP) kształtują się następująco: dolar ameryk",
-      "published": "Mon, 14 Dec 2026 13:11:32 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
-      "summary": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.",
-      "published": "Mon, 14 Dec 2026 13:11:00 GMT",
-      "source": "MarketWatch",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "summary": "JPMorgan global M&amp;A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+      "published": "Mon, 14 Dec 2026 14:35:08 GMT",
+      "source": "CNBC",
       "category": "us"
-    },
-    {
-      "title": "Czyści bez użycia detergentów, a kosztuje niewiele. Świetny pomocnik przed świętami",
-      "link": "https://businessinsider.com.pl/czysci-bez-uzycia-detergentow-a-kosztuje-niewiele-idealny-przed-swietami/lyjj67x",
-      "summary": "Czyszczenie fug, kabiny prysznicowej czy usuwanie tłustych osadów w kuchni to jedne z bardziej czasochłonnych czynności podczas przedświątecznych porządków. Istnieje jednak sprzęt, który może znacznie ułatwić to zadanie. Czyścik parowy Sencor SSC 3510WH AQUINO wykorzystuje gorącą parę, która pomaga rozpuszczać tłuszcz i usuwać zaschnięte zabrudzenia bez konieczności stosowania detergentów. Urządze",
-      "published": "Mon, 14 Dec 2026 12:47:51 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Miliony miejsc pracy znikną przez AI. Te zawody są najbardziej zagrożone",
-      "link": "https://businessinsider.com.pl/praca/ai-zlikwiduje-128-mln-miejsc-pracy-te-zawody-znikna-w-pierwszej-kolejnosci/zbes1jw",
-      "summary": "Rozwój sztucznej inteligencji nie pozostaje bez wpływu na rynek pracy na całym świecie. Są zawody, które AI będzie mogła zastąpić w znacznym stopniu. Jednocześnie wzrośnie popyt na inne. Do tej pierwszej grupy należą m.in. kasjerzy — pisze portal ukraińskiej telewizji 24tv.ua.",
-      "published": "Mon, 14 Dec 2026 12:42:38 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Dolar umacnia się po słowach Wallera. Nowe prognozy Fed na 2027 rok",
-      "link": "https://comparic.pl/dolar-umacnia-sie-po-slowach-wallera-nowe-prognozy-fed-na-2027-rok/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/1nxvzzn8awu-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Decydenci w FED upierają się przy swoim, a Christopher Waller stwierdził wręcz wprost &#8211; dwie podwyżki po 25 punktów pod rząd, to jak jedna o 50 punktów w grudniu, którą b",
-      "published": "Mon, 14 Dec 2026 12:35:01 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
     },
     {
       "title": "Miliard złotych za miesiąc osłon. Analityk ostrzega rząd",
@@ -463,334 +799,6 @@
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/2b5960ee-9935-472c-b0c5-3de5f9c7404a\" width=\"308\" /> Przedłużenie pakietu osłonowego dotyczącego cen energii o kolejny miesiąc może kosztować budżet państwa miliard złotych – ocenia Piotr Kuczyński, główny analityk Xelion. W programie \"Newsroom\" WP ekspert przekonywał, że rząd powinien poczekać na rozwój sytuacji na Bliskim",
       "published": "Mon, 14 Dec 2026 12:34:29 +0100",
       "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Maksymalne ceny paliw we wtorek 15 grudnia. Tyle będą kosztować benzyna i diesel",
-      "link": "https://businessinsider.com.pl/gospodarka/ceny-paliw-we-wtorek-15-grudnia-2026-r-nie-moze-byc-drozej/gtfzbwb",
-      "summary": "Decyzją ministra energii benzyna Pb 98 we wtorek nie może kosztować więcej niż 6 zł 49 gr za litr. Benzyna i diesel będą kosztowały mniej niż w poniedziałek.",
-      "published": "Mon, 14 Dec 2026 12:32:27 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Ten smartwatch oferuje 150 trybów treningowych i 24 dni bez ładowania. Hit sportowców!",
-      "link": "https://businessinsider.com.pl/technologie/ten-smartwatch-oferuje-150-trybow-treningowych-i-24-dni-bez-ladowania-hit-sportowcow/7er8jbt",
-      "summary": "To jeden z najlepszych zegarków elektronicznych w swojej kategorii cenowej. Ma mnóstwo funkcji sportowych i mocarną baterię, która na jednym ładowaniu wytrzyma nawet 24 dni. Wybrany przez nas smartwatch sprawdzi się też do monitorowania niektórych parametrów zdrowotnych.",
-      "published": "Mon, 14 Dec 2026 12:30:23 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
-      "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
-      "summary": "Plus, Micron could take Nvidia’s profit-growth crown, and Wall Street wonders whether Netflix’s World Cup bet will pay off.",
-      "published": "Mon, 14 Dec 2026 12:15:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Kapitał wraca do ETF-ów na Bitcoina. Altcoiny pozostają w tyle",
-      "link": "https://comparic.pl/kapital-wraca-do-etf-ow-na-bitcoina-altcoiny-pozostaja-w-tyle/",
-      "summary": "<p><img alt=\"BTC, ETH\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/03/AI-Bitcoin-BTC-Ethereum-ETH-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Amerykańskie fundusze ETF spot na Bitcoina przyciągnęły blisko 571 mln USD w ubiegłym tygodniu, kończąc sześciotygodniową serię odpływów kapitału. Popr",
-      "published": "Mon, 14 Dec 2026 12:13:46 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Działki budowlane coraz droższe. Ceny coraz częściej przekraczają magiczną granicę",
-      "link": "https://businessinsider.com.pl/nieruchomosci/ceny-dzialek-rosna-w-najwiekszych-miastach-eksperci-przewiduja-dalsze-wzrosty/dvzp04f",
-      "summary": "Zakup działki pod budowę domu staje się coraz większym wydatkiem. W największych miastach ceny atrakcyjnych gruntów osiągają poziomy, które jeszcze niedawno mogły zaskakiwać, a za dobrze położoną parcelę trzeba niekiedy zapłacić ponad milion złotych. Eksperci przewidują, że w 2027 r. ceny mogą nadal rosnąć, w niektórych lokalizacjach nawet o 10 proc.",
-      "published": "Mon, 14 Dec 2026 12:09:10 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "UOKiK zlecił kontrolę w dwóch sieciach sklepów. Liczne skargi od klientów",
-      "link": "https://businessinsider.com.pl/finanse/handel/zarzuty-od-uokik-dla-zabki-i-dino-zlecono-kontrole-po-skargach-klientow/wkx87vw",
-      "summary": "Dwie sieci sklepów działające w Polsce — Żabka i Dino — usłyszały zarzuty od Urzędu Ochrony Konkurencji i Konsumentów (UOKiK). Kontrole Inspekcji Handlowej potwierdziły to, co klienci pisali w swoich skargach — brakuje jasnych informacji o cenach i promocjach, co jest mylące dla konsumentów.",
-      "published": "Mon, 14 Dec 2026 12:08:38 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
-      "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
-      "summary": "The Wall Street banks that underwrote Anthropic’s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.",
-      "published": "Mon, 14 Dec 2026 12:07:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Polska ma trzech poważnych rywali w regionie. Oto ich gospodarcze perspektywy",
-      "link": "https://businessinsider.com.pl/gospodarka/czechy-wegry-i-rumunia-na-drodze-do-poprawy-ekonomisci-przewiduja-odbicie/zspmxql",
-      "summary": "Czechy, Węgry i Rumunia, a więc kraje, z którymi Polska rywalizuje o względy firm i inwestorów, mają za sobą trudny okres, ale najbliższe dwa lata powinny przynieść im poprawę sytuacji gospodarczej. Najszybciej ma rozwijać się gospodarka węgierska, Czechy mogą liczyć na stabilny wzrost, a Rumunia będzie stopniowo wychodzić z kryzysu.",
-      "published": "Mon, 14 Dec 2026 12:02:31 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-      "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
-      "summary": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
-      "published": "Mon, 14 Dec 2026 11:57:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Brytyjski wywiad ostrzega przed Rosją. Putin może nasilić ataki na Ukrainę i państwa NATO",
-      "link": "https://businessinsider.com.pl/wiadomosci/rosja-zwiekszy-ataki-na-ukraine-w-2027-r-brytyjski-wywiad-ostrzega-nato/37t4w70",
-      "summary": "Rosja prawdopodobnie zintensyfikuje ataki na Ukrainę w 2027 r. i nasili działania hybrydowe wymierzone w państwa NATO. Tak wynika z najnowszej, odtajnionej oceny brytyjskich służb wywiadowczych. Jednocześnie Londyn uważa, że Kreml nie dąży obecnie do otwartej wojny z Sojuszem Północnoatlantyckim.",
-      "published": "Mon, 14 Dec 2026 11:52:25 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Tania Roomba do mieszkania w bloku. Polacy długo czekali na taki model",
-      "link": "https://businessinsider.com.pl/technologie/tania-roomba-do-mieszkania-w-bloku-polacy-dlugo-czekali-na-taki-model/j6e6l9t",
-      "summary": "Okruchy w kuchni, kurz, sierść i ślady butów potrafią zepsuć odpoczynek w domu. Zamiast sprzątać odkurzaczem i mopem, przekaż ten obowiązek sprytnemu pomocnikowi. Nowoczesne roboty sprzątające są dziś wyjątkowo skuteczne i już nie takie drogie.",
-      "published": "Mon, 14 Dec 2026 11:37:06 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-      "link": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
-      "summary": "Citadel Securities is watching out for a major options event as strategist Scott Redler points to weakening market internals and one group of buyers that is stalling out.",
-      "published": "Mon, 14 Dec 2026 11:22:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Egzotyczne wakacje w najlepszym wydaniu. Atrakcyjne pakiety all inclusive — wszystko w cenie",
-      "link": "https://businessinsider.com.pl/lifestyle/podroze/egzotyczne-wakacje-w-najlepszym-wydaniu-atrakcyjne-pakiety-all-inclusive-wszystko-w/0lv4ztg",
-      "summary": "Lazurowe wody Pacyfiku, złote plaże otoczone zielonymi wzgórzami i komfort, który pozwala zapomnieć o codziennych obowiązkach. Puerto Vallarta, jeden z najbardziej malowniczych kurortów Meksyku, przyciąga nie tylko egzotycznym klimatem, ale także bogatą ofertą hoteli all inclusive, w których niemal wszystko jest wliczone w cenę pobytu. Sprawdzamy miejsca, które łączą wysoki standard, świetną lokal",
-      "published": "Mon, 14 Dec 2026 11:20:00 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
-      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-      "published": "Mon, 14 Dec 2026 11:15:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are easier to bet on",
-      "link": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
-      "summary": "The billionaire hedge-fund manager said predicting Nvidia’s gross margin over the next five years is likely to become challenging.",
-      "published": "Mon, 14 Dec 2026 11:15:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Wiemy, ile jest \"śmieciówek\" w Polsce. Przybyło tego typu umów",
-      "link": "https://businessinsider.com.pl/praca/polacy-na-umowach-smieciowych-jak-zmienily-sie-dane-w-2026-r/5pldnhf",
-      "summary": "Ponad 1,5 mln osób w Polsce pracuje wyłącznie na podstawie umów zlecenia i podobnych kontraktów cywilnoprawnych. To o blisko 100 tys. więcej niż rok wcześniej. Do tego roku dane Głównego Urzędu Statystycznego (GUS) miały charakter eksperymentalny, a teraz już można mówić o w pełni oficjalnych statystykach. Wiadomo, w których branżach takie umowy są najbardziej rozpowszechnione.",
-      "published": "Mon, 14 Dec 2026 11:07:28 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
-      "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
-      "summary": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations.",
-      "published": "Mon, 14 Dec 2026 11:04:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Polacy zakochali się w tej pralko-suszarce. Oszczędza prąd i wodę, nie hałasuje",
-      "link": "https://businessinsider.com.pl/technologie/polacy-zakochali-sie-w-tej-pralko-suszarce-oszczedza-prad-i-wode-nie-halasuje/s27qeh8",
-      "summary": "Ta pralko-suszarka zrobiła prawdziwą furorę w tym roku. Pierze i suszy ubrania, a przy okazji oszczędza wodę i prąd. Jest też bardzo pojemna, cechuje się dużą prędkością wirowania i ma naprawdę znakomite funkcje. Hit!",
-      "published": "Mon, 14 Dec 2026 11:03:41 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Wielka Brytania oskarża Rosję o cyberatak. Zapowiada \"zdecydowaną reakcję\"",
-      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/wielka-brytania-oskarza-rosje-o-cyberatak-zapowiada-zdecydowana-reakcje/q24c5nl",
-      "summary": "Wielka Brytania oskarżyła Rosję o przeprowadzenie poważnego cyberataku na swoje systemy energetyczne. Brytyjski premier Andy Burnham ogłosił w poniedziałek, że \"niemal na pewno\" stała za tym ta sama grupa, która w grudniu 2025 r. zaatakowała Polskę.",
-      "published": "Mon, 14 Dec 2026 10:56:59 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Dolar wznawia wzrosty, euro przy 4,46 zł. Co z kursami USD, EUR, CHF i PLN?",
-      "link": "https://comparic.pl/dolar-wznawia-wzrosty-euro-przy-446-zl-co-z-kursami-usd-eur-chf-i-pln/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/04/freepik-USD-dolar-dollar-USA-4-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W poniedziałek, 14.12.2026 r. o poranku polski złoty traci względem głównych konkurentów na rynku Forex. Dzisiejsza sesja charakteryzuje się następującymi zm",
-      "published": "Mon, 14 Dec 2026 10:27:10 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Nowy właściciel TVN szuka oszczędności. Fala zwolnień w USA",
-      "link": "https://businessinsider.com.pl/biznes/nowy-wlasciciel-tvn-szuka-oszczednosci-chce-zlikwidowac-nawet-150-miejsc-pracy/2qvgrfz",
-      "summary": "Nowy właściciel m.in. polskiej telewizji TVN — koncern Skydance — kontynuuje swoją politykę oszczędnościową, planując kolejne fale redukcji etatów — informują Wirtualne Media. Nawet 150 osób ma stracić pracę w stacjach telewizyjnych, a na 2027 r. planowane są kolejne cięcia. W doniesieniach nie ma informacji na temat Polski.",
-      "published": "Mon, 14 Dec 2026 10:23:04 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "published": "Mon, 14 Dec 2026 10:15:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Lekcja z Serbii. Minister aktywów państwowych deklaruje",
-      "link": "https://businessinsider.com.pl/wiadomosci/wzmocnienie-ochrony-infrastruktury-krytycznej-w-polsce-po-wydarzeniach-w-serbii/vn66twz",
-      "summary": "Resort aktywów państwowych pracuje nad zaleceniami właścicielskimi dla Polskiej Grupy Zbrojeniowej, które mają dotyczyć wzmocnienia ochrony zakładów. Informację tę przekazał w TVP Info minister Wojciech Balczun, odnosząc się do wydarzeń w Serbii.",
-      "published": "Mon, 14 Dec 2026 10:12:59 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-      "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
-      "summary": "The Nasdaq-100 has done this before — and it meant a selloff each time.",
-      "published": "Mon, 14 Dec 2026 10:04:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Ten ETF pozwoli Ci zagrać na boomie komputerów kwantowych!",
-      "link": "https://comparic.pl/ten-etf-pozwoli-ci-zagrac-na-boomie-komputerow-kwantowych/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/12/freepik-etf-exchange-traded-fund-fundusz-fundusze-4-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Komputery kwantowe coraz częściej pojawiają się wśród technologii typowanych na kolejny wielki trend giełdowy po sztucznej inteligencji.",
-      "published": "Mon, 14 Dec 2026 10:02:01 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Państwo załatwi sprawy za Ciebie? Nowa era mObywatela",
-      "link": "https://businessinsider.com.pl/biznes/panstwo-zalatwi-sprawy-za-ciebie-nowa-era-mobywatela/m9gc4h7",
-      "summary": "Z mObywatela korzysta już 13,7 mln osób, a w ciągu 30 miesięcy aplikacja zyskała 106 nowości. Jak z cyfrowego portfela dokumentów zmienia się w urząd dostępny w telefonie? Radosław Maćkiewicz, dyrektor Centralnego Ośrodka Informatyki, opowiada o rozwoju aplikacji, wykorzystaniu sztucznej inteligencji w administracji i pomyśle na państwo, które samo podpowie obywatelowi, jakie sprawy powinien załat",
-      "published": "Mon, 14 Dec 2026 09:58:20 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Ten smartwatch ma w sam raz cenę, wygląd i funkcjonalność. Niczego więcej nie trzeba",
-      "link": "https://businessinsider.com.pl/ten-smartwatch-ma-w-sam-raz-cene-wyglad-i-funkcjonalnosc/z1ywm93",
-      "summary": "Dobry smartwatch nie musi kosztować fortuny, aby oferować funkcje przydatne zarówno podczas treningów, jak i w codziennym życiu. Świetnym przykładem jest Amazfit Active 3 Premium, który łączy elegancki wygląd z rozbudowanymi możliwościami sportowymi. Wyposażono go w jasny ekran AMOLED chroniony szkłem szafirowym, moduł GPS z mapami offline oraz funkcję płatności zbliżeniowych. Za jego pomocą można",
-      "published": "Mon, 14 Dec 2026 09:41:45 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Świetna wiadomość dla państwowego giganta. Tak reaguje giełda",
-      "link": "https://businessinsider.com.pl/gielda/orlen-dopial-swego-decyzja-w-sprawie-podatku-na-litwie-odbila-sie-na-akcjach/71zzdqb",
-      "summary": "Orlen uniknie zapłaty gigantycznego podatku na Litwie. Polski koncern porozumiał się z tamtejszym rządem, dzięki czemu może zaoszczędzić nawet 400-500 mln euro. To świetna wiadomość dla akcjonariuszy spółki, która w ostatnich dniach mocno traciła na warszawskiej giełdzie. W poniedziałek rano jej notowania wyraźnie odbiły.",
-      "published": "Mon, 14 Dec 2026 09:39:02 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Bank zwiększył udziały aż o 1233% w TXN. Deere -80%, Verizon -77%",
-      "link": "https://comparic.pl/bank-zwiekszyl-udzialy-az-o-1233-w-txn-deere-80-verizon-77/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/01/freepik-bull-byk-hossa-wzrost-growth-stock-market-chart-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Commerzbank mocno przebudował swój portfel amerykańskich akcji, stawiając przede wszystkim na gigantów technologicznych. Microsoft,",
-      "published": "Mon, 14 Dec 2026 09:13:45 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Anthropic ostrzega przed utratą kontroli nad AI. Firma wstrzymuje wdrażanie swojego najpotężniejszego modelu",
-      "link": "https://comparic.pl/anthropic-ostrzega-przed-utrata-kontroli-nad-ai-firma-wstrzymuje-wdrazanie-swojego-najpotezniejszego-modelu/",
-      "summary": "<p><img alt=\"AI, sztuczna inteligencja\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/08/AI-sztuczna-inteligencja-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Anthropic, twórca sztucznej inteligencji Claude, ostrzega, że obecne zabezpieczenia mogą okazać się niewystarczające, aby powstrzymać j",
-      "published": "Mon, 14 Dec 2026 09:11:04 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Vitalik Buterin nie sprzedaje Ethereum. Wierzy, że sieć przetrwa „apokalipsę” AI",
-      "link": "https://comparic.pl/vitalik-buterin-nie-sprzedaje-ethereum-wierzy-ze-siec-przetrwa-apokalipse-ai/",
-      "summary": "<p><img alt=\"Vitalik Buterin\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/AI-Vitalik-Buterin-Ethereum-ETH-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Vitalik Buterin ponownie zabrał głos w sprawie zagrożeń kryptograficznych wynikających z rozwoju sztucznej inteligencji (AI). Współtwórca Et",
-      "published": "Mon, 14 Dec 2026 08:11:04 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "CD Projekt, KGHM, XTB, Modivo, Polimex Mostostal i Asbis – analiza gigantów GPW? Prognozy, ryzyka i możliwe scenariusze",
-      "link": "https://comparic.pl/cd-projekt-kghm-xtb-modivo-polimex-mostostal-i-asbis-analiza-gigantow-gpw-prognozy-ryzyka-i-mozliwe-scenariusze/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/10/przeglad-gpw-przeglad-gorace-hot-stocks-AI-23423245637890-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Piątkowa sesja przyniosła kilka ważnych sygnałów na warszawskiej giełdzie. CD Projekt kontynuował marsz w kierunku tegorocznych m",
-      "published": "Mon, 14 Dec 2026 07:49:37 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "JSW akcje – czy wybuchnie kolejny short squeeze? Funduszom coraz trudniej idzie zbijanie kursu",
-      "link": "https://comparic.pl/jsw-akcje-czy-wybuchnie-kolejny-short-squeeze-funduszom-coraz-trudniej-idzie-zbijanie-kursu/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/jsw-cc-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje JSW taniały podczas piątkowej sesji o 1,22%. Jednocześnie od kilku tygodni systematycznie rośnie zaangażowanie funduszy grających na spadek notowań. Paradoksalnie, coraz więk",
-      "published": "Mon, 14 Dec 2026 07:38:11 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Domański: udało się zmiażdżyć inflację",
-      "link": "https://www.money.pl/gospodarka/domanski-udalo-sie-zmiazdzyc-inflacje-7361447927560224a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e1b4d0d6-2e88-4ed7-b554-61cc97a58048\" width=\"308\" /> Wicepremier, minister finansów Andrzej Domański, pytany o ocenę trzech lat funkcjonowania rządu, stwierdził, że w 2023 r. gospodarka była w całkowitym marazmie, a dziś Polska to najszybciej rosnąca gospodarka w UE. – Udało się zmiażdżyć inflację. Przypomnę, 11 proc. infla",
-      "published": "Mon, 14 Dec 2026 07:37:59 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Orlen najniżej od 200 dni! -11% w tydzień. Podatki, taniejąca ropa i rok wyborczy dobijają akcje – czy kupujący jeszcze wrócą?",
-      "link": "https://comparic.pl/orlen-najnizej-od-200-dni-11-w-tydzien-podatki-taniejaca-ropa-i-rok-wyborczy-dobijaja-akcje-czy-kupujacy-jeszcze-wroca/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/Orlen-24545-AI-45454cc-454545-freepik-454545-1-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Orlenu taniały podczas piątkowej sesji o 4,20%. Presja sprzedających utrzymuje się od kilku tygodni, a kurs spółki pozostaje daleko od",
-      "published": "Mon, 14 Dec 2026 07:22:22 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 14.12.2026",
-      "link": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-14-12-2026-7361446799333408a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/b1c04e3f-7bce-4c35-b03c-7a8d7b0adc65\" width=\"308\" /> Kurs franka szwajcarskiego - 14.12.2026. W poniedziałek za jednego franka (CHF) trzeba zapłacić 4.7941 zł.",
-      "published": "Mon, 14 Dec 2026 07:03:45 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 14.12.2026",
-      "link": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-14-12-2026-7361446765406688a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/cf3a8300-d9c9-461f-9fbc-2f314332a28c\" width=\"308\" /> Kurs euro - 14.12.2026. W poniedziałek za jedno euro (EUR) trzeba zapłacić 4.4629 zł.",
-      "published": "Mon, 14 Dec 2026 07:03:37 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 14.12.2026",
-      "link": "https://www.money.pl/pieniadze/ile-kosztuje-dolar-kurs-dolara-do-zlotego-pln-usd-14-12-2026-7361446672615456a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e0ba71a8-9c02-482d-85dd-ebac5362ee3b\" width=\"308\" /> Kurs dolara - 14.12.2026. W poniedziałek za jednego dolara (USD) trzeba zapłacić 4.1399 zł.",
-      "published": "Mon, 14 Dec 2026 07:03:14 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ile kosztuje funt? Kurs funta do złotego PLN/GBP 14.12.2026",
-      "link": "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-14-12-2026-7361446606694880a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/c374eefc-9e8b-424a-aaa7-91759b47d116\" width=\"308\" /> Kurs funta szterlinga - 14.12.2026. W poniedziałek za jednego funta brytyjskiego (GBP) trzeba zapłacić 5.3476 zł.",
-      "published": "Mon, 14 Dec 2026 07:02:58 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Dolar utrzymuje szczyty. Kurs euro spada do 1,0783 USD",
-      "link": "https://comparic.pl/dolar-utrzymuje-szczyty-kurs-euro-spada-do-10783-usd/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/04/freepik-USD-dolar-dollar-USA-15-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Dolar amerykański umacnia przewagę na rynku walutowym, osiągając najwyższe poziomy od 21 miesięcy, podczas gdy euro, funt i jen pozostają pod wyraźną presją",
-      "published": "Mon, 14 Dec 2026 06:49:36 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Analitycy oczekują rajd na akcjach: oto obecny typ wart 37 proc. wzrostu",
-      "link": "https://comparic.pl/analitycy-oczekuja-rajd-na-akcjach-oto-obecny-typ-wart-37-proc-wzrostu/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/10/freepik-wzrost-byk-bull-growth-hossa-4-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Anthropic wyrasta na jednego z największych beneficjentów boomu na sztuczną inteligencję, a analitycy z Wall Street widzą nawet 37 proc. potencjału w",
-      "published": "Mon, 14 Dec 2026 06:43:53 +0000",
-      "source": "Comparic.pl",
       "category": "pl"
     },
     {
@@ -816,14 +824,6 @@
       "published": "Fri, 11 Dec 2026 19:25:30 GMT",
       "source": "CNBC",
       "category": "us"
-    },
-    {
-      "title": "Znalazła 50 tys. euro pod śmietnikiem. Jest oskarżenie. Kiedy znalezione – nie kradzione?",
-      "link": "https://www.money.pl/finanse/znalazla-50-tys-euro-pod-smietnikiem-jest-oskarzenie-kiedy-znalezione-nie-kradzione-7360460437092384a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/b2fb6293-3c40-46e5-9a49-41ee5f2fa60a\" width=\"308\" /> 42-letnia mieszkanka Warzymic w Zachodniopomorskiem znalazła w komodzie pod śmietnikiem ponad 50 tys. euro i kilkanaście tys. złotych (łącznie przeszło 250 tys. zł). Prokuratura oskarża ją o przywłaszczenie pieniędzy. Gdyby Emilia J. działała zgodnie z prawem, mogłaby lic",
-      "published": "Fri, 11 Dec 2026 19:15:17 +0100",
-      "source": "Money.pl",
-      "category": "pl"
     },
     {
       "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
