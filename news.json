@@ -1,22 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:53:09.303963",
+  "generated_at": "2026-12-19T11:48:42.370236",
   "articles": [
-    {
-      "title": "DZIEŃ NA RYNKACH: Giełdy w USA w górę, ale Fed prognozuje jeszcze dwie podwyżki stóp proc.",
-      "link": "https://www.bankier.pl/wiadomosc/DZIEN-NA-RYNKACH-Gieldy-w-USA-w-gore-ale-Fed-prognozuje-jeszcze-dwie-podwyzki-stop-proc-9242657.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Środowa sesja na Wall Street zakończyła się przewagą wzrostów wśród głównych indeksów. W centrum uwagi inwestorów było posiedzenie Rezerwy Federalnej, podczas którego zapadła decyzja o podwyżce stóp proc. o 25 pb. Dodatkowo Fed prognozuje kolejne dwie podwyżki w perspektywie 2027 roku.</p>",
-      "published": "Wed, 9 Dec 2026 22:16:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "KALENDARIUM - WYKAZ WYDARZEŃ czwartek, 10 grudnia 2026",
-      "link": "https://www.bankier.pl/wiadomosc/KALENDARIUM-WYKAZ-WYDARZEN-czwartek-10-grudnia-2026-9242648.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Uwaga: nie wszystkie wymienione w kalendarium imprezy są przez PAP obsługiwane!</p>",
-      "published": "Wed, 9 Dec 2026 21:31:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
     {
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
       "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
@@ -26,28 +10,12 @@
       "category": "us"
     },
     {
-      "title": "Nie ma weta. Prezydent podpisał ustawę okołobudżetową",
-      "link": "https://www.money.pl/finanse/ustawa-okolobudzetowa-jest-podpis-prezydenta-7362330437499008a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/38afce83-6c8f-4d17-af46-6ce804cddd50\" width=\"308\" /> Prezydent Karol Nawrocki podpisał ustawę okołobudżetową na 2027 r. – poinformowała w środę Kancelaria Prezydenta RP. Ustawa przewiduje m.in. możliwość udzielenia Polskiej Agencji Żeglugi Powietrznej pożyczki do 1,5 mld zł i przeznaczenie do 3,35 mld zł z Krajowego Fundusz",
-      "published": "Wed, 16 Dec 2026 19:09:04 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
       "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
       "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
       "summary": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
       "published": "Wed, 16 Dec 2026 19:02:28 GMT",
       "source": "CNBC",
       "category": "us"
-    },
-    {
-      "title": "Zmiany w KSeF. Karol Nawrocki podpisał ustawę",
-      "link": "https://www.money.pl/podatki/zmiany-w-ksef-karol-nawrocki-podpisal-ustawe-7362325532891264a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/1099c015-a151-4c98-921d-eccdfcf671af\" width=\"308\" /> Prezydent podpisał ustawę wydłużającą do 31 grudnia 2027 r. okres odroczenia stosowania kar za błędy związane z korzystaniem z Krajowego Systemu e-Faktur (KSeF). Nowe przepisy dadzą przedsiębiorcom więcej czasu na dostosowanie się do nowych obowiązków.",
-      "published": "Wed, 16 Dec 2026 18:45:02 +0100",
-      "source": "Money.pl",
-      "category": "pl"
     },
     {
       "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
@@ -80,6 +48,14 @@
       "published": "Wed, 16 Dec 2026 13:52:39 GMT",
       "source": "CNBC",
       "category": "us"
+    },
+    {
+      "title": "Nowa nić na Jedwabnym Szlaku. LOT połączy Warszawę z Szanghajem (MediaRoom)",
+      "link": "https://www.bankier.pl/wiadomosc/Nowa-nic-na-Jedwabnym-Szlaku-LOT-polaczy-Warszawe-z-Szanghajem-MediaRoom-9241549.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>- Polskie Linie Lotnicze LOT ogłosiły uruchomienie nowego połączenia do Szanghaju.- Całoroczna trasa do jednego z najważniejszych ośrodków gospodarczych i handlowych Chin zostanie zainaugurowana 3 sierpnia 2027 i będzie realizowana...</p>",
+      "published": "Tue, 8 Dec 2026 10:16:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
     },
     {
       "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
@@ -202,66 +178,114 @@
       "category": "pl"
     },
     {
-      "title": "Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 17.12.2026",
-      "link": "https://www.money.pl/pieniadze/ile-kosztuje-dolar-kurs-dolara-do-zlotego-pln-usd-17-12-2026-7362508323436672a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e0ba71a8-9c02-482d-85dd-ebac5362ee3b\" width=\"308\" /> Kurs dolara - 17.12.2026. W czwartek za jednego dolara (USD) trzeba zapłacić 4.1839 zł.",
-      "published": "Thu, 17 Dec 2026 07:03:06 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Movie Games sprzedało 50 tys. sztuk gry \"Drug Dealer Simulator 2\" na platformach konsolowych",
-      "link": "https://www.bankier.pl/wiadomosc/Movie-Games-sprzedalo-50-tys-sztuk-gry-Drug-Dealer-Simulator-2-na-platformach-konsolowych-9242858.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Movie Games sprzedało 50 tys. gry \"Drug Dealer Simulator 2\" na platformach Sony PlayStation oraz Xbox Series X|S - podała spółka w komunikacie.</p>",
-      "published": "Thu, 10 Dec 2026 11:12:00 +0100",
+      "title": "Rosja/ Dziennikarz śledczy „Nowej Gaziety” skazany na blisko sześć lat więzienia",
+      "link": "https://www.bankier.pl/wiadomosc/Rosja-Dziennikarz-sledczy-Nowej-Gaziety-skazany-na-blisko-szesc-lat-wiezienia-9242894.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Dziennikarz śledczy nieistniejącego już niezależnego dziennika „Nowaja Gazieta” Oleg Rołdugin został w czwartek skazany na pięć lat i 10 miesięcy więzienia przez sąd w Moskwie - poinformowała rzeczniczka „NG” Nadieżda Prusenkowa.</p>",
+      "published": "Thu, 10 Dec 2026 12:09:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "DZIEŃ NA GPW: WIG20 spada do poniżej 4.100 pkt.; zniżkują wszystkie spółki z indeksu",
-      "link": "https://www.bankier.pl/wiadomosc/DZIEN-NA-GPW-WIG20-spada-do-ponizej-4-100-pkt-znizkuja-wszystkie-spolki-z-indeksu-9242857.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Na warszawskiej giełdzie dominują spadki, a indeks WIG20 znajduje się poniżej 4.100 pkt. Zniżkują wszystkie spółki z indeksu, a większość z nich o więcej niż 1 proc. Zdaniem analityków, w najbliższym czasie GPW będzie pod wpływem przede wszystkim sytuacji na rynkach bazowych.</p>",
-      "published": "Thu, 10 Dec 2026 11:10:00 +0100",
+      "title": "NOVINA S.A.: Nawiązanie współpracy z Expander Advisors sp. z o.o. w zakresie dystrybucji pożyczek hipotecznych NOVINA POZYCZKIHIPOTECZNE.EU S.A.",
+      "link": "https://www.bankier.pl/wiadomosc/NOVINA-S-A-Nawiazanie-wspolpracy-z-Expander-Advisors-sp-z-o-o-w-zakresie-dystrybucji-pozyczek-hipotecznych-NOVINA-POZYCZKIHIPOTECZNE-EU-S-A-9242895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. MESSAGE (ENGLISH VERSION)3. INFORMACJE O PODMIOCIE4. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing: border-box;...</p>",
+      "published": "Thu, 10 Dec 2026 12:08:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "Warszawa/ Utrudnienia na linii M1; metro kursuje w pętlach",
-      "link": "https://www.bankier.pl/wiadomosc/Warszawa-Utrudnienia-na-linii-M1-metro-kursuje-w-petlach-9242848.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Na polecenie policji musieliśmy zamknąć stację Centrum. Kursujemy w pętlach: Kabaty - Politechnika oraz Młociny - Dw. Gdański - poinformowała rzeczniczka Metra Warszawskiego Anna Bartoń.</p>",
-      "published": "Thu, 10 Dec 2026 11:04:00 +0100",
+      "title": "Cena maksymalna dla benzyny Pb95 w piątek wyniesie 5,94 zł/l, dla ON 6,99 zł/l",
+      "link": "https://www.bankier.pl/wiadomosc/Cena-maksymalna-dla-benzyny-Pb95-w-piatek-wyniesie-5-94-zl-l-dla-ON-6-99-zl-l-9242893.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>W piątek 11 grudnia maksymalna cena dla benzyny Pb95 wynosić będzie 5,94 zł/l, dla benzyny Pb98 6,53 zł/l, a dla oleju napędowego 6,99 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw.</p>",
+      "published": "Thu, 10 Dec 2026 12:08:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "DM BDM obniżył rekomendację dla Agory do \"akumuluj\"",
-      "link": "https://www.bankier.pl/wiadomosc/DM-BDM-obnizyl-rekomendacje-dla-Agory-do-akumuluj-9242849.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Analitycy Domu Maklerskiego BDM, w raporcie z 10 grudnia, obniżyli rekomendację dla Agory do \"akumuluj\" z \"kupuj\" podwyższając cenę docelową akcji spółki do 13,52 zł.</p>",
-      "published": "Thu, 10 Dec 2026 11:04:00 +0100",
+      "title": "Scenariusz podwyżki stóp w I kw. ’27, nawet w styczniu, bardzo prawdopodobny – Masłowska, RPP (wywiad)",
+      "link": "https://www.bankier.pl/wiadomosc/Scenariusz-podwyzki-stop-w-I-kw-27-nawet-w-styczniu-bardzo-prawdopodobny-Maslowska-RPP-wywiad-9242890.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Gdy widać pewne objawy inflacyjnych efektów II rundy scenariusz podwyżki stóp proc. o 25 pb. jest bardzo prawdopodobny i może to nastąpić w I kw. 2027 r., nawet w styczniu – uważa członkini RPP Gabriela Masłowska. Taka podwyżka byłaby jej zdaniem dostosowawcza, a nie początkiem cyklu. Pod koniec 2027 r. możliwa jest obniżka stóp.</p>",
+      "published": "Thu, 10 Dec 2026 12:06:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "170 tys. nowych przyłączeń do sieci gazowej do 2035 r. - strategia PSG",
-      "link": "https://www.bankier.pl/wiadomosc/170-tys-nowych-przylaczen-do-sieci-gazowej-do-2035-r-strategia-PSG-9242847.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Polska Spółka Gazownictwa zakłada 170 tys. nowych przyłączeń do sieci gazowej do 2035 roku - wynika z prezentacji nowej strategii spółki na lata 2026-2035.</p>",
-      "published": "Thu, 10 Dec 2026 11:04:00 +0100",
+      "title": "CM INTERNATIONAL S.A.: Otrzymanie zamówienia o istotnej wartości na dostawę produktów Emitenta na rynek hiszpański",
+      "link": "https://www.bankier.pl/wiadomosc/CM-INTERNATIONAL-S-A-Otrzymanie-zamowienia-o-istotnej-wartosci-na-dostawe-produktow-Emitenta-na-rynek-hiszpanski-9242892.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. MESSAGE (ENGLISH VERSION)3. INFORMACJE O PODMIOCIE4. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing: border-box;...</p>",
+      "published": "Thu, 10 Dec 2026 12:03:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "Gawkowski: państwo będzie bezwzględnie karało za wycieki danych",
-      "link": "https://www.bankier.pl/wiadomosc/Gawkowski-panstwo-bedzie-bezwzglednie-karalo-za-wycieki-danych-9242846.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Państwo będzie bezwzględnie karało za wycieki danych - podkreślił w czwartek wicepremier, minister cyfryzacji Krzysztof Gawkowski, odnosząc się do niespełna 30 mln zł kary nałożonej przez UODO na ALAB Laboratoria.</p>",
-      "published": "Thu, 10 Dec 2026 11:03:00 +0100",
+      "title": "KGL S.A.: Przerwa w obradach Nadzwyczajnego Walnego Zgromadzenia KGL S.A.",
+      "link": "https://www.bankier.pl/wiadomosc/KGL-S-A-Przerwa-w-obradach-Nadzwyczajnego-Walnego-Zgromadzenia-KGL-S-A-9242891.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘSpis załączników:Załącznik_KGL_ESPI 22_2026_Przerwa w obradach NWZ.pdf td.td-text,...</p>",
+      "published": "Thu, 10 Dec 2026 12:03:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
     {
-      "title": "Prawie 30 mln zł kary od prezesa UODO dla ALAB laboratoria (aktl.)",
-      "link": "https://www.bankier.pl/wiadomosc/Prawie-30-mln-zl-kary-od-prezesa-UODO-dla-ALAB-laboratoria-aktl-9242842.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Prawie 30 mln zł kary nałożył prezes Urzędu Ochrony Danych Osobowych na spółkę ALAB laboratoria, z której w listopadzie 2023 r. wykradziono dane osobowe i medyczne ponad 200 tys. osób. Według prezesa dane nie były odpowiednio zabezpieczone.</p>",
-      "published": "Thu, 10 Dec 2026 11:01:00 +0100",
+      "title": "Rosja/ Putin oświadczył, że Kreml wzmocni potencjał wojskowy w celu obrony obwodu królewieckiego",
+      "link": "https://www.bankier.pl/wiadomosc/Rosja-Putin-oswiadczyl-ze-Kreml-wzmocni-potencjal-wojskowy-w-celu-obrony-obwodu-krolewieckiego-9242886.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Przywódca Rosji Władimir Putin oświadczył w czwartek na dorocznej konferencji prasowej, że Kreml wzmocni potencjał wojskowy w celu obrony obwodu królewieckiego. Zareagował w ten sposób na rzekome zamiary blokady tego regionu przez państwa europejskie. Kraje te wyraźnie zaprzeczały podobnym planom.</p>",
+      "published": "Thu, 10 Dec 2026 12:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "MICHAEL/STRÖM OBLIGACJI KORPORACYJNYCH FIZ: RB_FI_E_30.04.18 /2026: Formularz raportu bieżącego funduszu inwestycyjnego zamkniętego będącego emitentem papierów wartościowych dopuszczonych do obrotu na rynku regulowanym informującego o zdarzeniach określonych w ustawie o ofercie publicznej (…) i rozporządzeniach",
+      "link": "https://www.bankier.pl/wiadomosc/MICHAEL-STROM-OBLIGACJI-KORPORACYJNYCH-FIZ-RB-FI-E-30-04-18-2026-Formularz-raportu-biezacego-funduszu-inwestycyjnego-zamknietego-bedacego-emitentem-papierow-wartosciowych-dopuszczonych-do-obrotu-na-rynku-regulowanym-informujacego-o-zdarzeniach-okreslonych-w-ustawie-o-ofercie-publicznej-i-rozporzadzeniach-9242884.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. STRONA TYTUŁOWA2. METADANE ESAP3. WIADOMOŚĆ4. PODPISY OSÓB REPREZENTUJĄCYCH PODMIOTSTRONA TYTUŁOWA&gt;&gt;&gt; td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing: border-box;...</p>",
+      "published": "Thu, 10 Dec 2026 11:55:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "PZU ETF WIG20 TR + mWIG40 TR PORTFELOWY FIZ: WANCI-E_30.04.18 /2026: Formularz raportu bieżącego publicznego funduszu inwestycyjnego zamkniętego o wycenie wartości aktywów netto funduszu przypadającej na certyfikat inwestycyjny",
+      "link": "https://www.bankier.pl/wiadomosc/PZU-ETF-WIG20-TR-mWIG40-TR-PORTFELOWY-FIZ-WANCI-E-30-04-18-2026-Formularz-raportu-biezacego-publicznego-funduszu-inwestycyjnego-zamknietego-o-wycenie-wartosci-aktywow-netto-funduszu-przypadajacej-na-certyfikat-inwestycyjny-9242882.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. Strona tytułowa2. METADANE ESAP3. Korekta raportu4. Treść raportu5. Podpisy osób reprezentujących podmiot td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing: border-box; padding:...</p>",
+      "published": "Thu, 10 Dec 2026 11:54:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "PZU ETF GOLD PORTFELOWY FIZ: WANCI-E_30.04.18 /2026: Formularz raportu bieżącego publicznego funduszu inwestycyjnego zamkniętego o wycenie wartości aktywów netto funduszu przypadającej na certyfikat inwestycyjny",
+      "link": "https://www.bankier.pl/wiadomosc/PZU-ETF-GOLD-PORTFELOWY-FIZ-WANCI-E-30-04-18-2026-Formularz-raportu-biezacego-publicznego-funduszu-inwestycyjnego-zamknietego-o-wycenie-wartosci-aktywow-netto-funduszu-przypadajacej-na-certyfikat-inwestycyjny-9242880.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Spis treści:1. Strona tytułowa2. METADANE ESAP3. Korekta raportu4. Treść raportu5. Podpisy osób reprezentujących podmiot td.td-text, th.td-text { word-break: keep-all; overflow-wrap: break-word; box-sizing: border-box; padding:...</p>",
+      "published": "Thu, 10 Dec 2026 11:51:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Strategia PSG przewiduje 29 mld zł wydatków na inwestycje w sieci i nowe przyłączenia do 2035 r.",
+      "link": "https://www.bankier.pl/wiadomosc/Strategia-PSG-przewiduje-29-mld-zl-wydatkow-na-inwestycje-w-sieci-i-nowe-przylaczenia-do-2035-r-9242869.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Polska Spółka Gazownictwa przyjęła Strategiczny Plan Rozwoju na lata 2026-2035, w którym przewiduje 29 mld zł nakładów inwestycyjnych, 38 mld zł skumulowanego zysku operacyjnego EBITDA i 170 tys. nowych przyłączeń - poinformowała w czwartek spółka.</p>",
+      "published": "Thu, 10 Dec 2026 11:42:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Rada Europy: Polska wciąż nie spełniła wszystkich zaleceń grupy Rady Europy ds. walki z korupcją",
+      "link": "https://www.bankier.pl/wiadomosc/Rada-Europy-Polska-wciaz-nie-spelnila-wszystkich-zalecen-grupy-Rady-Europy-ds-walki-z-korupcja-9242868.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Polska nadal nie wdrożyła w pełni wszystkich zaleceń powołanej przez Radę Europy Grupy Państw Przeciwko Korupcji (GRECO) dotyczących zapobiegania korupcji w odniesieniu do parlamentarzystów, sędziów i prokuratorów - uznano w raporcie GRECO. Polska wdrożyła dotąd siedem z 16 zaleceń.</p>",
+      "published": "Thu, 10 Dec 2026 11:41:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Warszawa/ Radni apelują o rezygnację z używania fajerwerków",
+      "link": "https://www.bankier.pl/wiadomosc/Warszawa-Radni-apeluja-o-rezygnacje-z-uzywania-fajerwerkow-9242867.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Stołeczni radni przyjęli w czwartek stanowisko, w którym apelują o nieużywanie fajerwerków przez mieszkańców stolicy. Nie byli jednomyślni -za głosowało 33 radnych, 17 było przeciw, a jedna osoba wstrzymała się od głosu.</p>",
+      "published": "Thu, 10 Dec 2026 11:38:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "29 mld zł nakładów inwestycyjnych do 2035 r. - strategia PSG",
+      "link": "https://www.bankier.pl/wiadomosc/29-mld-zl-nakladow-inwestycyjnych-do-2035-r-strategia-PSG-9242866.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p>Polska Spółka Gazownictwa planuje w nowej strategii nakłady inwestycyjne rzędu 29 mld zł do 2035 roku - poinformował prezes PSG Szymon Paweł Moś.</p>",
+      "published": "Thu, 10 Dec 2026 11:30:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
@@ -270,54 +294,6 @@
       "link": "https://www.bankier.pl/wiadomosc/Ogolna-ocena-ryzyka-systemowego-pogorszyla-sie-glownie-przez-wzrost-znaczenia-ryzyka-ICT-NBP-opis-9242832.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "summary": "<p>Krajowy system finansowy jest stabilny i odporny, jednak uwarunkowania zewnętrzne, w tym wzrost znaczenia ryzyka ICT, pogarszają ogólną ocenę ryzyka systemowego - podał Narodowy Bank Polski w półrocznym raporcie o stabilności systemu finansowego. Ryzyko ICT zyskuje na znaczeniu w związku z rozwojem zaawansowanych modeli AI.</p>",
       "published": "Thu, 10 Dec 2026 10:48:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "RELPOL SA (13/2026) Informacja o transakcji nabycia akcji Spółki przez Członka Rady Nadzorczej",
-      "link": "https://www.bankier.pl/wiadomosc/RELPOL-SA-13-2026-Informacja-o-transakcji-nabycia-akcji-Spolki-przez-Czlonka-Rady-Nadzorczej-9242819.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Raport bieżący z plikiem 13/2026</p>",
-      "published": "Thu, 10 Dec 2026 10:26:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "MBANK HIPOTECZNY: Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A.",
-      "link": "https://www.bankier.pl/wiadomosc/MBANK-HIPOTECZNY-Powiadomienie-o-transakcjach-na-instrumentach-finansowych-mBanku-Hipotecznego-S-A-dokonanych-przez-mBank-S-A-9242801.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Spis treści:1. RAPORT BIEŻĄCY2. METADANE ESAP3. MESSAGE (ENGLISH VERSION)4. INFORMACJE O PODMIOCIE5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘSpis załączników:powiadomienie_o_transakcjach_MAR_47_2026_PL.pdfpowiadomienie_o_transakcjach_MAR_47_2026_EN.pdf...</p>",
-      "published": "Thu, 10 Dec 2026 10:04:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Polscy naukowcy opracowują bioczujniki do wykrywania szkodliwych substancji w żywności",
-      "link": "https://www.bankier.pl/wiadomosc/Polscy-naukowcy-opracowuja-bioczujniki-do-wykrywania-szkodliwych-substancji-w-zywnosci-9242787.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Bioczujniki umożliwiające szybkie wykrywanie nawet niewielkich ilości szkodliwych substancji w żywności opracowują naukowcy z Olsztyna. Urządzenia pozwalają m.in. wykrywać pozostałości antybiotyku w mleku oraz akrylamid powstający podczas smażenia i pieczenia produktów spożywczych.</p>",
-      "published": "Thu, 10 Dec 2026 09:48:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Jest porozumienie w sprawie cyfrowego euro",
-      "link": "https://www.bankier.pl/wiadomosc/Jest-porozumienie-w-sprawie-cyfrowego-euro-9242786.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Państwa UE i Parlament Europejski osiągnęły w czwartek porozumienie w sprawie przepisów umożliwiających wprowadzenie cyfrowego euro. Transakcje będą bezpłatne i dostępne także w przypadku braku połączenia z internetem. Uzgodniono też przepisy gwarantujące możliwość dalszego płacenia gotówką.</p>",
-      "published": "Thu, 10 Dec 2026 09:46:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "ING Bank Śląski prezentuje ofertę Osobistego Konta Inwestycyjnego",
-      "link": "https://www.bankier.pl/wiadomosc/ING-Bank-Slaski-prezentuje-oferte-Osobistego-Konta-Inwestycyjnego-9242825.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Od początku stycznia ING Bank Śląski zaoferuje Osobiste Konta Inwestycyjne. Nowe rozwiązanie pozwoli klientom elastycznie i zgodnie ze swoim podejściem do ryzyka, dopasować sposób lokowania i inwestowania...</p>",
-      "published": "Thu, 10 Dec 2026 09:19:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Magdalena Łazarkiewicz: jednym z elementów spektaklu jest skórzana kurtka, którą nosił dziadek autora",
-      "link": "https://www.bankier.pl/wiadomosc/Magdalena-Lazarkiewicz-jednym-z-elementow-spektaklu-jest-skorzana-kurtka-ktora-nosil-dziadek-autora-9242763.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p>Jednym z elementów spektaklu jest tytułowa skóra po dziadku. To jest konkretny przedmiot, czyli kurtka skórzana, którą nosił na sobie ów dziadek i którą odziedziczył autor — mówi PAP reżyserka Magdalena Łazarkiewicz. Premiera „Skóry po dziadku” w Teatrze Żydowskim w Warszawie — w piątek.</p>",
-      "published": "Thu, 10 Dec 2026 08:58:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
@@ -351,6 +327,166 @@
       "summary": "<p>Inskrypcja sprzed ponad 1800 lat potwierdziła, że w starożytnym Musti na terenie dzisiejszej Tunezji znajdowała się świątynia Trójcy Kapitolińskiej poświęcona Jowiszowi, Junonie i Minerwie. Napis zidentyfikowany m.in. przez Polaków zawierał inskrypcję za pomyślność cesarza Septymiusza Sewera i jego rodziny.</p>",
       "published": "Thu, 10 Dec 2026 06:18:00 +0100",
       "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Wielki zwrot Brukseli w sprawie samochodów elektrycznych. Były minister: elektryki wygrają",
+      "link": "https://businessinsider.com.pl/technologie/motoryzacja/europa-zmienia-przepisy-w-sprawie-elektrykow-poszly-za-daleko/cf2e0jr",
+      "summary": "— Zielony Ład poszedł za daleko. Myślenie, że da się nakazać gospodarce produkcję w tej, a nie innej technologii, okazuje się iluzją i fiaskiem — mówi w Onet Rano Finansowo Michał Kurtyka, były minister klimatu w rządzie Mateusza Morawieckiego. Jego zdaniem łagodzenie przepisów dotyczących spalinówek pokazuje, że Komisja Europejska w perspektywie kilku lat będzie musiała zmienić stanowisko. Uważa ",
+      "published": "Sat, 19 Dec 2026 11:08:52 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Ogień w zakładzie zbrojeniowego koncernu z Francji",
+      "link": "https://businessinsider.com.pl/biznes/pozar-w-zakladzie-lotniczym-safran-trzy-osoby-ranne-ewakuacja-w-molsheim/cjcg4zq",
+      "summary": "W sobotę rano wybuchł pożar w fabryce francuskiego koncernu lotniczego i zbrojeniowego Safran. Ogień pojawił się w zakładzie położonym w miejscowości Molsheim, niedaleko Strasburga. Lokalne władze około południa przekazały, że pożar został opanowany i nie wykryto żadnych toksycznych oparów.",
+      "published": "Sat, 19 Dec 2026 10:42:41 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Akcje Novo Nordisk wznawiają wyprzedaż! Nowy lek Glemway nie przekonał inwestorów?",
+      "link": "https://comparic.pl/akcje-novo-nordisk-wznawiaja-wyprzedaz-nowy-lek-glemway-nie-przekonal-inwestorow-19-12-2026/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/shorty-spadki-bessa-AI-32423-gpw-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje Novo Nordisk ponownie znalazły się pod presją sprzedających, mimo że duński koncern uzyskał zgodę amerykańskiej Agencji Żywności i Leków (FDA) na wp",
+      "published": "Sat, 19 Dec 2026 10:38:25 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Dolar umacnia się po słowach Fed. Kurs EUR/USD spada o 0,38 proc.",
+      "link": "https://comparic.pl/dolar-umacnia-sie-po-slowach-fed-kurs-eur-usd-spada-o-038-proc/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/04/freepik-USD-dolar-dollar-USA-16-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Mocniejszy dolar, rosnące oczekiwania na podwyżki stóp procentowych w USA i wyraźna przecena złota oraz srebra zdominowały piątkową sesję na rynkach finanso",
+      "published": "Sat, 19 Dec 2026 10:29:44 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Czołowy strateg radzi, jak zabezpieczyć portfel przed krachem. \"Wszędzie zapalają się czerwone lampki\"",
+      "link": "https://businessinsider.com.pl/gielda/czy-warto-inwestowac-w-ai-od-tego-momentu-bledy-beda-kosztowac-wiecej/xn8rhpd",
+      "summary": "\"Inwestowanie na początku ery sztucznej inteligencji było dziecinnie proste, ale w przyszłości czeka nas znacznie trudniejsza droga\" — uważa Paul Dietrich, główny strateg Wedbush. \"Wszędzie zapalają się czerwone lampki\" — ostrzega.",
+      "published": "Sat, 19 Dec 2026 10:10:07 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Tak największe firmy kurierskie przygotowały się na święta. Po tym terminie prezenty nie dojdą",
+      "link": "https://businessinsider.com.pl/biznes/swiateczny-szczyt-w-firmach-kurierskich-sprawdz-do-kiedy-nadac-paczke/d8nzyt2",
+      "summary": "Grudzień to prawdziwy sprawdzian dla firm kurierskich. Przed Bożym Narodzeniem liczba przesyłek gwałtownie rośnie, a najwięksi operatorzy muszą obsłużyć nawet o połowę więcej paczek niż zwykle. InPost, DPD, DHL Express i Poczta Polska zdradzają, jak przygotowały się na przedświąteczny szczyt i do kiedy trzeba nadać paczkę, aby dotarła pod choinkę.",
+      "published": "Sat, 19 Dec 2026 09:43:03 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Rząd zdecyduje o rewolucji w zatrudnieniu. Nowe umowy dla młodych Polaków",
+      "link": "https://businessinsider.com.pl/prawo/praca/agnieszka-dziemianowicz-bak-zmienia-rynek-pracy-stazysta-dostanie-pensje/jg88m2n",
+      "summary": "65 proc. minimalnego wynagrodzenia, czyli w przyszłym roku ok. 3217 zł brutto. Wszystko wskazuje na to, że tyle będzie musiał zapłacić pracodawca stażyście. Tak wynika z projektu nowej ustawy, nad którą rząd finalizuje prace. Odpowiedzialna za niego jest sama minister rodziny, pracy i polityki społecznej Agnieszka Dziemianowicz-Bąk.",
+      "published": "Sat, 19 Dec 2026 09:13:22 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Srebro może zyskać 75%? Heraeus prognozuje przedział 35–75 USD na 2027 rok",
+      "link": "https://comparic.pl/srebro-moze-zyskac-75-heraeus-prognozuje-przedzial-35-75-usd-na-2027-rok/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/01/freepik-srebro-silver-xag-1-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Srebro wchodzi w 2027 rok z coraz słabszym popytem ze strony przemysłu, ale analitycy Heraeus Precious Metals widzą dla niego szansę w powrocie inwestorów. Firm",
+      "published": "Sat, 19 Dec 2026 09:11:20 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Rekordowe shorty na Bitcoin ETF BlackRocka. Aktywa IBIT stopniały o połowę",
+      "link": "https://comparic.pl/rekordowe-shorty-na-bitcoin-etf-blackrocka-aktywa-ibit-stopnialy-o-polowe/",
+      "summary": "<p><img alt=\"bitcoin\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2024/03/freepik-bitcoin-btc-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Krótkie pozycje na funduszu iShares Bitcoin Trust (IBIT) od BlackRocka osiągnęły rekordowy poziom. Liczba udziałów sprzedanych na krótko wzrosła w ciągu miesiąca",
+      "published": "Sat, 19 Dec 2026 08:49:22 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Oni mogli stać za atakiem na Orlen. To cybernajemnicy",
+      "link": "https://businessinsider.com.pl/biznes/orlen-pod-ostrzalem-hakerow-akira-i-rosyjskie-sluzby-na-celowniku/m7v2jxl",
+      "summary": "Za potężnym cyberatakiem na Orlen mogła stać grupa hakerska Akira, która według ustaleń polskich służb działa na zlecenie Rosji. Jak informuje \"Rzeczpospolita\", organizacja specjalizująca się dotychczas w wymuszaniu okupów miała zmienić charakter działalności. Jej celem nie są już wyłącznie pieniądze, ale także destabilizacja państw i uderzanie w strategiczną infrastrukturę.",
+      "published": "Sat, 19 Dec 2026 08:48:42 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Wchodzi w zaspy jak nóż w miękkie masło. Ta odśnieżarka na płozach to hit",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/wchodzi-w-zaspy-jak-noz-w-miekkie-maslo-ta-odsniezarka-na-plozach-to-hit/43pe1tr",
+      "summary": "Zamiast tracić czas i ryzykować przeciążenie kręgosłupa przy ciężkiej, tradycyjnej szufli, właściciele domów coraz częściej wybierają kompaktowe odśnieżarki akumulatorowe. Takie urządzenia pozwalają błyskawicznie uporządkować teren wokół posesji bez hałasu, spalin i dużego wysiłku fizycznego.",
+      "published": "Sat, 19 Dec 2026 08:30:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Zapytałam rodziców z Business Insidera, co kupują dzieciom na święta. Jeden trend wyraźnie się wyróżnia",
+      "link": "https://businessinsider.com.pl/lifestyle/co-kupic-dziecku-na-prezent-oto-pomysly-pracownikow-business-insidera/kdy8lj8",
+      "summary": "Co roku siadam z trójką moich dzieci i proszę je, żeby napisały list do Świętego Mikołaja. Są jeszcze małe, dlatego staram się kupić im przynajmniej część wymarzonych prezentów, aby jak najdłużej podtrzymywać magię Świąt. W tym roku cała trójka nieustannie prosi o drukarkę 3D. Okazuje się, że nie są jedynymi dziećmi, które mają takie marzenie.",
+      "published": "Sat, 19 Dec 2026 08:22:31 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "JSW, Modivo, Kruk, Creotech, LPP, Kęty – shorty atakują GPW! Gdzie rośnie presja na spadki?",
+      "link": "https://comparic.pl/jsw-modivo-kruk-creotech-lpp-kety-shorty-atakuja-gpw-gdzie-rosnie-presja-na-spadki/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/shorty-spadki-bessa-AI-32423-gpw-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Publiczny rejestr krótkiej sprzedaży obejmuje pozycje netto przekraczające 0,50% kapitału zakładowego danej spółki. To ważne zastrzeżenie, ponieważ brak f",
+      "published": "Sat, 19 Dec 2026 08:08:09 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "To on odpowiada za największą chmurę świata. \"Wielkich awarii może być więcej\" [WYWIAD]",
+      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/ten-inzynier-odpowiada-za-chmure-amazon-ujawnia-kulisy-wielkich-awarii/94g2jh6",
+      "summary": "— Nawet niewielka zmiana może wywołać efekt domina. Podobne zjawiska znamy, chociażby z lotnictwa. Drobna modyfikacja jednego elementu może doprowadzić do poważnych konsekwencji w całym systemie. Do tego dochodzą celowe ataki — mówi w rozmowie z Business Insider Polska Marvin Theimer, wiceprezes i jeden z czołowych inżynierów w Amazon Web Services. Opowiada, co naprawdę zagraża cyfrowej infrastruk",
+      "published": "Sat, 19 Dec 2026 08:06:47 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Ostatnia szansa na ulgę za 2026 rok. Wpłać na IKZE w XTB i obniż podatek nawet o 3 617 zł",
+      "link": "https://comparic.pl/ostatnia-szansa-na-ulge-za-2026-rok-wplac-na-ikze-w-xtb-i-obniz-podatek-nawet-o-3-617-zl/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/XTB-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Do końca roku zostały niecałe dwa tygodnie, a to ostatni moment, by wpłacić pieniądze na IKZE i obniżyć podatek za 2026 rok. Indywidualne konta emerytalne pozwalają jednocześnie budow",
+      "published": "Sat, 19 Dec 2026 08:04:17 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "500 dni prezydentury Nawrockiego. Tak wypada realizacja obietnic",
+      "link": "https://www.money.pl/polityka/500-dni-prezydentury-nawrockiego-tak-wypada-realizacja-obietnic-7363223779760544a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/5b06ba8a-f847-4940-8aa6-19ddaf809454\" width=\"308\" /> Karol Nawrocki sprawuje urząd prezydenta od 500 dni. Jak podaje Fakt, wiele jego obietnic wyborczych nie doczekało się ustaw. Ekonomista Marek Zuber w rozmowie z dziennikiem podkreśla, że głowa państwa nie szuka porozumienia z parlamentem.",
+      "published": "Sat, 19 Dec 2026 07:47:09 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Emerytalny dylemat w Polsce. Pracują i sięgają po pomoc innych podatników [OPINIA]",
+      "link": "https://www.money.pl/finanse/emerytalny-dylemat-w-polsce-pracuja-i-siegaja-po-pomoc-innych-podatnikow-opinia-7362976583395808a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/616f921f-10a3-4548-9e1b-17591ed2a2c9\" width=\"308\" /> Osoba, która przechodzi na emeryturę wcześniej, otrzymuje emeryturę minimalną przez dłuższy okres niż osoba, która zrobi to później, nawet jeśli obie kontynuują pracę. Nie jest to przy tym rekompensowane odpowiednio niższą wysokością świadczenia, a jego dłuższe pobieranie",
+      "published": "Sat, 19 Dec 2026 06:56:25 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Zmiany w emeryturach? Oddzielmy wiek. Inspiracji dostarczają Szwedzi [OPINIA]",
+      "link": "https://www.money.pl/finanse/zmiany-w-emeryturach-oddzielmy-wiek-inspiracji-dostarczaja-szwedzi-opinia-7363050259818912a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/f0c5b1d5-d686-4e30-9f90-a677a0a2bba6\" width=\"308\" /> W Polsce trwa \"toksyczna\" polityczna dyskusja o wieku emerytalnym. Warto jednak rozważyć inną regulację: oddzielenie minimalnego wieku, od którego można pobierać własną emeryturę, od wieku uprawniającego do dopłaty. Inspiracji dostarcza Szwecja, której powszechny system e",
+      "published": "Sat, 19 Dec 2026 06:53:26 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Prognoza ceny złota na 2027 rok. Heraeus ostrzega przed trudnym początkiem roku",
+      "link": "https://comparic.pl/prognoza-ceny-zlota-na-2027-rok-heraeus-ostrzega-przed-trudnym-poczatkiem-roku/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/freepik-zloto-GOLD-XAU-7-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Paradoksalnie złotu w 2027 roku może pomóc pęknięcie bańki na spółkach AI. Analitycy Heraeus Precious Metals przewidują, że krach na Wall Street najpierw pociągną",
+      "published": "Sat, 19 Dec 2026 06:24:29 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Bitcoiny warte 92 mln USD ruszyły po ponad dekadzie. Wcześniej próbowano przejąć do nich prawa",
+      "link": "https://comparic.pl/bitcoiny-warte-92-mln-usd-ruszyly-po-ponad-dekadzie-wczesniej-probowano-przejac-do-nich-prawa/",
+      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/freepik-BTC-Bitcoin-45-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Cztery adresy Bitcoina, z których od ponad dekady nie wydawano środków, wykazały aktywność w ciągu zaledwie kilku godzin. Przeniesiono z nich kryptowaluty warte bli",
+      "published": "Sat, 19 Dec 2026 06:11:10 +0000",
+      "source": "Comparic.pl",
       "category": "pl"
     },
     {
@@ -642,148 +778,12 @@
       "category": "pl"
     },
     {
-      "title": "Zestaw trzech solidnych garnków na lata za mniej niż 200 zł. Mają odpinaną rączkę",
-      "link": "https://businessinsider.com.pl/technologie/tefal-zaskakuje-cena-trzy-garnki-z-odpinana-raczka-za-197-zl/mbcg6q2",
-      "summary": "Kuchenne wyposażenie nie musi kosztować fortuny, żeby ułatwiać codzienne gotowanie. W Media Expert wypatrzyłam dwa zestawy Tefal, które zwracają uwagę nie tylko ceną, ale też sprytnym rozwiązaniem z odpinaną rączką.",
-      "published": "Fri, 18 Dec 2026 14:55:34 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Kurs Grupy Azoty ignoruje największy spadek cen gazu od marca. Dlaczego inwestorzy wciąż nie wierzą w odbicie?",
-      "link": "https://comparic.pl/kurs-grupy-azoty-ignoruje-najwiekszy-spadek-cen-gazu-od-marca-dlaczego-inwestorzy-wciaz-nie-wierza-w-odbicie/",
-      "summary": "<p><img alt=\"AI Azoty grupa\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/01/grupa-azoty-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Gaz TTF potaniał już o około 36% od lokalnych szczytów, notując największą przecenę od marca. Teoretycznie to bardzo dobra wiadomość dla Grupy Azoty, dla której g",
-      "published": "Fri, 18 Dec 2026 14:43:19 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Duże wahania cen złota. Rynek musi uwzględnić słowa prezesa Adama Glapińskiego",
-      "link": "https://businessinsider.com.pl/gielda/adam-glapinski-z-nbp-moze-zmienic-rynek-zlota-warszawa-pod-lupa-inwestorow/vbl0d42",
-      "summary": "Na światowym rynku złota trwa nerwowa przecena, a wzrok inwestorów niespodziewanie zwraca się w stronę Warszawy. Jedna deklaracja Adama Glapińskiego z grudniowej konferencji może okazać się dla notowań kruszcu ważnym sygnałem. — Decyzje NBP są traktowane jako miara sentymentu całego sektora banków centralnych do złota — zwraca uwagę ekspert PKO TFI.",
-      "published": "Fri, 18 Dec 2026 14:38:56 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Captor Therapeutics pozyskał potężnego partnera! Za wszystkim stoi gigant powiązany z Google",
-      "link": "https://comparic.pl/captor-therapeutics-pozyskal-poteznego-partnera-za-wszystkim-stoi-gigant-powiazany-z-google/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/10/inside-trading-insiderzy-gpw-hossa-AI-dffsdf32432-freepik-cc-3243252-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Captor Therapeutics podpisał umowę o współpracy badawczej z Isomorphic Labs, firmą rozwijającą rozwiązania sztucznej i",
-      "published": "Fri, 18 Dec 2026 14:26:51 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Deweloper przejmuje teren znanej galerii. Powstanie 9 budynków, przedszkole i prawie 1000 miejsc parkingowych",
-      "link": "https://comparic.pl/deweloper-przejmuje-teren-znanej-galerii-powstanie-9-budynkow-przedszkole-i-prawie-1000-miejsc-parkingowych/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/freepik-nieruchomosci-5-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Dom Mody Klif działa w stolicy od ponad 25 lat, ale jego dotychczasowa historia powoli dobiega końca. Na terenie znanego centrum handlowego i sąsiadującego z nim b",
-      "published": "Fri, 18 Dec 2026 14:15:37 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Luksus jak w odrzutowcu, emocje jak w sportowym aucie. BMW serii 7 robi wrażenie",
-      "link": "https://businessinsider.com.pl/technologie/motoryzacja/luksus-jak-w-odrzutowcu-emocje-jak-w-sportowym-aucie-bmw-serii-7-robi-wrazenie/r53w518",
-      "summary": "BMW serii 7 od lat jest flagowym modelem marki i wyznacza kierunek jej rozwoju w segmencie luksusowych limuzyn. Najnowsza, siódma generacja łączy charakterystyczne DNA BMW z nowoczesnymi technologiami Neue Klasse, wprowadzając je do świata motoryzacyjnego luksusu. Teraz ten wyjątkowy model można mieć w leasingu 103 proc.",
-      "published": "Fri, 18 Dec 2026 14:10:19 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Rezygnacja w Ministerstwie Zdrowia. Jest komunikat",
-      "link": "https://businessinsider.com.pl/wiadomosci/rezygnacja-w-resorcie-zdrowia-wiceministra-odchodzi/bp689w4",
-      "summary": "Informujemy, że z dniem 18 grudnia 2026 roku wiceminister zdrowia Katarzyna Kęcka przestała pełnić swoją funkcję — przekazało w piątek na X Ministerstwo Zdrowia.",
-      "published": "Fri, 18 Dec 2026 14:04:33 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Nielegalny rynek kosztuje branżę ochrony roślin 1,3 mld euro rocznie. Kraje V4 chcą działać wspólnie",
-      "link": "https://businessinsider.com.pl/gospodarka/nielegalny-rynek-kosztuje-branze-ochrony-roslin-13-mld-euro-rocznie-kraje-v4-chca/btnep2g",
-      "summary": "Europejskie firmy legalnie sprzedające środki ochrony roślin tracą przez podróbki ok. 13,8 proc. sprzedaży. Według szacunków Urzędu Unii Europejskiej ds. Własności Intelektualnej (EUIPO) to ok. 1,3 mld euro rocznie [1]. Zagrożenie ze strony nielegalnych, w tym podrobionych, środków ochrony roślin to nie problem pojedynczych rynków, tylko zorganizowany, transgraniczny proceder. Uderza jednocześnie ",
-      "published": "Fri, 18 Dec 2026 13:57:00 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Nowy benefit, którego oczekują pracownicy. Jakie korzyści przynosi ubezpieczenie szpitalne?",
-      "link": "https://businessinsider.com.pl/biznes/nowy-benefit-ktorego-oczekuja-pracownicy-jakie-korzysci-przynosi-ubezpieczenie/k960d84",
-      "summary": "Aż 68 proc. badanych Polaków chciałoby, aby ich pracodawca oferował ubezpieczenie szpitalne. Czy taki benefit może stać się sposobem na przyciąganie i zatrzymywanie pracowników? Jak dopasować ochronę do potrzeb firmy i jej zespołu? O tym, jakie korzyści daje ubezpieczenie szpitalne pracownikom i pracodawcom, rozmawiamy w Biznes Teraz z Moniką Wilk, dyrektor Działu Rozwoju Biznesu w LUX MED Ubezpie",
-      "published": "Fri, 18 Dec 2026 13:56:38 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Wreszcie dobre wieści z rynku pracy. \"Pierwszy raz od wiosny\"",
-      "link": "https://businessinsider.com.pl/gospodarka/wreszcie-dobre-wiesci-z-rynku-pracy-ogloszen-przybywa/mz6kg0t",
-      "summary": "Listopad przyniósł pierwszy od wiosennych miesięcy wzrost liczby ofert pracy. W porównaniu z analogicznym okresem ubiegłego roku ogłoszeń przybyło o 3 proc. — wynika z danych OLX Praca.",
-      "published": "Fri, 18 Dec 2026 13:49:27 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Dolar słabnie na fali poprawy sentymentu, EBC kończy cykl podwyżek?",
-      "link": "https://comparic.pl/dolar-slabnie-na-fali-poprawy-sentymentu-ebc-konczy-cykl-podwyzek/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/04/freepik-USD-dolar-dollar-USA-6-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Ważony handlem indeks dolara spadł wczoraj o ponad 0,5%, najmocniej od przeszło pięciu tygodni. Choć ruch nałożył się na posiedzenia EBC oraz Banku Anglii, t",
-      "published": "Fri, 18 Dec 2026 13:49:18 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Mikrofon XLR i fizyczny mikser w jednym pudełku. Niska cena na super prezent",
-      "link": "https://businessinsider.com.pl/mikrofon-xlr-i-fizyczny-mikser-w-jednym-pudelku-niska-cena-na-super-prezent/6ve6dhx",
-      "summary": "Większość mikrofonów dla graczy i twórców to proste konstrukcje na USB, a przejście na studyjne złącze XLR oznacza zwykle kompletowanie kilku osobnych urządzeń. SteelSeries Alias Pro to znakomity pomysł na prezent dla streamera, podcastera lub osoby, która pracuje zdalnie i jeszcze nie ma takiego sprzętu w swoim arsenale. W pudełku znajduje się nie tylko mikrofon, ale też fizyczny mikser z pokrętł",
-      "published": "Fri, 18 Dec 2026 13:48:25 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Coraz bliżej nowego członka UE. Ostatnie negocjacje akcesyjne",
-      "link": "https://businessinsider.com.pl/polityka/nowy-czlonek-oraz-blizej-ue-wazny-krok-w-rozmowach-akcesyjnych/qxl8k7l",
-      "summary": "Unia Europejska coraz bliżej rozszerzenia. Dwa końcowe obszary rozmów akcesyjnych Mołdawii zostały w piątek uruchomione przez UE.",
-      "published": "Fri, 18 Dec 2026 13:34:12 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "EBC podnosi stopy i prognozy inflacji. Dalszy kierunek EUR/USD w rękach dolara?",
-      "link": "https://comparic.pl/ebc-podnosi-stopy-i-prognozy-inflacji-dalszy-kierunek-eur-usd-w-rekach-dolara/",
-      "summary": "<p><img alt=\"Łukasz Zembik\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2021/01/DSC_0255-Edit_bez_odbic-scaled-e1610720695644-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Europejski Bank Centralny na ostatnim tegorocznym posiedzeniu zgodnie z oczekiwaniami podniósł stopę depozytową o 25 pb do 2,75 p",
-      "published": "Fri, 18 Dec 2026 13:32:08 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Bank Anglii zaskoczył rynki. Funt traci, a euro i złoty zyskują po decyzji EBC",
-      "link": "https://comparic.pl/bank-anglii-zaskoczyl-rynki-funt-traci-a-euro-i-zloty-zyskuja-po-decyzji-ebc/",
-      "summary": "<p><img alt=\"Maciej Przygorzewski InternetowyKantor.pl\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/06/Maciej_Przygorzewski_InternetowyKantor-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Wczoraj był duży urodzaj w decyzjach banków centralnych: Norwegia, Wielka Brytania, strefa euro i Czechy. R",
-      "published": "Fri, 18 Dec 2026 13:27:24 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
       "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
       "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
       "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
       "published": "Fri, 18 Dec 2026 13:22:57 GMT",
       "source": "CNBC",
       "category": "us"
-    },
-    {
-      "title": "Analitycy widzą w tej spółce 35% okazję. Regularne dywidendy, zdrowe fundamenty, niska wycena i defensywny charakter",
-      "link": "https://comparic.pl/analitycy-widza-w-tej-spolce-35-okazje-regularne-dywidendy-zdrowe-fundamenty-niska-wycena-i-defensywny-charakter/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/01/freepik-money-pieniadze-wartosc-wzrost-wrowth-dywidenda-dywidendy-oszczednosci-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>ATM Grupa ponownie przyciąga uwagę analityków DM BDM. W raporcie z 18 grudnia dom maklerski podtrzymał rekom",
-      "published": "Fri, 18 Dec 2026 13:16:10 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "IIF: złoty niedowartościowany o ponad 15%. Rynek nieruchomości odczuje to w 2027 roku",
-      "link": "https://comparic.pl/iif-zloty-niedowartosciowany-o-ponad-15-rynek-nieruchomosci-odczuje-to-w-2027-roku/",
-      "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/07/freepik-nieruchomosci-2-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Za dolara trzeba dziś zapłacić ponad 4,14 zł, choć w styczniu kosztował mniej niż 3,50 zł. Taka zmiana kursu musi odbić się na rynku nieruchomości, ale według anal",
-      "published": "Fri, 18 Dec 2026 13:03:25 +0000",
-      "source": "Comparic.pl",
-      "category": "pl"
     },
     {
       "title": "Komentarz rynkowy DPD Polska: szczyt paczkowy 2026 – wysokie koszty niskiej ceny",
