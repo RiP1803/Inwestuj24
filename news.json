@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:21:49.689072",
+  "generated_at": "2027-01-01T06:24:03.472524",
   "articles": [
     {
       "title": "Restaurant bankruptcies hit record high in 2026",
@@ -38,38 +38,6 @@
       "link": "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-30-12-2026-7367109387016672a.html",
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/c374eefc-9e8b-424a-aaa7-91759b47d116\" width=\"308\" /> Kurs funta szterlinga - 30.12.2026. W środę za jednego funta brytyjskiego (GBP) trzeba zapłacić 5.3064 zł.",
       "published": "Wed, 30 Dec 2026 07:04:53 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 30.12.2026",
-      "link": "https://www.money.pl/pieniadze/ile-kosztuje-dolar-kurs-dolara-do-zlotego-pln-usd-30-12-2026-7367109328681376a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e0ba71a8-9c02-482d-85dd-ebac5362ee3b\" width=\"308\" /> Kurs dolara - 30.12.2026. W środę za jednego dolara (USD) trzeba zapłacić 4.1674 zł.",
-      "published": "Wed, 30 Dec 2026 07:04:38 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 30.12.2026",
-      "link": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-30-12-2026-7367109095234016a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/b1c04e3f-7bce-4c35-b03c-7a8d7b0adc65\" width=\"308\" /> Kurs franka szwajcarskiego - 30.12.2026. W środę za jednego franka (CHF) trzeba zapłacić 4.806 zł.",
-      "published": "Wed, 30 Dec 2026 07:03:41 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 30.12.2026",
-      "link": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-30-12-2026-7367109092051360a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/cf3a8300-d9c9-461f-9fbc-2f314332a28c\" width=\"308\" /> Kurs euro - 30.12.2026. W środę za jedno euro (EUR) trzeba zapłacić 4.4289 zł.",
-      "published": "Wed, 30 Dec 2026 07:03:41 +0100",
-      "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Imigranci biorą kredyty, chcą zostać na dłużej. Pożyczają więcej niż Polacy",
-      "link": "https://www.money.pl/banki/imigranci-biora-kredyty-chca-zostac-na-dluzej-pozyczaja-wiecej-niz-polacy-7367099204237792a.html",
-      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/3f9402eb-278a-4940-b175-6cd92b9b0232\" width=\"308\" /> Wartość hipotek udzielonych zagranicznym klientom rośnie o kilkadziesiąt procent rocznie. Zmienia się też profil imigracji: przybywa osób dobrze zarabiających, planujących zostać w Polsce na dłużej – pisze w środę \"Rzeczpospolita\".",
-      "published": "Wed, 30 Dec 2026 06:41:20 +0100",
       "source": "Money.pl",
       "category": "pl"
     },
@@ -114,6 +82,38 @@
       "category": "us"
     },
     {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "published": "Thu, 31 Dec 2026 23:45:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "published": "Thu, 31 Dec 2026 23:31:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "published": "Thu, 31 Dec 2026 23:15:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "published": "Thu, 31 Dec 2026 23:07:00 GMT",
+      "source": "MarketWatch",
+      "category": "us"
+    },
+    {
       "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
       "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
       "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
@@ -138,9 +138,9 @@
       "category": "us"
     },
     {
-      "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
       "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
+      "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
       "published": "Thu, 31 Dec 2026 20:35:00 GMT",
       "source": "MarketWatch",
       "category": "us"
@@ -152,14 +152,6 @@
       "published": "Thu, 31 Dec 2026 20:00:00 GMT",
       "source": "BusinessInsider.pl",
       "category": "other"
-    },
-    {
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "published": "Thu, 31 Dec 2026 20:00:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
     },
     {
       "title": "Vitalik Buterin zmienia plan ochrony Ethereum przed komputerami kwantowymi. Co czeka posiadaczy ETH?",
@@ -226,34 +218,10 @@
       "category": "us"
     },
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "published": "Thu, 31 Dec 2026 18:15:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
       "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
       "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
       "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
       "published": "Thu, 31 Dec 2026 18:01:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "published": "Thu, 31 Dec 2026 18:00:00 GMT",
-      "source": "MarketWatch",
-      "category": "us"
-    },
-    {
-      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-      "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-      "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-      "published": "Thu, 31 Dec 2026 17:57:00 GMT",
       "source": "MarketWatch",
       "category": "us"
     },
@@ -298,6 +266,14 @@
       "category": "pl"
     },
     {
+      "title": "Strach w Hawanie? Na ulicach żołnierze i wozy opancerzone, a reżim zaprzecza rozmowom z Trumpem",
+      "link": "https://www.bankier.pl/wiadomosc/strach-w-hawanie-na-ulicach-zolnierze-i-wozy-opancerzone-a-rezim-zaprzecza-rozmowom-z-trumpem-9244903.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/e/1/e71b92b4d179b4-800-569-162-0-4860-3456.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Na ulicach Hawany, w wielu strategicznych punktach, pojawili się w czwartek żołnierze i pojazdy opancerzone. Jak komentuje Reuters, kubańskie siły zbrojne manifestują swą obec",
+      "published": "Thu, 31 Dec 2026 16:36:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
       "title": "Ukraina podsumowuje 2026 r. Wspomina udane ataki na rafinerie",
       "link": "https://businessinsider.com.pl/wiadomosci/ukraina-podsumowuje-2026-r-wspomina-udane-ataki-na-rafinerie/rgd14cv",
       "summary": "W 2026 r. ukraińska armia uderzała w rosyjskie zaplecze energetyczne, wojskowe i logistyczne, obejmując działaniami cele położone w co najmniej 43 regionach Rosji. Jak przekazał w czwartek Sztab Generalny Sił Zbrojnych Ukrainy, skutkiem tych operacji było między innymi czasowe wyłączenie ponad 45 proc. mocy przerobu ropy naftowej w Rosji oraz ataki na ponad 30 obiektów przemysłu zbrojeniowego.",
@@ -318,14 +294,6 @@
       "link": "https://businessinsider.com.pl/gospodarka/koszt-programu-cpn-rosnie-policzylismy-ile-przypada-na-jednego-podatnika/6hbdy6r",
       "summary": "Przedłużenie o miesiąc programu CPN ma obciążyć budżet państwa kwotą 1,2 mld zł. Z tym że ten budżet będzie zasilany dodatkowo pieniędzmi z koncernów paliwowych, a głównie przez Orlen podatkiem od nadmiarowych zysków. Policzyliśmy, ile realnie podatnicy dopłacą do kierowców, czyli ile budżet będzie na minusie na całej operacji.",
       "published": "Thu, 31 Dec 2026 16:04:06 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Banki szykują aneksy dla kredytobiorców. Zapłacą za to miliardy złotych",
-      "link": "https://businessinsider.com.pl/finanse/kredyt-z-wibor-do-zmiany-na-polstr-bedzie-to-kosztowac-banki-miliardy-zlotych/nt741s1",
-      "summary": "Kredytobiorcy spłacający raty oparte na WIBOR mogą wkrótce dostać od banku ofertę, której nie warto ignorować. Ministerstwo Finansów podtrzymało plan, aby banki wysyłały klientom propozycje aneksów, a zamiana na nowy wskaźnik POLSTR odbyła się bez podnoszenia marży i bez tzw. spreadu korygującego. Rachunek, liczony w miliardach złotych, zapłacą banki.",
-      "published": "Thu, 31 Dec 2026 15:49:40 GMT",
       "source": "BusinessInsider.pl",
       "category": "other"
     },
@@ -354,60 +322,12 @@
       "category": "pl"
     },
     {
-      "title": "Ile się czeka na kredyt hipoteczny? Etapy, które wydłużają proces",
-      "link": "https://businessinsider.com.pl/porownywarka/baza-wiedzy/ile-sie-czeka-na-kredyt-hipoteczny-od-zlozenia-wniosku-do-wyplaty-pieniedzy/nbwngzh",
-      "summary": "Ustalając ze sprzedającym mieszkanie termin zapłaty za nieruchomość, musimy uwzględnić także kalendarz banku. I tu można się nieco przeliczyć. Ustawodawca wyznaczył wprawdzie kredytodawcom 21-dniowy termin na przekazanie decyzji kredytowej, jednak od rozpoczęcia starań o finansowanie do wypłaty pieniędzy może upłynąć znacznie więcej czasu. Ile się czeka na kredyt hipoteczny i na które formalności ",
-      "published": "Thu, 31 Dec 2026 15:07:04 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Najlepsi z najlepszych na giełdzie w 2026 r. Rozdaliśmy \"złote byki\" w 21 kategoriach",
-      "link": "https://businessinsider.com.pl/gielda/najlepsze-spolki-z-gpw-w-21-kategoriach-lider-zyskal-600-proc-w-2026-r/bdyegz1",
-      "summary": "Na wzór gali Oscarów na zakończenie 2026 r. w Business Insider Polska stworzyliśmy podobne podsumowanie, ale zamiast najlepszych filmów, wyróżniliśmy spółki z warszawskiej giełdy, przyznając im \"złote byki\". Największy zwycięzca naszego zestawienia pozwolił inwestorom pomnożyć kapitał niemal ośmiokrotnie w ciągu jednego roku. W dziewięciu spośród 21 kategorii zwycięska spółka dała zarobić ponad 10",
-      "published": "Thu, 31 Dec 2026 15:04:01 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
       "title": "Meksykański kartel na Podlasiu. Szykowali 800 kg metamfetaminy",
       "link": "https://www.bankier.pl/wiadomosc/meksykanski-kartel-na-podlasiu-szykowali-800-kg-metamfetaminy-9244879.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/0/3/86e1a66c3cde7e-800-569-153-0-4590-3264.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Czterech Polaków stanie przed sądem w związku z zarzutami współdziałania z Meksykanami, już prawomocnie skazanymi za wytwarzanie na dużą skalę metamfetaminy - poinformowała w ",
       "published": "Thu, 31 Dec 2026 15:00:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
-    },
-    {
-      "title": "Kiedy najlepiej nadpłacać kredyt hipoteczny? Różnica może być ogromna",
-      "link": "https://businessinsider.com.pl/porownywarka/baza-wiedzy/kiedy-nadplacac-kredyt-hipoteczny-najlepszy-moment-i-oszczednosci/ptvqybn",
-      "summary": "Nadpłacając kredyt hipoteczny kwotą 50 tys. zł, w pewnych okolicznościach możemy ograniczyć przyszłe wydatki na odsetki o niemal 120 tys. zł. Równie dobrze możemy jednak zaoszczędzić niespełna połowę tej sumy. Co ciekawe, w obu przypadkach pieniądze możemy przekazać temu samemu bankowi tego samego dnia. Różnicę zrobi sposób, w jaki będziemy spłacać pozostałą część zadłużenia. Kiedy najlepiej nadpł",
-      "published": "Thu, 31 Dec 2026 14:48:32 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Analitycy wskazują, kiedy wzrosną ceny paliw. \"Pakiet CPN będzie wyzwaniem\"",
-      "link": "https://businessinsider.com.pl/gospodarka/analitycy-wskazuja-kiedy-wzrosna-ceny-paliw-pakiet-cpn-bedzie-wyzwaniem/s3nfwqb",
-      "summary": "W nowym roku kierowcy mogą spodziewać się wzrostu cen paliw. Analitycy portalu e-petrol.pl wskazują, że podwyżki powinny zacząć się dopiero po 4 stycznia. Wyjaśniają też ich przyczynę.",
-      "published": "Thu, 31 Dec 2026 14:39:02 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Trump znów waży opcję ataku na Iran? Aragczi: Armia jest w pełnej gotowości",
-      "link": "https://www.bankier.pl/wiadomosc/trump-znow-wazy-opcje-ataku-na-iran-aragczi-armia-jest-w-pelnej-gotowosci-9244880.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/6/1/8488b35487c7e0-791-569-104-0-3134-2253.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Minister spraw zagranicznych Iranu Abbas Aragczi oświadczył w czwartek, że Iran jest gotowy na wojnę, a jego siły zbrojne są „w pełnej gotowości, by stawić czoła każdej nowej ",
-      "published": "Thu, 31 Dec 2026 14:37:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ile trzeba zarabiać, żeby dostać kredyt hipoteczny? Sprawdzamy konkretne kwoty",
-      "link": "https://businessinsider.com.pl/porownywarka/baza-wiedzy/kredyt-hipoteczny-a-zarobki-wymagany-dochod-przy-kredycie-na-300-600-tys-zl/b1jvefq",
-      "summary": "Zarobki pozwalające singlowi ubiegać się o pół miliona złotych kredytu mogą nie wystarczyć człowiekowi utrzymującemu rodzinę. Bank interesuje bowiem również to, ile kosztuje nas codzienne życie. Z naszych orientacyjnych wyliczeń wynika, że przy kredycie na 500 tys. zł dla osoby bez innych zobowiązań punktem odniesienia może być dochód rzędu 7–7,5 tys. zł netto miesięcznie. Sprawdźmy, jak przedstaw",
-      "published": "Thu, 31 Dec 2026 14:17:15 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
     },
     {
       "title": "Ponad 35% wartości akcji do wypłaty! Zobacz, gdzie w 2027 roku na GPW otrzymasz tak gigantyczny zastrzyk gotówki",
@@ -426,36 +346,12 @@
       "category": "pl"
     },
     {
-      "title": "MF idzie na zwarcie z bankami. Zamiana WIBOR-u może kosztować nawet 6 mld zł",
-      "link": "https://www.bankier.pl/wiadomosc/mf-idzie-na-zwarcie-z-bankami-zamiana-wibor-u-moze-kosztowac-nawet-6-mld-zl-9244868.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/8/e/4e87ebaee1723a-948-567-289-162-2109-1263.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />W scenariuszu 50 proc. aneksowanych istniejących umów kredytowych z WIBOR na POLSTR 1M (bez spreadu korygującego i zmiany marży) ubytek ekonomiczny w skali całego sektora ba",
-      "published": "Thu, 31 Dec 2026 13:48:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
       "title": "Forte wystrzeliło o 33% w kilka dni! Czy akcje producenta mebli szykują mocne odbicie w 2027 roku?",
       "link": "https://comparic.pl/forte-wystrzelilo-o-33-w-kilka-dni-czy-akcje-producenta-mebli-szykuja-mocne-odbicie-w-2027-roku/",
       "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/Forte_-Gieldowe-odbicie-o-35-AI-34-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Forte zaskoczyło inwestorów gwałtownym odbiciem. W kilka dni akcje producenta mebli zyskały 33% przy podwyższonych obrotach, choć spółka nie opublikował",
       "published": "Thu, 31 Dec 2026 13:46:46 +0000",
       "source": "Comparic.pl",
       "category": "pl"
-    },
-    {
-      "title": "Bezprecedensowa fala cyberataków. Klienci powinni przypomnieć sobie o gotówce",
-      "link": "https://businessinsider.com.pl/finanse/banki-pod-ostrzalem-hakerow-ai-knf-uspokaja-ale-zaleca-zapas-pieniedzy/2zmp91w",
-      "summary": "Świąteczno-noworoczny spokój w sektorze finansowym na świecie okazał się tylko pozorny — za kulisami trwa walka z \"bezprecedensową\" falą ataków napędzanych przez AI. W Polsce KNF dostrzega problem i uspokaja, że oszczędności na kontach są bezpieczne, ale zwraca uwagę, że zamiast wygody i ciągłości usług bankowych priorytetem staje się bezpieczeństwo. Dlatego warto odłożyć co najmniej niewielką sum",
-      "published": "Thu, 31 Dec 2026 13:32:38 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Ten kraj zarabia setki milionów na Sylwestrze. Pomagają w tym tradycje",
-      "link": "https://businessinsider.com.pl/gospodarka/setki-milionow-zarobione-w-sylwestra-ten-kraj-spodziewa-sie-tlumow-na-ulicach/teh8q0g",
-      "summary": "Około 6,2 mln osób ma spędzić sylwestrową noc w hiszpańskich barach i restauracjach, a przedstawiciele sektora liczą, że tylko podczas tego wieczoru wpływy przekroczą 219 mln euro. Takie dane przedstawiono w corocznym opracowaniu dotyczącym prognoz dla gastronomii i branży rozrywkowej w czasie świąt Bożego Narodzenia.",
-      "published": "Thu, 31 Dec 2026 13:27:33 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
     },
     {
       "title": "GPW kończy 2026 r. spektakularnymi wzrostami. Które indeksy i sektory zarobiły najwięcej?",
@@ -466,28 +362,12 @@
       "category": "pl"
     },
     {
-      "title": "Fabryka miała zwiększać produkcję, dziś znika z Polski. \"Budynek jest niemal opuszczony\"",
-      "link": "https://businessinsider.com.pl/biznes/firma-znika-z-polski-po-30-latach-trzy-lata-temu-otwierali-nowa-fabryke-w-szczecinie/dsvl6j4",
-      "summary": "Jeszcze trzy lata temu firma Garo otwierała uroczyście nową fabrykę w Szczecinie. Dziś produkcja jest wygaszona, a budynek wystawiony na sprzedaż. Pracę straciło ponad 120 osób — informuje portal Wszczecinie.pl.",
-      "published": "Thu, 31 Dec 2026 13:05:57 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
       "title": "Rosjanie wracają \"do kultury\". Burza wokół słynnego koncertu noworocznego w Wiedniu",
       "link": "https://www.bankier.pl/wiadomosc/rosjanie-wracaja-do-kultury-burza-wokol-slynnego-koncertu-noworocznego-w-wiedniu-9244847.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/e/9/e18baac61ca0af-948-567-0-32-1000-599.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Filharmonicy Wiedeńscy bronią wyboru rosyjskiego dyrygenta Tugana Sochijewa, który ma pokierować orkiestrą podczas koncertu noworocznego. Wcześniej ukraiński nadawca publiczny o",
       "published": "Thu, 31 Dec 2026 13:00:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
-    },
-    {
-      "title": "Musk kpi z gigantów AI. Chodzi o popularny termin",
-      "link": "https://businessinsider.com.pl/technologie/nowe-technologie/elon-musk-ostro-o-firmach-ai-krytykuje-modne-okreslenia-i-zargon/tn0l0fm",
-      "summary": "Firmy zajmujące się AI czasem nazywają siebie laboratoriami, a swoich pracowników badaczami. Elon Musk uważa, że to przejaw zadęcia. Prezes SpaceX powiedział, że określenia \"laboratorium\" i \"badacze\" nie są trafnymi nazwami.",
-      "published": "Thu, 31 Dec 2026 12:59:34 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
     },
     {
       "title": "Dlaczego Bitcoin dziś rośnie? Kurs BTC przekroczył 51 000 USD po przełomie w rozmowach deweloperów",
@@ -514,58 +394,10 @@
       "category": "pl"
     },
     {
-      "title": "Budżet z potężną poduszką finansową. Na kontach znajdzie się 235 mld zł",
-      "link": "https://www.bankier.pl/wiadomosc/budzet-z-potezna-poduszka-finansowa-na-kontach-znajdzie-sie-235-mld-zl-9244835.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/4/f/38bb9fe7fd5de0-948-569-0-85-2500-1503.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Resort finansów szacuje, że stan środków na rachunkach budżetowych na koniec grudnia wyniesie ok. 235 mld zł - poinformował dyrektor Departamentu Długu Publicznego Ministerstwa",
-      "published": "Thu, 31 Dec 2026 12:24:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
       "title": "Paliwa drożeją od Nowego Roku. Minister podał nowe limity cen",
       "link": "https://www.bankier.pl/wiadomosc/paliwa-drozeja-od-nowego-roku-minister-podal-nowe-limity-cen-9244837.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/7/4/f020967d5c2801-948-568-126-0-3780-2268.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Od piątku do poniedziałku włącznie (1-4 stycznia 2027 r.) maksymalna cena dla benzyny Pb95 wynosić będzie 5,96 zł/l, dla benzyny Pb98 6,59 zł/l, a dla oleju napędowego 6,85 zł",
       "published": "Thu, 31 Dec 2026 12:23:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Taka będzie inflacja w 2027 r. To ma znaczenie dla kredytobiorców i oszczędzających",
-      "link": "https://businessinsider.com.pl/gospodarka/taka-bedzie-inflacja-w-polsce-w-2027-r-kredytobiorcy-i-oszczedzajacy-zyskuja-czas/3ey99s2",
-      "summary": "Grudniowy odczyt inflacji przyniósł wyczekiwany spokój, ale ekonomiści już wskazują jedno konkretne „zarzewie”, które w 2027 r. znów mocno namiesza w portfelach Polaków. Mimo to widmo powrotu podwyżek stóp procentowych wyraźnie się oddaliło, co stawia w zupełnie nowym świetle zarówno kredytobiorców, jak i oszczędzających.",
-      "published": "Thu, 31 Dec 2026 12:22:03 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Szef AI w Mecie przeprasza, że nazwał ludźmi kretynami. Zuckerberg ma problem?",
-      "link": "https://www.bankier.pl/wiadomosc/szef-ai-w-mecie-przeprasza-ze-nazwal-ludzmi-kretynami-zuckerberg-ma-problem-9244834.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/8/d/257f428f72cc2c-861-516-290-4-861-516.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />\"Przepraszam, że nazwałem ludzki kretynami\" - takie oświadczenie opublikował na swoim profilu w mediach społecznościowych dyrektor ds. AI w Mecie Alexander Wang. \"To było głupie",
-      "published": "Thu, 31 Dec 2026 12:20:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Ceny kluczowego metalu wystrzeliły po decyzji Donalda Trumpa. USA są od niego uzależnione",
-      "link": "https://businessinsider.com.pl/gospodarka/notowania-miedzi-wystrzelily-po-decyzji-donalda-trumpa-usa-sa-od-niej-uzaleznione/wpxl548",
-      "summary": "Ceny miedzi na giełdach poszły gwałtownie w górę po tym, jak Biały Dom zapowiedział nowe cła od nowego roku. Dodatkowymi opłatami mają też zostać objęte produkty pochodne miedzi.",
-      "published": "Thu, 31 Dec 2026 12:12:09 GMT",
-      "source": "BusinessInsider.pl",
-      "category": "other"
-    },
-    {
-      "title": "Kolejna firma zamyka fabrykę w Polsce. Produkcję przeniesiono do Szwecji",
-      "link": "https://www.bankier.pl/wiadomosc/kolejna-firma-zamyka-fabryke-w-polsce-produkcje-przeniesiono-do-szwecji-9244816.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/3/2/0f5bde9c2d4d7b-948-569-0-130-3994-2398.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Po 30 latach działalności znika zakład produkcyjny Garo Polska w Szczecinie. Szwedzka firma zdecydowała o przeniesieniu produkcji do swoich fabryk w Skandynawii - podaje porta",
-      "published": "Thu, 31 Dec 2026 11:44:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Szef Ryanaira sam wyłapał za duże bagaże. Zarobił 10 euro premii",
-      "link": "https://www.bankier.pl/wiadomosc/szef-ryanaira-sam-wylapal-za-duze-bagaze-zarobil-10-euro-premii-9244796.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/2/2/479dd53e32515c-948-569-0-39-1536-923.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Michael O'Leary pomagał przy odprawie pasażerów na lotnisku w Dublinie. Sam wyłapał aż cztery sztuki bagażu, które nie spełniały wymogów określonych przez Ryanair. Następnie, ja",
-      "published": "Thu, 31 Dec 2026 10:55:00 +0100",
       "source": "Bankier.pl",
       "category": "pl"
     },
@@ -583,14 +415,6 @@
       "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/11/freepik-miedz-cooper-HG-21-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Donald Trump zdecydował o nałożeniu 15-procentowego cła na import miedzi rafinowanej do USA od stycznia 2027 roku, zapowiadając jednocześnie podwojenie stawki d",
       "published": "Thu, 31 Dec 2026 10:25:13 +0000",
       "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Rok pod presją geopolityki. Kto wygrał, a kto stracił w 2026 r. i co przyniesie 2027?",
-      "link": "https://www.bankier.pl/wiadomosc/rok-pod-presja-geopolityki-kto-wygral-a-kto-stracil-w-2026-r-i-co-przyniesie-2027-9244789.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/8/2/5f42a2b1ed7fa0-948-568-240-0-3600-2160.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Rok 2026 upłynął na rynkach finansowych pod znakiem szoku naftowego wywołanego amerykańskim atakiem na Iran oraz podwyżek stóp procentowych przez Fed i EBC. Podczas gdy bitcoi",
-      "published": "Thu, 31 Dec 2026 10:13:00 +0100",
-      "source": "Bankier.pl",
       "category": "pl"
     },
     {
@@ -615,14 +439,6 @@
       "summary": "<p><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2025/04/freepik-USD-dolar-dollar-USA-9-150x150.jpg\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>W środę, 30.12.2026 r. o poranku polski złoty mocno przecenia względem głównych konkurentów na rynku Forex. Dzisiejsza sesja charakteryzuje się następującymi",
       "published": "Thu, 31 Dec 2026 09:48:30 +0000",
       "source": "Comparic.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Szósty rok z inflacją powyżej celu NBP. Inflacja nie spada poniżej 3%",
-      "link": "https://www.bankier.pl/wiadomosc/szosty-rok-z-inflacja-powyzej-celu-nbp-inflacja-nie-spada-ponizej-3-9244782.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/c/6/3e6d6a5b1cedf0-948-569-0-158-4000-2401.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />W grudniu inflacja konsumencka utrzymała się powyżej 3%. Całoroczne tempo utraty siły nabywczej złotego już szósty rok z rzędu przewyższało 2,5-procentowy cel inflacyjny Narod",
-      "published": "Thu, 31 Dec 2026 09:30:00 +0100",
-      "source": "Bankier.pl",
       "category": "pl"
     },
     {
@@ -706,27 +522,11 @@
       "category": "pl"
     },
     {
-      "title": "12 najważniejszych wydarzeń w świecie pieniądza w 2026 roku",
-      "link": "https://www.bankier.pl/wiadomosc/12-najwazniejszych-wydarzen-w-swiecie-pieniadza-w-2026-roku_67c6dvni-9244722.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/4/7/96d589cff6842f-948-569-93-0-2812-1688.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />To mógł być przełomowy rok w świecie finansów. Jeszcze 12 miesięcy temu system petrodolara balansował na krawędzi upadku. Ważyły się też losy długu suwerennego największych pań",
-      "published": "Thu, 31 Dec 2026 06:10:00 +0100",
-      "source": "Bankier.pl",
-      "category": "pl"
-    },
-    {
       "title": "2026 rok w 23 słowach. Alfabet ekonomiczny money.pl",
       "link": "https://www.money.pl/gospodarka/2026-rok-w-23-slowach-alfabet-ekonomiczny-money-pl-7366550979328480a.html",
       "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/852e86d1-e1f1-481d-a55e-3389ea460e1f\" width=\"308\" /> Wahania globalnej gospodarki napędzały wojna na Bliskim Wschodzie i boom wokół AI. Ceny ropy podbijały inflację, a big techy wydały na AI ponad 700 mld dol. W Polsce skutki kryzysu naftowego złagodził rząd, dopłacając do cen paliw. Miała nas czekać rewolucja podatkowa, al",
       "published": "Thu, 31 Dec 2026 05:57:51 +0100",
       "source": "Money.pl",
-      "category": "pl"
-    },
-    {
-      "title": "Kalendarz inwestora 2027: 10 dni bez sesji na GPW",
-      "link": "https://comparic.pl/kalendarz-inwestora-2027-10-dni-bez-sesji-na-gpw/",
-      "summary": "<p><img alt=\"Kalendarz inwestora na 2027 rok GPW\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/kalendarz-inwestora-2027-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Giełda w Warszawie nie będzie pracować w 2027 roku przez 10 dni przypadających od poniedziałku do piątku, a Rezerwa Federalna o",
-      "published": "Thu, 31 Dec 2026 05:37:15 +0000",
-      "source": "Comparic.pl",
       "category": "pl"
     },
     {
@@ -840,6 +640,206 @@
       "published": "Fri, 18 Dec 2026 15:57:44 GMT",
       "source": "CNBC",
       "category": "us"
+    },
+    {
+      "title": "Urlop 2027. Sprawdź, w które dni go wziąć, aby zyskać jak najwięcej wolnego",
+      "link": "https://www.bankier.pl/wiadomosc/urlop-2027-sprawdz-w-ktore-dni-go-wziac-aby-zyskac-jak-najwiecej-wolnego-9240463.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/3/9/19284b3a2ab9fb-948-568-0-57-1200-720.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Kalendarz 2027 roku układa się sprzyjająco dla osób, które chcą wydłużyć sobie odpoczynek przy pomocy pojedynczych wolnych dni. Zarówno majówka, jak i święta listopadowe mają po",
+      "published": "Fri, 1 Jan 2027 06:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Mocne otwarcie 2027 roku na rynkach. Na GPW handlujemy krócej",
+      "link": "https://www.bankier.pl/wiadomosc/mocne-otwarcie-2027-roku-na-rynkach-na-gpw-handlujemy-krocej-9244894.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/6/1/e649a8d47b2506-948-568-0-0-5616-3368.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Pierwszy pełny tydzień nowego roku nie przyniesie co prawda jeszcze decyzji głównych banków centralnych ani raportów wynikowych znanych spółek, ale w kalendarzu makroekonomiczny",
+      "published": "Fri, 1 Jan 2027 06:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Najwięcej ataków na dziennikarzy w Europie. Niechlubny lider rankingu RSF",
+      "link": "https://www.bankier.pl/wiadomosc/najwiecej-atakow-na-dziennikarzy-w-europie-niechlubny-lider-rankingu-rsf-9244897.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/2/8/2fcc0672d1085b-948-568-0-231-3073-1843.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Organizacja Reporterzy bez Granic (RSF) poinformowała w środę, że w 2026 r. na świecie zginęło w związku z wykonywaną pracą 35 dziennikarzy, najmniej od 20 lat. RSF ostrzegła ",
+      "published": "Fri, 1 Jan 2027 06:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Zabrał z konta 530 tys. zł po śmierci ojca. Musi oddać połowę siostrze",
+      "link": "https://www.bankier.pl/wiadomosc/zabral-z-konta-530-tys-zl-po-smierci-ojca-musi-oddac-polowe-siostrze-9244900.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/0/2/bbbcd1fd561da5-948-568-0-375-5616-3368.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Sąd Apelacyjny w Białymstoku musi ustalić, czy pieniądze wpłacane na konto przez daną osobę są jej własnością. Chodzi o sprawę mężczyzny oskarżonego o przywłaszczenie równowar",
+      "published": "Fri, 1 Jan 2027 06:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Marine Le Pen nie uczy się angielskiego. \"Prezydent Republiki powinien mówić po francusku\"",
+      "link": "https://www.bankier.pl/wiadomosc/marine-le-pen-nie-uczy-sie-angielskiego-prezydent-republiki-powinien-mowic-po-francusku-9244899.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/1/e/d3aaeae15be3ca-948-566-0-34-1000-598.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Liderka francuskiej skrajnej prawicy Marine Le Pen, która kandyduje w przyszłorocznych wyborach prezydenckich, wyznała, że zrezygnowała z pomysłu, by mówić po angielsku. Le Pen ",
+      "published": "Fri, 1 Jan 2027 06:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Naukowcy przebadali tajemnicze „dziury w dnie” Zatoki Gdańskiej",
+      "link": "https://www.bankier.pl/wiadomosc/naukowcy-przebadali-tajemnicze-dziury-w-dnie-zatoki-gdanskiej-9244895.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/0/6/68efb49d3d14ac-948-568-0-178-5464-3275.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Naukowcy z Wydziału Oceanografii i Geografii Uniwersytetu Gdańskiego (UG) przebadali kilkaset głębokowodnych struktur zwanych pokmarkami, określanych też jako „dziury w dnie”,",
+      "published": "Fri, 1 Jan 2027 06:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Polscy naukowcy tworzą AI do prognozowania cen prądu. Cel to rynek UE",
+      "link": "https://www.bankier.pl/wiadomosc/polscy-naukowcy-tworza-ai-do-prognozowania-cen-pradu-cel-to-rynek-ue-9244896.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/9/f/da7e002e90aaa3-948-568-0-105-3240-1943.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />W 2027 r. Instytut IDEAS chce udostępnić modele AI dla wszystkich rynków europejskich, przeznaczone do prognozowania cen energii rynku dnia następnego - poinformował w poniedz",
+      "published": "Fri, 1 Jan 2027 06:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Szpiegowali dyplomatów i bazy wojskowe. Tajne akcje Teheranu ujawnione w Europie",
+      "link": "https://www.bankier.pl/wiadomosc/szpiegowali-dyplomatow-i-bazy-wojskowe-tajne-akcje-teheranu-ujawnione-w-europie-9244898.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "summary": "<p><img align=\"left\" alt=\"\" class=\"webfeedsFeaturedVisual\" height=\"560\" src=\"https://galeria.bankier.pl/p/3/e/86d2c5a30c9cb5-800-569-125-0-3750-2667.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"945\" />Procesy i aresztowania w państwach Europy ujawniły więcej informacji o działaniach irańskich sieci, przeprowadzających ataki i akty sabotażu na zlecenie Teheranu; kampanie te ",
+      "published": "Fri, 1 Jan 2027 06:00:00 +0100",
+      "source": "Bankier.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Ile kosztuje funt? Kurs funta do złotego PLN/GBP 01.01.2027",
+      "link": "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-01-01-2027-7367816921233888a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/c374eefc-9e8b-424a-aaa7-91759b47d116\" width=\"308\" /> Kurs funta szterlinga - 01.01.2027. W piątek za jednego funta brytyjskiego (GBP) trzeba zapłacić 5.327 zł.",
+      "published": "Fri, 01 Jan 2027 07:03:50 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 01.01.2027",
+      "link": "https://www.money.pl/pieniadze/ile-kosztuje-dolar-kurs-dolara-do-zlotego-pln-usd-01-01-2027-7367816771103136a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e0ba71a8-9c02-482d-85dd-ebac5362ee3b\" width=\"308\" /> Kurs dolara - 01.01.2027. W piątek za jednego dolara (USD) trzeba zapłacić 4.2056 zł.",
+      "published": "Fri, 01 Jan 2027 07:03:14 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Ile kosztuje euro? Kurs euro do złotego PLN/EUR 01.01.2027",
+      "link": "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-01-01-2027-7367816760179168a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/cf3a8300-d9c9-461f-9fbc-2f314332a28c\" width=\"308\" /> Kurs euro - 01.01.2027. W piątek za jedno euro (EUR) trzeba zapłacić 4.4336 zł.",
+      "published": "Fri, 01 Jan 2027 07:03:11 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 01.01.2027",
+      "link": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-01-01-2027-7367816714045920a.html",
+      "summary": "<img src=\"https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/b1c04e3f-7bce-4c35-b03c-7a8d7b0adc65\" width=\"308\" /> Kurs franka szwajcarskiego - 01.01.2027. W piątek za jednego franka (CHF) trzeba zapłacić 4.8127 zł.",
+      "published": "Fri, 01 Jan 2027 07:03:00 +0100",
+      "source": "Money.pl",
+      "category": "pl"
+    },
+    {
+      "title": "TVN na sprzedaż, Orlen na zakupach, Solorzowie opuszczą giełdę. Prognozy Bartka Godusławskiego na 2027 r.",
+      "link": "https://businessinsider.com.pl/biznes/prognozy-gospodarcze-na-2027-r-wielkie-fuzje-przejecia-i-debiuty/5fl6cw0",
+      "summary": "Czy znów zobaczymy próbę sprzedaży TVN i kto może być nowym właścicielem stacji? Dlaczego imperium medialno-telekomunikacyjne Solorzów może zniknąć z giełdy? Orlen wyruszy na wielkie zakupy. AI bardzo namiesza w modelach biznesowych. Nad Wisłą powstanie bankowy gigant? Oto siedem prognoz Bartka Godusławskiego na 2027 r.",
+      "published": "Fri, 01 Jan 2027 06:03:00 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs JPY/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-jena-dzisiaj-po-ile-jest-jen-japonski-1-stycznia-2027-r/kzs5xme",
+      "summary": "Jeśli wybierasz się do Japonii lub prowadzisz wymianę handlową z tym krajem, warto poznać aktualne notowania kursu jena. W tym artykule pokazujemy, jak zmienia się kurs japońskiej waluty (JPY) w ujęciu dziennym oraz tygodniowym. Na tej podstawie na pewno łatwiej będzie podjąć decyzję o właściwym czasie wymiany waluty.",
+      "published": "Fri, 01 Jan 2027 06:01:17 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs EUR/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-euro-dzisiaj-po-ile-jest-euro-1-stycznia-2027-r/qy7n3gv",
+      "summary": "Bieżący kurs waluty euro z dnia 01 stycznia 2027 z godziny 7 rano oraz zmiany kursu dzień do dnia i tydzień do tygodnia. Jak się zmienił kurs w tym okresie i czy warto dziś wymieniać złotówki na euro? Aktualny kurs euro interesuje turystów, ale przede wszystkim przedsiębiorców, którzy zajmują się importem i eksportem usług oraz towarów. Wczoraj kurs euro wynosił: 4,4348 zł",
+      "published": "Fri, 01 Jan 2027 06:01:16 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs CHF/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-franka-dzisiaj-po-ile-jest-frank-szwajcarski-1-stycznia-2027-r/7pxwmr2",
+      "summary": "Poznaj bieżący kurs franka szwajcarskiego oraz zmianę wartości CHF dzień do dnia, a także tydzień do tygodnia. Jakim zmianom uległ frank w tym okresie? Czy opłaca się dziś wymienić franki na złotówki? Ten artykuł pomoże Ci podjąć decyzję. Wczorajszy kurs CHF/PLN to 4,8142 zł.",
+      "published": "Fri, 01 Jan 2027 06:01:13 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs USD/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-dolara-dzisiaj-po-ile-jest-dolar-amerykanski-1-stycznia-2027-r/csnq0np",
+      "summary": "Poznaj bieżący kurs dolara na dzień 01 stycznia 2027. Informujemy, jak przedstawia się obecny kurs USD oraz jak zmienił się on w perspektywie tygodniowej. Wczorajszy kurs amerykańskiej waluty to 4,2070 zł.",
+      "published": "Fri, 01 Jan 2027 06:01:12 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs GBP/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-funta-dzisiaj-po-ile-jest-funt-brytyjski-1-stycznia-2027-r/7wzr7xb",
+      "summary": "W tym artykule znajdują się informacje o bieżącym kursie funta brytyjskiego 01 stycznia 2027. Wczorajszy wynosił5,3284 zł, jak zmienił się dziś? Sprawdzisz poniżej.",
+      "published": "Fri, 01 Jan 2027 06:01:12 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs NOK/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-korony-norweskiej-dzisiaj-po-ile-jest-korona-1-stycznia-2027-r/d96wlcf",
+      "summary": "Pokazujemy bieżące notowania kursu korony norweskiej oraz zmiany kursu w ujęciu dziennym. Wczoraj kurs NOK wynosił 0,4188 zł. Dzisiejszą zmianę sprawdzisz w poniższym artykule.",
+      "published": "Fri, 01 Jan 2027 06:01:09 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs CZK/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-korony-czeskiej-dzisiaj-po-ile-jest-korona-1-stycznia-2027-r/9d47gxs",
+      "summary": "Jak dziś wygląda aktualny kurs korony czeskiej względem złotego? Czy opłaca się wymieniać korony czeskie na polskie złotówki? Wczoraj wartość CZK wyniosła: 0,1812 zł. Sprawdź dane dla 01 stycznia 2027.",
+      "published": "Fri, 01 Jan 2027 06:01:08 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs SEK/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-korony-szwedzkiej-dzisiaj-po-ile-jest-korona-1-stycznia-2027-r/8h1fm3c",
+      "summary": "Chcesz sprawdzić, jak zmienia się kurs korony szwedzkiej w ujęciu dziennym i tygodniowym? Zobacz notowanie z 01 stycznia 2027. Wczoraj kurs wynosił 0,3948 zł. Jak zmienił się dziś? Złoty się umacnia czy traci? Aktualne dane znajdziesz poniżej.",
+      "published": "Fri, 01 Jan 2027 06:01:08 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs DKK/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-korony-dunskiej-dzisiaj-po-ile-jest-korona-1-stycznia-2027-r/h0xbvp4",
+      "summary": "Jeśli potrzebujesz informacji o kursie korony duńskiej, warto śledzić nasze bieżące notowania. Aby dokonać korzystnych transakcji wymiany walut sprawdź, jak kurs DKK wygląda dnia 01 stycznia 2027.",
+      "published": "Fri, 01 Jan 2027 06:01:05 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs TRY/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-liry-dzisiaj-po-ile-jest-lira-turecka-1-stycznia-2027-r/xg8gkyk",
+      "summary": "Zobacz zmiany kursu tureckiej liry do polskiego złotego (TRY/PLN). Czy lira, jedna z najszybciej tracących wartość w ostatnich latach walut na świcie, ponownie się osłabiła? Czy aktualnie opłaca się wymieniać liry na inne waluty w tym polską?",
+      "published": "Fri, 01 Jan 2027 06:01:04 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Kurs HUF/PLN 01 stycznia 2027 r.",
+      "link": "https://businessinsider.com.pl/gielda/kursy-walut/kurs-forinta-dzisiaj-po-ile-jest-forint-wegierski-1-stycznia-2027-r/l79kpdy",
+      "summary": "Zobacz kurs węgierskiego forinta 01 stycznia 2027 w odniesieniu do polskiej waluty. W tym artkule sprawdzisz, czy HUF umacnia się, czy traci do PLN nie tylko dzień do dnia, ale także w perspektywie tygodniowej. Wczoraj kurs węgierskiej waluty wynosił 1,1973 zł.",
+      "published": "Fri, 01 Jan 2027 06:01:03 GMT",
+      "source": "BusinessInsider.pl",
+      "category": "other"
+    },
+    {
+      "title": "Allegro najlepsze w WIG20 w 2026 r. Co stało się z KGHM, Orlenem i mBankiem?",
+      "link": "https://comparic.pl/allegro-najlepsze-w-wig20-w-2026-r-co-stalo-sie-z-kghm-orlenem-i-mbankiem/",
+      "summary": "<p><img alt=\"Akcje KGHM i Allegro w 2026 roku na GPW\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://comparic.pl/wp-content/uploads/2026/12/akcje-kghm-allegro-gpw-2026-150x150.webp\" style=\"margin-bottom: 15px; height: auto;\" width=\"150\" /></p>Akcje KGHM, najlepszej spółki z WIG20 w 2025 roku, staniały w 2026 roku o 14,1%, chociaż cały indeks zyskał 32,7%. Konce",
+      "published": "Fri, 01 Jan 2027 05:13:59 +0000",
+      "source": "Comparic.pl",
+      "category": "pl"
     }
   ]
 }
